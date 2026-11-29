@@ -1,11 +1,11 @@
 <mxfile host="app.diagrams.net" pages="2">
   <diagram id="D3n2BkqIrQpRECzecbtK" name="Deployment Diagram V2">
-    <mxGraphModel dx="4049" dy="3477" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="4438" dy="3681" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="UF4iC6bes_54wuiHVkIF-2" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=15;align=center;verticalAlign=top;spacingTop=17;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="User PC" vertex="1">
-          <mxGeometry height="190" width="340" x="-1180" y="-2119" as="geometry" />
+          <mxGeometry height="190" width="357" x="-1180" y="-2119" as="geometry" />
         </mxCell>
         <mxCell id="UF4iC6bes_54wuiHVkIF-3" parent="UF4iC6bes_54wuiHVkIF-2" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=10;align=center;verticalAlign=top;spacingTop=12;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="«execution environment»&lt;br&gt;Windows" vertex="1">
           <mxGeometry height="135" width="295" x="15" y="40" as="geometry" />
@@ -15,6 +15,9 @@
         </mxCell>
         <mxCell id="UF4iC6bes_54wuiHVkIF-5" parent="UF4iC6bes_54wuiHVkIF-3" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#555555;fontSize=11;" value="«artifact»&lt;br&gt;Webbrowser" vertex="1">
           <mxGeometry height="50" width="110" x="155" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="b8R3GW5ANRePXFORVvk5-5" parent="UF4iC6bes_54wuiHVkIF-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;User PC&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="359" x="-2" y="14" as="geometry" />
         </mxCell>
         <mxCell id="UF4iC6bes_54wuiHVkIF-6" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=15;align=center;verticalAlign=top;spacingTop=17;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="Raspberry Pi 4" vertex="1">
           <mxGeometry height="240" width="740" x="-1380" y="-1829" as="geometry" />
@@ -34,11 +37,14 @@
         <mxCell id="UF4iC6bes_54wuiHVkIF-11" parent="UF4iC6bes_54wuiHVkIF-7" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#555555;fontSize=11;" value="«artifact»&lt;br&gt;Python 3 (matplotlib, tornado)" vertex="1">
           <mxGeometry height="50" width="320" x="360" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="UF4iC6bes_54wuiHVkIF-12" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=15;align=center;verticalAlign=top;spacingTop=17;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="Raspberry Pi 5 (node 0, grandmaster)" vertex="1">
+        <mxCell id="b8R3GW5ANRePXFORVvk5-4" parent="UF4iC6bes_54wuiHVkIF-6" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;Raspberry Pi 4 (orchestrator)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="359" x="179" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="UF4iC6bes_54wuiHVkIF-12" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=15;align=center;verticalAlign=top;spacingTop=17;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
           <mxGeometry height="240" width="500" x="-1655" y="-1498" as="geometry" />
         </mxCell>
         <mxCell id="UF4iC6bes_54wuiHVkIF-13" parent="UF4iC6bes_54wuiHVkIF-12" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=10;align=center;verticalAlign=top;spacingTop=12;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="«execution environment»&lt;br&gt;Raspberry Pi OS" vertex="1">
-          <mxGeometry height="185" width="460" x="15" y="40" as="geometry" />
+          <mxGeometry height="185" width="460" x="15" y="39" as="geometry" />
         </mxCell>
         <mxCell id="UF4iC6bes_54wuiHVkIF-14" parent="UF4iC6bes_54wuiHVkIF-13" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#555555;fontSize=11;" value="«artifact»&lt;br&gt;Node-applikation (atlas_node)" vertex="1">
           <mxGeometry height="50" width="205" x="15" y="55" as="geometry" />
@@ -52,6 +58,9 @@
         <mxCell id="UF4iC6bes_54wuiHVkIF-17" parent="UF4iC6bes_54wuiHVkIF-13" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#555555;fontSize=11;" value="«artifact»&lt;br&gt;Voice HAT-driver (overlay)" vertex="1">
           <mxGeometry height="50" width="205" x="238" y="55" as="geometry" />
         </mxCell>
+        <mxCell id="b8R3GW5ANRePXFORVvk5-2" parent="UF4iC6bes_54wuiHVkIF-12" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;Raspberry Pi 5 (node 0, grandmaster)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="359" x="70.5" y="15" as="geometry" />
+        </mxCell>
         <mxCell id="UF4iC6bes_54wuiHVkIF-18" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=15;align=center;verticalAlign=top;spacingTop=17;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="Google Voice HAT" vertex="1">
           <mxGeometry height="125" width="420" x="-1620" y="-1159" as="geometry" />
         </mxCell>
@@ -61,11 +70,11 @@
         <mxCell id="UF4iC6bes_54wuiHVkIF-20" parent="UF4iC6bes_54wuiHVkIF-18" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=8;align=center;verticalAlign=top;spacingTop=10;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="SPH0645LM4H-B (1)" vertex="1">
           <mxGeometry height="62" width="185" x="220" y="54" as="geometry" />
         </mxCell>
-        <mxCell id="UF4iC6bes_54wuiHVkIF-21" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=15;align=center;verticalAlign=top;spacingTop=17;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="Raspberry Pi 5 (node 1, slave)" vertex="1">
+        <mxCell id="UF4iC6bes_54wuiHVkIF-21" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=15;align=center;verticalAlign=top;spacingTop=17;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
           <mxGeometry height="240" width="500" x="-860" y="-1489" as="geometry" />
         </mxCell>
         <mxCell id="UF4iC6bes_54wuiHVkIF-22" parent="UF4iC6bes_54wuiHVkIF-21" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=10;align=center;verticalAlign=top;spacingTop=12;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="«execution environment»&lt;br&gt;Raspberry Pi OS" vertex="1">
-          <mxGeometry height="185" width="460" x="15" y="40" as="geometry" />
+          <mxGeometry height="185" width="460" x="14" y="40" as="geometry" />
         </mxCell>
         <mxCell id="UF4iC6bes_54wuiHVkIF-23" parent="UF4iC6bes_54wuiHVkIF-22" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#555555;fontSize=11;" value="«artifact»&lt;br&gt;Node-applikation (atlas_node)" vertex="1">
           <mxGeometry height="50" width="205" x="15" y="55" as="geometry" />
@@ -88,6 +97,9 @@
             <mxPoint x="235.00000000000023" y="290" as="sourcePoint" />
             <mxPoint x="337.5" y="170.00000000000023" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="b8R3GW5ANRePXFORVvk5-3" parent="UF4iC6bes_54wuiHVkIF-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;Raspberry Pi 5 (node 1, slave)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="359" x="70.5" y="17" as="geometry" />
         </mxCell>
         <mxCell id="UF4iC6bes_54wuiHVkIF-27" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=15;align=center;verticalAlign=top;spacingTop=17;fontStyle=1;fillColor=#FFFFFF;strokeColor=#000000;container=1;collapsible=0;recursiveResize=0;" value="Google Voice HAT" vertex="1">
           <mxGeometry height="125" width="420" x="-820" y="-1159" as="geometry" />
@@ -128,11 +140,11 @@
         <mxCell id="UF4iC6bes_54wuiHVkIF-34" edge="1" parent="1" source="UF4iC6bes_54wuiHVkIF-18" style="html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#FFFFFF;fontSize=11;endArrow=open;endFill=0;exitX=0.5;exitY=0.013;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="UF4iC6bes_54wuiHVkIF-16" value="«protocol»&lt;br&gt;I2S">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UF4iC6bes_54wuiHVkIF-37" edge="1" parent="1" source="UF4iC6bes_54wuiHVkIF-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UF4iC6bes_54wuiHVkIF-5">
+        <mxCell id="UF4iC6bes_54wuiHVkIF-37" edge="1" parent="1" source="UF4iC6bes_54wuiHVkIF-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="UF4iC6bes_54wuiHVkIF-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UF4iC6bes_54wuiHVkIF-40" connectable="0" parent="UF4iC6bes_54wuiHVkIF-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;«protocol»&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;HTTPS(port 8988)&lt;/span&gt;" vertex="1">
-          <mxGeometry relative="1" x="0.5924" y="1" as="geometry">
+        <mxCell id="UF4iC6bes_54wuiHVkIF-40" connectable="0" parent="UF4iC6bes_54wuiHVkIF-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;«protocol»&lt;/span&gt;&lt;div&gt;HTTP(port 8988)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.5943" y="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
