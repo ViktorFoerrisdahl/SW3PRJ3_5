@@ -317,9 +317,9 @@
   },
   {
     "source": "construction/Deployment Diagram.drawio",
-    "sha256": "6f71238b0a7df234cdb6c2e5e824d5a406ba9f7e347fe76a785d2eef757ab3d0",
+    "sha256": "b97f96a8b739d85c155166ea2c746538cef67bec40502c9cabc1f7c881f60a9c",
     "output": "deployment-diagram--1b9ee7889c08328c.md",
-    "output_sha256": "ed0c4d3af4166f62120a16a8cd1091fbcc76df4134bea64fef9f3e6a3879efa5",
+    "output_sha256": "dc2b0d675f3b4b3ab269b2a7062b6833ae332337ee5023fdddfbf65a16b45109",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
