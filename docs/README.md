@@ -19,6 +19,7 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [construction/Activity diagram orchestrator_WIP.drawio](construction/Activity%20diagram%20orchestrator_WIP.drawio)
 - [Construction/Activity diagram TCP (kode).drawio](Construction/Activity%20diagram%20TCP%20%28kode%29.drawio)
 - [construction/BDD-ATLAS.drawio](construction/BDD-ATLAS.drawio)
+- [construction/Deployment Diagram.drawio](construction/Deployment%20Diagram.drawio)
 - [construction/IBD-ATLAS.drawio](construction/IBD-ATLAS.drawio)
 - [construction/Package diagram.drawio](construction/Package%20diagram.drawio)
 - [Construction/SD UC1 Lokaliser lydhændelse.drawio](Construction/SD%20UC1%20Lokaliser%20lydh%C3%A6ndelse.drawio)

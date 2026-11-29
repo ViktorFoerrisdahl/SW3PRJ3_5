@@ -43,6 +43,7 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Referater/referat af sprint 2.txt](../Referater/referat%20af%20sprint%202.txt) | [Læs](referat-af-sprint-2--579a821d1142525b.md) | tekst kopieret |
 | [construction/Activity diagram orchestrator_WIP.drawio](../construction/Activity%20diagram%20orchestrator_WIP.drawio) | [Læs](activity-diagram-orchestrator-wip--17cdec5e94030dcf.md) | manuel læsning kræves |
 | [construction/BDD-ATLAS.drawio](../construction/BDD-ATLAS.drawio) | [Læs](bdd-atlas--10871c22180e6716.md) | manuel læsning kræves |
+| [construction/Deployment Diagram.drawio](../construction/Deployment%20Diagram.drawio) | [Læs](deployment-diagram--1b9ee7889c08328c.md) | manuel læsning kræves |
 | [construction/IBD-ATLAS.drawio](../construction/IBD-ATLAS.drawio) | [Læs](ibd-atlas--0815fca310c0e093.md) | manuel læsning kræves |
 | [construction/Package diagram.drawio](../construction/Package%20diagram.drawio) | [Læs](package-diagram--ed503d2bc63cea95.md) | manuel læsning kræves |
 | [construction/UML_klassediagram_NODE.drawio](../construction/UML_klassediagram_NODE.drawio) | [Læs](uml-klassediagram-node--8aa3364638b772cf.md) | manuel læsning kræves |
