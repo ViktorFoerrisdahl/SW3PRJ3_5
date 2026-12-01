@@ -60,5 +60,6 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [Referater/Referat af sprint 1.txt](Referater/Referat%20af%20sprint%201.txt)
 - [Referater/referat af sprint 2.txt](Referater/referat%20af%20sprint%202.txt)
 - [Referater/Referat af sprint 3.txt](Referater/Referat%20af%20sprint%203.txt)
+- [Referater/Sprintbeskrivelse fra brightspace.txt](Referater/Sprintbeskrivelse%20fra%20brightspace.txt)
 
 <!-- END GENERATED NAVIGATION -->
