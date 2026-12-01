@@ -1,11 +1,5 @@
 #pragma once
 
-// Real ring buffer for the microphone node.
-//
-// Same public interface as the mock in tests/event_detection/mocks/ring_buffer.h,
-// so the event detection works against both. In addition it has the functions
-// the ALSA capture thread uses to write frames and record time anchors.
-
 #include <cmath>
 #include <condition_variable>
 #include <cstddef>
@@ -29,19 +23,32 @@ struct TIME_ANCHOR
 #define MIN_TIME_ANCHORS 8        ///< Fewer than this and timestampNs() refuses
 #define CLOCK_STEP_LIMIT_NS 2000000  ///< An anchor this far off the line means the clock jumped
 
+/**
+ * @class RingBuffer
+ * @brief Ring buffer for the microphone node.
+ *
+ * Same public interface as the mock in tests/event_detection/mocks/ring_buffer.h,
+ * so the event detection works against both. It also has the functions the ALSA
+ * capture thread uses to write frames and record time anchors.
+ */
 class RingBuffer
 {
 public:
     /**
+     * @brief Create an empty ring buffer.
      * @param capacity Number of frames the buffer holds.
-     * @param sample_rate Nominal sample rate, used only until enough anchors exist.
+     * @param sample_rate Nominal sample rate in Hz, used only until enough anchors exist.
      */
     RingBuffer(std::size_t capacity, uint32_t sample_rate)
         : data_(capacity), sample_rate_(sample_rate) {}
 
     // ---- Used by the ALSA capture thread ----
 
-    /** @brief Copies frames in, overwriting the oldest, and wakes waiting readers. */
+    /**
+     * @brief Copy frames in, overwriting the oldest, and wake waiting readers.
+     * @param frames Frames to copy.
+     * @param n Number of frames.
+     */
     void write(const Frame *frames, std::size_t n)
     {
         {
@@ -56,10 +63,12 @@ public:
     }
 
     /**
-     * @brief Records that @p frame was sampled at synced time @p t_ns.
+     * @brief Record that @p frame was sampled at synced time @p t_ns.
      *
      * If the anchor is far off the line through the existing anchors, the clock
      * has jumped (e.g. phc2sys stepped it), and the old anchors are discarded.
+     * @param frame Global frame number.
+     * @param t_ns Synced (PTP) time in ns.
      */
     void addTimeAnchor(uint64_t frame, int64_t t_ns)
     {
@@ -81,10 +90,11 @@ public:
     }
 
     /**
-     * @brief Discards all anchors. Frames before @p from_frame can no longer be timestamped.
+     * @brief Discard all anchors. Frames before @p from_frame can no longer be timestamped.
      *
      * Called after an ALSA overrun: frames were lost, so frame numbers before and
      * after the overrun are no longer on the same line.
+     * @param from_frame First global frame number that can be timestamped again.
      */
     void resetTimeAnchors(uint64_t from_frame)
     {
@@ -95,7 +105,10 @@ public:
 
     // ---- Interface the event detection uses (same as the mock) ----
 
-    /** @brief Global, monotonically increasing number of frames written in total. */
+    /**
+     * @brief Global, monotonically increasing number of frames written in total.
+     * @return The write index.
+     */
     uint64_t writeIndex() const
     {
         std::lock_guard lock(mutex_);
@@ -103,7 +116,9 @@ public:
     }
 
     /**
-     * @brief Waits until writeIndex() >= min_write_index, or until stop is requested.
+     * @brief Wait until writeIndex() >= min_write_index, or until stop is requested.
+     * @param min_write_index Write index to wait for.
+     * @param st Stop token that aborts the wait.
      * @return writeIndex(). Can be less than min_write_index if stop was requested.
      */
     uint64_t waitForFrames(uint64_t min_write_index, std::stop_token st) const
@@ -114,7 +129,10 @@ public:
     }
 
     /**
-     * @brief Copies @p count frames starting at global frame number @p start to @p dst.
+     * @brief Copy @p count frames starting at global frame number @p start to @p dst.
+     * @param start Global frame number of the first frame.
+     * @param count Number of frames to copy.
+     * @param dst Destination with room for count frames.
      * @return false if some of them are not written yet or already overwritten.
      */
     bool copyFrames(uint64_t start, std::size_t count, Frame *dst) const
@@ -137,7 +155,8 @@ public:
      * Fits a straight line through the recent anchors (least squares). The slope
      * is the real sample period, which differs slightly from 1/sample_rate
      * because the I2S clock crystal is not exact.
-     *
+     * @param frame Global frame number.
+     * @param t_ns Set to the timestamp in ns on success.
      * @return false if there are too few anchors, or the frame is from before
      *         the last overrun or clock jump.
      */
@@ -152,7 +171,12 @@ public:
     }
 
 private:
-    /** @brief Least-squares line through the anchors, evaluated at @p frame. Mutex must be held. */
+    /**
+     * @brief Least-squares line through the anchors, evaluated at @p frame. Mutex must be held.
+     * @param frame Global frame number.
+     * @param t_ns Set to the timestamp in ns.
+     * @return Always true.
+     */
     bool FitLocked(uint64_t frame, int64_t &t_ns) const
     {
         // Work relative to the first anchor: absolute ns values are too large
@@ -187,11 +211,11 @@ private:
         return true;
     }
 
-    mutable std::mutex mutex_;
-    mutable std::condition_variable_any cv_;
-    std::vector<Frame> data_;
-    uint64_t write_ = 0;
-    uint32_t sample_rate_;
-    std::deque<TIME_ANCHOR> anchors_;
-    uint64_t valid_from_frame_ = 0;
+    mutable std::mutex mutex_; ///< Protects all members below.
+    mutable std::condition_variable_any cv_; ///< Wakes readers in waitForFrames().
+    std::vector<Frame> data_; ///< Frames, used as a ring buffer.
+    uint64_t write_ = 0; ///< Global write index (frames written in total).
+    uint32_t sample_rate_; ///< Nominal sample rate in Hz.
+    std::deque<TIME_ANCHOR> anchors_; ///< Recent time anchors, oldest first.
+    uint64_t valid_from_frame_ = 0; ///< First frame that can be timestamped.
 };
