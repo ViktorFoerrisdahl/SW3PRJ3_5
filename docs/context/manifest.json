@@ -30,6 +30,16 @@
     ]
   },
   {
+    "source": "Construction/Domænemodel.drawio",
+    "sha256": "793de872170607eb4878e80695e73aa1c2748d463657191f3d7c0ce9d444495e",
+    "output": "dom-nemodel--bb6bd06bde3ae3e7.md",
+    "output_sha256": "ae01812054ed070d7ddbaeafdad9539a736b92d0aa408c6106b5001c9637c063",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
     "source": "Construction/SD UC1 Lokaliser lydhændelse.drawio",
     "sha256": "199dd938c06aaf6b7366846391248d37d1900aaa7a26c6698280e576e82a5be6",
     "output": "sd-uc1-lokaliser-lydh-ndelse--5b999b29003084f5.md",
@@ -225,9 +235,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "40df624167d99c94bb95b0ddb8cbc64b5d8b35571557c2a2f33e49852cee79f1",
+    "sha256": "3eaa2f194885128ec0613d19b7b5945af23bf1e84b871fc3f9dc41858013365b",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "adcd2d0e9a8d8084dc00148e5d64be1a8e439f7a4212a3286e2edaca648f3e43",
+    "output_sha256": "de66432a6b4a97009a6e72fddfa892fa326501763c3599fdc4e326b549f64d83",
     "status": "klar til læsning",
     "notes": []
   },
@@ -284,6 +294,14 @@
     "sha256": "cad3c57f3f26eb99ec16eecdc566777bdaee5f77bc48cabf9577c492d253423f",
     "output": "referat-af-sprint-3--c7113cabbb5a913d.md",
     "output_sha256": "d5ec6c99967804de1e0de39f30fc3c45fd4a260f5542169ad566a648e9f429cc",
+    "status": "tekst kopieret",
+    "notes": []
+  },
+  {
+    "source": "Referater/Sprintbeskrivelse fra brightspace.txt",
+    "sha256": "217df0672c33ffa6328787170aca6714fa7c570e09b3927266909bbe8ee1f2fe",
+    "output": "sprintbeskrivelse-fra-brightspace--7890871fe1a1363b.md",
+    "output_sha256": "4728d045fe6235eb59e46d0d66a07d23343ef39d64c774b114c5b51e01d2772c",
     "status": "tekst kopieret",
     "notes": []
   },

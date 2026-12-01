@@ -20,6 +20,7 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [Construction/Activity diagram TCP (kode).drawio](Construction/Activity%20diagram%20TCP%20%28kode%29.drawio)
 - [construction/BDD-ATLAS.drawio](construction/BDD-ATLAS.drawio)
 - [construction/Deployment Diagram.drawio](construction/Deployment%20Diagram.drawio)
+- [Construction/Domænemodel.drawio](Construction/Dom%C3%A6nemodel.drawio)
 - [construction/IBD-ATLAS.drawio](construction/IBD-ATLAS.drawio)
 - [construction/Package diagram.drawio](construction/Package%20diagram.drawio)
 - [Construction/SD UC1 Lokaliser lydhændelse.drawio](Construction/SD%20UC1%20Lokaliser%20lydh%C3%A6ndelse.drawio)
@@ -60,5 +61,6 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [Referater/Referat af sprint 1.txt](Referater/Referat%20af%20sprint%201.txt)
 - [Referater/referat af sprint 2.txt](Referater/referat%20af%20sprint%202.txt)
 - [Referater/Referat af sprint 3.txt](Referater/Referat%20af%20sprint%203.txt)
+- [Referater/Sprintbeskrivelse fra brightspace.txt](Referater/Sprintbeskrivelse%20fra%20brightspace.txt)
 
 <!-- END GENERATED NAVIGATION -->
