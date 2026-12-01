@@ -11,19 +11,32 @@
 
 #include "detected_event.h" // DetectedEvent (fra common/detected_event.h)
 
-// To hændelser fra hver sin node, som hører til samme klap.
-// Vektoren har altid størrelse 2, og [0] er altid hændelsen fra noden med
-// det laveste node_id.
+/**
+ * @brief Two events from different nodes that belong to the same clap.
+ *
+ * Always size 2, and [0] is the event from the node with the lowest node_id.
+ */
 using EventPair = std::vector<DetectedEvent>;
 
-// Trådsikker kø mellem OrchestratorTCP (producent) og TDOA (forbruger).
-// Er køen fuld, smides det ældste par væk, så det nyeste altid kommer med.
+/**
+ * @class EventPairQueue
+ * @brief Thread-safe queue from OrchestratorTCP (producer) to TDOA (consumer).
+ *
+ * When the queue is full, the oldest pair is dropped, so the newest always gets through.
+ */
 class EventPairQueue
 {
 public:
+	/**
+	 * @brief Create the queue.
+	 * @param max_size Max number of pairs, 0 = unlimited.
+	 */
 	explicit EventPairQueue(std::size_t max_size) : max_size_(max_size) {}
 
-	// Lægger et par i køen og vækker en ventende forbruger.
+	/**
+	 * @brief Push a pair and wake a waiting consumer. Drops the oldest pair if full.
+	 * @param pair Pair to push (moved).
+	 */
 	void push(EventPair &&pair)
 	{
 		{
@@ -38,8 +51,11 @@ public:
 		cv_.notify_one();
 	}
 
-	// Venter på næste par. Returnerer std::nullopt, hvis der anmodes om
-	// stop (via stop_token), før der kommer et par.
+	/**
+	 * @brief Wait for the next pair.
+	 * @param st Stop token that aborts the wait.
+	 * @return The pair, or std::nullopt if stop is requested before a pair arrives.
+	 */
 	std::optional<EventPair> pop(std::stop_token st)
 	{
 		std::unique_lock lock(mutex_);
@@ -53,7 +69,10 @@ public:
 		return pair;
 	}
 
-	// Henter et par uden at vente, hvis der er et.
+	/**
+	 * @brief Get a pair without waiting.
+	 * @return The pair, or std::nullopt if the queue is empty.
+	 */
 	std::optional<EventPair> tryPop()
 	{
 		std::lock_guard lock(mutex_);
@@ -66,13 +85,20 @@ public:
 		return pair;
 	}
 
+	/**
+	 * @brief Number of pairs in the queue.
+	 * @return Current queue size.
+	 */
 	std::size_t size() const
 	{
 		std::lock_guard lock(mutex_);
 		return queue_.size();
 	}
 
-	// Antal par der er smidt væk, fordi køen var fuld.
+	/**
+	 * @brief Number of pairs dropped because the queue was full.
+	 * @return Drop counter.
+	 */
 	uint64_t dropped() const
 	{
 		std::lock_guard lock(mutex_);
@@ -80,9 +106,9 @@ public:
 	}
 
 private:
-	mutable std::mutex mutex_;
-	std::condition_variable_any cv_; // _any, så pop() kan afbrydes med en stop_token
-	std::deque<EventPair> queue_;
-	std::size_t max_size_;
-	uint64_t dropped_ = 0;
+	mutable std::mutex mutex_; ///< Protects queue_ and dropped_.
+	std::condition_variable_any cv_; ///< _any, so pop() can be aborted with a stop_token.
+	std::deque<EventPair> queue_; ///< Queued pairs, oldest first.
+	std::size_t max_size_; ///< Max number of pairs, 0 = unlimited.
+	uint64_t dropped_ = 0; ///< Number of dropped pairs.
 };
