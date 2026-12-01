@@ -60,6 +60,26 @@
     ]
   },
   {
+    "source": "Construction/alsa_til_frame.drawio",
+    "sha256": "7ceaf1ac35dfdd78a77287511f14f41b760dec29903d37e1418dd06c5deb5fec",
+    "output": "alsa-til-frame--38196bc298c12988.md",
+    "output_sha256": "433a50882bc62674d85a271f15f01c78983d5bfa228e85b6446ee6d6d7f34a62",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/datatyper.drawio",
+    "sha256": "7311ed8d58f8e51b94269d8beb9cb73df953075ea13e7fb4eee3521a4e7c8aab",
+    "output": "datatyper--b5bec4aac4a66c8e.md",
+    "output_sha256": "fd47fa14224078527f88f6e11f448d69121419f1c669cd7a3f338207da96a7ee",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
     "source": "Elaboration E1/Domænemodel.url",
     "sha256": "c667e9f772556e53154cdb90106a89e8b92b49bb8654072cbe2a370cb746f24f",
     "output": "dom-nemodel--28236135411e0141.md",
@@ -245,9 +265,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "98134f250a8e96268675d125b0cacef9ac4728d94a662ff41cce7b0e7866742e",
+    "sha256": "6a09ee0a5957e76e3dff07d763672d8d1a1f136cf87fac61afdbaceb508136e3",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "7d75cd40051e7fc8a83ca7e9d5ebd347e8573205b33c6a1a61db128555f9aa0b",
+    "output_sha256": "7fa661ff6d9c77be5a580402a3bc2a453b4585f2761ffe77343beedfa4fc05c2",
     "status": "klar til læsning",
     "notes": []
   },
