@@ -40,6 +40,7 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Referater/Referat #5 - 25-09-2026.docx](../Referater/Referat%20%235%20-%2025-09-2026.docx) | [Læs](referat-5-25-09-2026--01957541a68ea745.md) | klar til læsning |
 | [Referater/Referat af sprint 1.txt](../Referater/Referat%20af%20sprint%201.txt) | [Læs](referat-af-sprint-1--818e92b490a4ebdd.md) | tekst kopieret |
 | [Referater/Referat af sprint 3.txt](../Referater/Referat%20af%20sprint%203.txt) | [Læs](referat-af-sprint-3--c7113cabbb5a913d.md) | tekst kopieret |
+| [Referater/Sprintbeskrivelse fra brightspace.txt](../Referater/Sprintbeskrivelse%20fra%20brightspace.txt) | [Læs](sprintbeskrivelse-fra-brightspace--7890871fe1a1363b.md) | tekst kopieret |
 | [Referater/referat af sprint 2.txt](../Referater/referat%20af%20sprint%202.txt) | [Læs](referat-af-sprint-2--579a821d1142525b.md) | tekst kopieret |
 | [construction/Activity diagram orchestrator_WIP.drawio](../construction/Activity%20diagram%20orchestrator_WIP.drawio) | [Læs](activity-diagram-orchestrator-wip--17cdec5e94030dcf.md) | manuel læsning kræves |
 | [construction/BDD-ATLAS.drawio](../construction/BDD-ATLAS.drawio) | [Læs](bdd-atlas--10871c22180e6716.md) | manuel læsning kræves |
