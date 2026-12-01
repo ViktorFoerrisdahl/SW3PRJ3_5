@@ -38,7 +38,7 @@ void tdoa::GridSearch(const std::vector<MIC_POSITION> &mics, const std::vector<d
 
                 current_error += std::pow(theoretical_diff - measured_diff, 2); // Comparing the two differences with Sum of Squared Errors (SSE)
             }
-            
+
             if (current_error < min_error) // Using SSE to find the lowest sum, which will give the most likely (x,y) coordinate
             {
                 min_error = current_error;
@@ -139,7 +139,7 @@ double tdoa::SolvePosition(const std::vector<MIC_POSITION> &mics, const std::vec
     tdoa::GridSearch(mics, tdoa_s, x_m, y_m); // Call grid search (initial guess)
 
     double rms = tdoa::GaussNewton(mics, tdoa_s, x_m, y_m); // Refine the grid search guess, keep the error
-    
+
     return rms;  // Return rms value
 }
 
@@ -165,13 +165,13 @@ size_t tdoa::FindOnset(const DetectedEvent &event, int channel)
 
     // Number of samples used for the noise measurement (fewer if the buffer is shorter)
     size_t noise_n = std::min<size_t>(NOISE_SAMPLES, samples.size());
-    
+
     // RMS of the start of the buffer (pre-trigger silence): square, average, square root
     for (size_t n = 0; n < noise_n; n++){
         noise += samples[n] * samples[n];
     }
     noise = std::sqrt(noise / noise_n);
-    
+
     // Peak: largest absolute sample in the buffer (the loudest point of the sound)
     for (double s : samples){
         peak = std::max(peak, std::abs(s));
@@ -180,7 +180,7 @@ size_t tdoa::FindOnset(const DetectedEvent &event, int channel)
     // Onset: first sample clearly above the noise
     double threshold = std::max(ONSET_FRACTION * peak, NOISE_FACTOR * noise);
     size_t onset = 0;
-    
+
     // Step forward until the first sample above the threshold (stops at the end if none is found)
     while (onset < samples.size() && std::abs(samples[onset]) <= threshold){
         onset++;
@@ -214,9 +214,9 @@ TDOA_RESULT tdoa::ComputePosition(const std::vector<DetectedEvent> &events, cons
             arrival_s.push_back(buffer_start_s + (double)onset / event.sample_rate);
         }
     }
-    
-    // Needs four mics: If not abandon 
-    if (positions.size() < 4){ 
+
+    // Needs four mics: If not abandon
+    if (positions.size() < 4){
         std::cerr << "Result invalid: only " << positions.size() << " mics\n";
         return result;
     }
@@ -233,7 +233,7 @@ TDOA_RESULT tdoa::ComputePosition(const std::vector<DetectedEvent> &events, cons
     if (rms < MAX_RESIDUAL_M) {
         result.valid = true;
     }
-    else { 
+    else {
         result.valid = false;
         std::cerr << "Event rejected: residual RMS above limit, not plotted. RMS value: " << rms << "\n";
     }
