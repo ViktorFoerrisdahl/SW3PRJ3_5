@@ -2,21 +2,28 @@
 
 #include <cstdint>
 
-// Fjerner DC-offset fra én kanal med et løbende gennemsnit (1.-ordens filter):
-//
-//   mean_ny = mean_gammel + (x - mean_gammel) / 2^k
-//   y       = x - mean_ny
-//
-// Gennemsnittet gemmes som fast-komma-tal (acc = mean · 2^k), så der kun
-// bruges heltal: én subtraktion, ét skift og én addition pr. sample.
-// Med en lang tidskonstant (stort k) flytter et klap på få ms næsten ikke
-// gennemsnittet, mens en langsom drift i offset følges.
+/**
+ * @class DcRemover
+ * @brief Removes DC offset from one channel with a running mean (1st-order filter).
+ *
+ * mean_new = mean_old + (x - mean_old) / 2^k and y = x - mean_new.
+ * The mean is stored in fixed point (acc = mean * 2^k), so only integer
+ * operations are used. With a large k a short clap barely moves the mean,
+ * while slow offset drift is followed.
+ */
 class DcRemover {
 public:
+    /**
+     * @brief Create the filter.
+     * @param k Shift that sets the time constant (about 2^k samples).
+     */
     explicit DcRemover(int k) : k_(k) {}
 
-    // Tager ét sample (allerede skiftet ned til 18 bit) og returnerer det
-    // uden DC-offset. Resultatet kan ligge mellem ca. -2^18 og 2^18.
+    /**
+     * @brief Remove the DC offset from one sample.
+     * @param x Sample already shifted down to 18 bits.
+     * @return Sample without DC offset, roughly in [-2^18, 2^18].
+     */
     int32_t process(int32_t x) {
         if (!initialized_) {
             // Start gennemsnittet på det første sample i stedet for 0, så
@@ -30,11 +37,11 @@ public:
         return x - static_cast<int32_t>(acc_ >> k_);
     }
 
-    // Glemmer gennemsnittet, så det startes forfra på næste sample.
+    /** @brief Forget the mean, so it restarts on the next sample. */
     void reset() { initialized_ = false; }
 
 private:
-    int k_;
-    int64_t acc_ = 0; // accumulator
-    bool initialized_ = false;
+    int k_; ///< Time constant shift k.
+    int64_t acc_ = 0; ///< Mean in fixed point (mean * 2^k).
+    bool initialized_ = false; ///< true once the first sample has been seen.
 };
