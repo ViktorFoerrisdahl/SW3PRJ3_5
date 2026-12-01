@@ -19,13 +19,14 @@ class tdoa
 {
 
 private:
-    // Onset detection (first arrival of the sound)
-    static constexpr size_t NOISE_SAMPLES = 128;   // Start of buffer used as noise reference (2.7 ms at 48 kHz)
-    static constexpr double ONSET_FRACTION = 0.2;  // Onset at 20% of the peak...
-    static constexpr double NOISE_FACTOR = 6.0;    // ...but at least 6x the noise
-    static constexpr double MAX_RESIDUAL_M = 0.15; //Max allowed in metres (15 cm)
+    // Initialise fixed values for tdoa calculation
+    static constexpr size_t NOISE_SAMPLES = 128;       // Start of buffer used as noise reference (2.7 ms at 48 kHz)
+    static constexpr double ONSET_FRACTION = 0.2;      // Onset at 20% of the peak...
+    static constexpr double NOISE_FACTOR = 6.0;        // ...but at least 6x the noise
+    static constexpr double MAX_RESIDUAL_M = 0.15;     // Max allowed in metres (15 cm)
+    static constexpr double GRID_STEP_M = 0.20;        // 20 cm between grid points
 
-    //Initiliaze functions
+    //Initiliase functions
     static const MIC_POSITION* FindMic(const std::vector<MIC_POSITION> &mics, const uint16_t &node_id, const uint16_t &channel);
     static size_t FindOnset(const DetectedEvent &event, int channel);
     static void GridSearch(const std::vector<MIC_POSITION> &mics, const std::vector<double> &tdoa_s, double &x_m, double &y_m);

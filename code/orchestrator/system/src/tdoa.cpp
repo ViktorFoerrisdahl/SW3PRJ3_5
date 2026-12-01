@@ -20,10 +20,22 @@ void tdoa::GridSearch(const std::vector<MIC_POSITION> &mics, const std::vector<d
 {
     double min_error = std::numeric_limits<double>::max(); // Maximum limit
 
-    // For x and y move 20 cm in the grid (0.20 m)
-    for (double x = 0.0; x < 3.0; x += 0.20)
+    // Find min and max values for x and y
+    double min_x = mics[0].x_m; double max_x = mics[0].x_m; // Initialise x 
+    double min_y = mics[0].y_m; double max_y = mics[0].y_m; // Initialise y
+    
+    // Loop through mics and overwrite min and max values
+    for (const auto &mic : mics){
+        std::max(max_x, mic.x_m);
+        std::max(max_y, mic.y_m);
+        std::min(min_x, mic.x_m);
+        std::min(min_y, mic.y_m);
+    }
+
+    // For x and y move 20 cm in the grid
+    for (double x = min_x; x < max_x; x += GRID_STEP_M)
     {
-        for (double y = 0.0; y < 3.0; y += 0.20)
+        for (double y = min_y; y < max_y; y += GRID_STEP_M)
         {
             double current_error = 0.0; // Current error to be measured for the given x and y values
 
