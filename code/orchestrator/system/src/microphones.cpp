@@ -4,10 +4,6 @@
 #include "plot.h"
 #include "menu1.h"
 
-microphones::microphones(int amount) : AmountOfMicrophones_(amount)
-{
-}
-
 void microphones::replace(std::vector<MIC_POSITION> newMics)
 {
     std::lock_guard<std::mutex> lock(dataLock_);

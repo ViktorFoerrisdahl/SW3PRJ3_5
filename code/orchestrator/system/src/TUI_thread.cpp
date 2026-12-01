@@ -27,7 +27,7 @@ void init_TUI()
     while (ATLAS_RUNNING)
     {
     
-        microphones mics{0};
+        microphones mics;
         
         mics.inputMics();
 
