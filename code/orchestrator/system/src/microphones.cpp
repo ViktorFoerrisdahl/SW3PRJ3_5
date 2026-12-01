@@ -39,11 +39,21 @@ void microphones::inputMics()
         {
             MIC_POSITION tempMicPos;
             std::cout << "What is the x position of microphone " << i << "?: \n";
-            int temp_x_y{};
+            double temp_x_y{};
             std::cin >> temp_x_y;
+            while (temp_x_y < 0)
+            {
+                std::cout << "Position can't be a negative number! Try again \n";
+                std::cin >> temp_x_y;
+            }
             tempMicPos.x_m = temp_x_y;
             std::cout << "What is the y position of microphone " << i << "?: \n";
             std::cin >> temp_x_y;
+            while (temp_x_y < 0)
+            {
+                std::cout << "Position can't be a negative number! Try again \n";
+                std::cin >> temp_x_y;
+            }
             tempMicPos.y_m = temp_x_y;
             if (i < 2)
             {
