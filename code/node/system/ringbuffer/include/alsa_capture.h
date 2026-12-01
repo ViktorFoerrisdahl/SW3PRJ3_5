@@ -36,7 +36,12 @@ struct ALSA_CONFIG
 class AlsaCapture
 {
 public:
+    /**
+     * @brief Create the capture.
+     * @param rb Ring buffer to write frames to (not owned).
+     */
     explicit AlsaCapture(RingBuffer &rb) : rb_(rb) {}
+    /** @brief Stop and close the ALSA device if it is open. */
     ~AlsaCapture();
 
     AlsaCapture(const AlsaCapture &) = delete;
@@ -51,7 +56,8 @@ public:
     bool open(const ALSA_CONFIG &config, std::string &error);
 
     /**
-     * @brief Capture loop. Runs until stop is requested or an unrecoverable error.
+     * @brief Capture loop. Runs until stop is requested or an unrecoverable error occurs.
+     * @param st Stop token that ends the loop.
      * @return false if it stopped because of an error.
      */
     bool run(std::stop_token st);
@@ -60,11 +66,12 @@ public:
     uint64_t overrunCount() const { return overruns_; }
 
 private:
+    /** @brief Record a time anchor (frame number + synced time) in the ring buffer. */
     void RecordTimeAnchor();
 
-    RingBuffer &rb_;
-    snd_pcm_t *pcm_ = nullptr;
-    snd_pcm_status_t *status_ = nullptr;
-    snd_pcm_uframes_t period_frames_ = 0;
-    uint64_t overruns_ = 0;
+    RingBuffer &rb_; ///< Ring buffer to write to (not owned).
+    snd_pcm_t *pcm_ = nullptr; ///< ALSA PCM handle, nullptr = not open.
+    snd_pcm_status_t *status_ = nullptr; ///< Reusable ALSA status object.
+    snd_pcm_uframes_t period_frames_ = 0; ///< Frames per period.
+    uint64_t overruns_ = 0; ///< Number of overruns since start.
 };
