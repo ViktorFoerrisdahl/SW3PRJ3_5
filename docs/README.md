@@ -48,6 +48,7 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [rapport/bilag/ATLAS systemskitse.png](rapport/bilag/ATLAS%20systemskitse.png)
 - [rapport/bilag/aulogo_dk_var2_blaa.png](rapport/bilag/aulogo_dk_var2_blaa.png)
 - [rapport/bilag/ausegl_blaa.png](rapport/bilag/ausegl_blaa.png)
+- [rapport/bilag/Github commit graph.svg](rapport/bilag/Github%20commit%20graph.svg)
 - [rapport/kravanalyse.tex](rapport/kravanalyse.tex)
 - [rapport/projektformulering.tex](rapport/projektformulering.tex)
 - [rapport/tekniskanalyse/Hændelsesdetektering.tex](rapport/tekniskanalyse/H%C3%A6ndelsesdetektering.tex)
