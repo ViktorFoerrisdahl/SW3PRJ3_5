@@ -129,6 +129,7 @@ def update_plot():
                     data_event_id.clear()
                     data_x_array.clear()
                     data_y_array.clear()
+                    data_rms_value.clear()
                 for mic in range(int(new_data[1])):
                     mic_x_array.append(float(new_data[2 + mic * 2]))
                     mic_y_array.append(float(new_data[3 + mic * 2]))
