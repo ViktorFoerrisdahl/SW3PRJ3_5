@@ -337,9 +337,9 @@
   },
   {
     "source": "construction/Package diagram.drawio",
-    "sha256": "88826dc01a3332f729ea05d488cac5902797751185d7965c872c07906f7c9e10",
+    "sha256": "56c1e77d1c9db7e4e60909c0fa62f3587aee53984fd7c8cdb57fb977fb582189",
     "output": "package-diagram--ed503d2bc63cea95.md",
-    "output_sha256": "adeef5aeaeceaae9eede6b3ade27b409748fe61a28b6ecddc52fb6c27e63203b",
+    "output_sha256": "f71ba3b920e043c142c594528b34d0a0ca74bd2064f56ef15df03281aea18fb6",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
