@@ -89,8 +89,6 @@ void plot::stopPyPlot()
 
 void plot::EnterNewMics(microphones &mics)
 {
-	mics.inputMics();
-
 	std::string NEWMICS;
 	NEWMICS.append("MICS");
 	NEWMICS.append(" ");

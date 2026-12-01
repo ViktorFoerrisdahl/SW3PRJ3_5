@@ -30,10 +30,30 @@
     ]
   },
   {
+    "source": "Construction/Domænemodel.drawio",
+    "sha256": "793de872170607eb4878e80695e73aa1c2748d463657191f3d7c0ce9d444495e",
+    "output": "dom-nemodel--bb6bd06bde3ae3e7.md",
+    "output_sha256": "ae01812054ed070d7ddbaeafdad9539a736b92d0aa408c6106b5001c9637c063",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
     "source": "Construction/SD UC1 Lokaliser lydhændelse.drawio",
     "sha256": "199dd938c06aaf6b7366846391248d37d1900aaa7a26c6698280e576e82a5be6",
     "output": "sd-uc1-lokaliser-lydh-ndelse--5b999b29003084f5.md",
     "output_sha256": "b761591e78c559636f0c3953fd8a1657ea5fb96603e9ebe8d1753ffbe13954b6",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/UML_klassediagram_NODE_old.drawio",
+    "sha256": "5a34b326f566dd46c1d224fe73d37498a20dc9acaf1a2e718fc9e92f38f83fb0",
+    "output": "uml-klassediagram-node-old--3b45baa42dca7cf4.md",
+    "output_sha256": "274abbc2eba16547a6cdf61afac317ea002c0be06346623cf23b8ebc303f46c4",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -225,9 +245,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "40df624167d99c94bb95b0ddb8cbc64b5d8b35571557c2a2f33e49852cee79f1",
+    "sha256": "98134f250a8e96268675d125b0cacef9ac4728d94a662ff41cce7b0e7866742e",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "adcd2d0e9a8d8084dc00148e5d64be1a8e439f7a4212a3286e2edaca648f3e43",
+    "output_sha256": "7d75cd40051e7fc8a83ca7e9d5ebd347e8573205b33c6a1a61db128555f9aa0b",
     "status": "klar til læsning",
     "notes": []
   },
@@ -288,6 +308,14 @@
     "notes": []
   },
   {
+    "source": "Referater/Sprintbeskrivelse fra brightspace.txt",
+    "sha256": "217df0672c33ffa6328787170aca6714fa7c570e09b3927266909bbe8ee1f2fe",
+    "output": "sprintbeskrivelse-fra-brightspace--7890871fe1a1363b.md",
+    "output_sha256": "4728d045fe6235eb59e46d0d66a07d23343ef39d64c774b114c5b51e01d2772c",
+    "status": "tekst kopieret",
+    "notes": []
+  },
+  {
     "source": "Referater/referat af sprint 2.txt",
     "sha256": "c791e440cb3949909275344c8427dbb71f1838183f18e3f9d0d0a54803657315",
     "output": "referat-af-sprint-2--579a821d1142525b.md",
@@ -337,9 +365,9 @@
   },
   {
     "source": "construction/Package diagram.drawio",
-    "sha256": "42b44ff412f4d8ee91a96b078c909c69c0c4fd3b8ee2ab098a7bbbef62d6d5ec",
+    "sha256": "56c1e77d1c9db7e4e60909c0fa62f3587aee53984fd7c8cdb57fb977fb582189",
     "output": "package-diagram--ed503d2bc63cea95.md",
-    "output_sha256": "18391f0591f05a94d038beead448b6fbbb98c433d813d6ffc15fa3bf8f73f658",
+    "output_sha256": "f71ba3b920e043c142c594528b34d0a0ca74bd2064f56ef15df03281aea18fb6",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -347,9 +375,9 @@
   },
   {
     "source": "construction/UML_klassediagram_NODE.drawio",
-    "sha256": "5a34b326f566dd46c1d224fe73d37498a20dc9acaf1a2e718fc9e92f38f83fb0",
+    "sha256": "686f2ce59a1c55956e4f08edd8d5fff2d82252b7fbac612547a88e065591b083",
     "output": "uml-klassediagram-node--8aa3364638b772cf.md",
-    "output_sha256": "d2d37dae7c5cabb96cb17b0fed437ac297f40638656f51f9827256e1719afdb7",
+    "output_sha256": "5acfb9e302c8683fad2f551020975fa1dc5196da7610ab73daa4824641f542f5",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
