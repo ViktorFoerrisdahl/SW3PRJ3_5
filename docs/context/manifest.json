@@ -225,9 +225,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "21e500dc62526fa451c5e10bdcac7a7d58696f7ae4db3241c63844674ecdd3c4",
+    "sha256": "40df624167d99c94bb95b0ddb8cbc64b5d8b35571557c2a2f33e49852cee79f1",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "77818654f40ff023122a20ea0cb2c2edacc8e2c5efcfb1679480503aa0b5b987",
+    "output_sha256": "adcd2d0e9a8d8084dc00148e5d64be1a8e439f7a4212a3286e2edaca648f3e43",
     "status": "klar til læsning",
     "notes": []
   },
@@ -374,6 +374,17 @@
     "status": "billede med OCR",
     "notes": [
       "OCR markerer 115 af 145 ord som usikre; sammenhold dem med den viste illustration.",
+      "OCR gengiver tekst, ikke pile, geometri eller relationer. Brug den viste illustration til visuel information."
+    ]
+  },
+  {
+    "source": "rapport/bilag/Github commit graph.svg",
+    "sha256": "11d2e4ba2a05aefca43326829b8012f366db1bde4032d8f247827612bb8ada40",
+    "output": "github-commit-graph--12b993aa0c88b22f.md",
+    "output_sha256": "ee96706b0fe2d241f454dcba0a0cfbc5d6e540f37d4bf711a6523c2bed665ea3",
+    "status": "billede",
+    "notes": [
+      "OCR kunne ikke læse dette billedformat; billedet er vist ovenfor.",
       "OCR gengiver tekst, ikke pile, geometri eller relationer. Brug den viste illustration til visuel information."
     ]
   },

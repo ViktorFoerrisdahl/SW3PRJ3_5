@@ -49,6 +49,7 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [construction/UML_klassediagram_NODE.drawio](../construction/UML_klassediagram_NODE.drawio) | [Læs](uml-klassediagram-node--8aa3364638b772cf.md) | manuel læsning kræves |
 | [construction/tegnet_udkast_softwarearkitekttur_node.jpeg](../construction/tegnet_udkast_softwarearkitekttur_node.jpeg) | [Læs](tegnet-udkast-softwarearkitekttur-node--26bf1d8f4377f069.md) | billede med OCR |
 | [rapport/bilag/ATLAS systemskitse.png](../rapport/bilag/ATLAS%20systemskitse.png) | [Læs](atlas-systemskitse--093af2fc393c2103.md) | billede med OCR |
+| [rapport/bilag/Github commit graph.svg](../rapport/bilag/Github%20commit%20graph.svg) | [Læs](github-commit-graph--12b993aa0c88b22f.md) | billede |
 | [rapport/bilag/aulogo_dk_var2_blaa.png](../rapport/bilag/aulogo_dk_var2_blaa.png) | [Læs](aulogo-dk-var2-blaa--15360835d25d0fe8.md) | billede med OCR |
 | [rapport/bilag/ausegl_blaa.png](../rapport/bilag/ausegl_blaa.png) | [Læs](ausegl-blaa--776324719b80f4ff.md) | billede med OCR |
 | [rapport/kravanalyse.tex](../rapport/kravanalyse.tex) | [Læs](kravanalyse--ce9a3597f7b7d747.md) | manuel læsning kræves |
