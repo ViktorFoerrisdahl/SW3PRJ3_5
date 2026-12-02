@@ -12,8 +12,14 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Construction/Activity diagram node.drawio](../Construction/Activity%20diagram%20node.drawio) | [Læs](activity-diagram-node--858746c70587b0e6.md) | manuel læsning kræves |
 | [Construction/Activity diagram orchestrator v4.drawio](../Construction/Activity%20diagram%20orchestrator%20v4.drawio) | [Læs](activity-diagram-orchestrator-v4--3a89febe6a5b8bbb.md) | manuel læsning kræves |
 | [Construction/Domænemodel.drawio](../Construction/Dom%C3%A6nemodel.drawio) | [Læs](dom-nemodel--bb6bd06bde3ae3e7.md) | manuel læsning kræves |
+| [Construction/SD Node.drawio](../Construction/SD%20Node.drawio) | [Læs](sd-node--4e388bf08af6fb26.md) | manuel læsning kræves |
+| [Construction/SD Orchestrator.drawio](../Construction/SD%20Orchestrator.drawio) | [Læs](sd-orchestrator--870c4d0edb8c3230.md) | manuel læsning kræves |
 | [Construction/SD UC1 Lokaliser lydhændelse.drawio](../Construction/SD%20UC1%20Lokaliser%20lydh%C3%A6ndelse.drawio) | [Læs](sd-uc1-lokaliser-lydh-ndelse--5b999b29003084f5.md) | manuel læsning kræves |
+| [Construction/SD UC2 Konfigurer opstilling.drawio](../Construction/SD%20UC2%20Konfigurer%20opstilling.drawio) | [Læs](sd-uc2-konfigurer-opstilling--1d51e44f4bbde04f.md) | manuel læsning kræves |
+| [Construction/SSD UC1 Lokaliser lydhændelse.drawio](../Construction/SSD%20UC1%20Lokaliser%20lydh%C3%A6ndelse.drawio) | [Læs](ssd-uc1-lokaliser-lydh-ndelse--5ca54e98ae2ba602.md) | manuel læsning kræves |
+| [Construction/SSD UC2 Konfigurer opstilling.drawio](../Construction/SSD%20UC2%20Konfigurer%20opstilling.drawio) | [Læs](ssd-uc2-konfigurer-opstilling--6e14369beaae9e45.md) | manuel læsning kræves |
 | [Construction/UML_klassediagram_NODE_old.drawio](../Construction/UML_klassediagram_NODE_old.drawio) | [Læs](uml-klassediagram-node-old--3b45baa42dca7cf4.md) | manuel læsning kræves |
+| [Construction/UML_klassediagram_ORCHESTRATOR.drawio](../Construction/UML_klassediagram_ORCHESTRATOR.drawio) | [Læs](uml-klassediagram-orchestrator--7f5aa733a07756a5.md) | manuel læsning kræves |
 | [Construction/alsa_til_frame.drawio](../Construction/alsa_til_frame.drawio) | [Læs](alsa-til-frame--38196bc298c12988.md) | manuel læsning kræves |
 | [Construction/datatyper.drawio](../Construction/datatyper.drawio) | [Læs](datatyper--b5bec4aac4a66c8e.md) | manuel læsning kræves |
 | [Elaboration E1/Domænemodel.url](../Elaboration%20E1/Dom%C3%A6nemodel.url) | [Læs](dom-nemodel--28236135411e0141.md) | manuel læsning kræves |
