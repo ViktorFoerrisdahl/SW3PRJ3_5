@@ -1,0 +1,51 @@
+name: Doxygen
+
+# Builds the Doxygen documentation from the headers and publishes it on GitHub Pages.
+# Requires: Settings -> Pages -> Build and deployment -> Source = GitHub Actions.
+on:
+  push:
+    branches: [develop]
+    paths:
+      - 'code/**'
+      - '.github/workflows/doxygen.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a running deployment is not cancelled
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Byg Doxygen
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Installér Doxygen og Graphviz
+        run: sudo apt-get update && sudo apt-get install -y doxygen graphviz
+      - name: Generér HTML
+        run: |
+          mkdir -p build/doxygen
+          doxygen code/tools/doxygen/Doxyfile
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/doxygen/html
+
+  deploy:
+    name: Udgiv på GitHub Pages
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
