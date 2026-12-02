@@ -31,6 +31,7 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [construction/tegnet_udkast_softwarearkitekttur_node.jpeg](construction/tegnet_udkast_softwarearkitekttur_node.jpeg)
 - [construction/UML_klassediagram_NODE.drawio](construction/UML_klassediagram_NODE.drawio)
 - [Construction/UML_klassediagram_NODE_old.drawio](Construction/UML_klassediagram_NODE_old.drawio)
+- [Construction/UML_klassediagram_ORCHESTRATOR.drawio](Construction/UML_klassediagram_ORCHESTRATOR.drawio)
 - [Elaboration E1/Domænemodel.url](Elaboration%20E1/Dom%C3%A6nemodel.url)
 - [Elaboration E2/Deployment diagram 29092026.png](Elaboration%20E2/Deployment%20diagram%2029092026.png)
 - [Elaboration E2/Mikrofon og Hændelsesdetektering/Hændelsesdetektering.docx](Elaboration%20E2/Mikrofon%20og%20H%C3%A6ndelsesdetektering/H%C3%A6ndelsesdetektering.docx)
