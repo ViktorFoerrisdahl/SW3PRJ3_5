@@ -82,6 +82,7 @@ public:
 
     /**
      * @brief Number of overruns since start. Should stay 0 in normal operation.
+     * @return ALSA overruns since the capture started.
      */
     uint64_t overrunCount() const { return overruns_; }
 

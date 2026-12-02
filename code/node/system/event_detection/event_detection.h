@@ -61,18 +61,22 @@ public:
 
     /**
      * @brief Number of events pushed to the queue. Thread-safe.
+     * @return Events sent since construction.
      */
     uint64_t eventsSent() const { return events_sent_; }
     /**
      * @brief Number of excerpts discarded (overwritten or without timestamp). Thread-safe.
+     * @return Discarded events since construction.
      */
     uint64_t eventsDiscarded() const { return events_discarded_; }
     /**
      * @brief Number of triggers where only one microphone crossed the threshold. Thread-safe.
+     * @return Unpaired triggers since construction.
      */
     uint64_t unpairedTriggers() const { return unpaired_triggers_; }
     /**
      * @brief Number of times the detector was overtaken by the writer. Thread-safe.
+     * @return Resyncs since construction.
      */
     uint64_t resyncs() const { return resyncs_; }
 
