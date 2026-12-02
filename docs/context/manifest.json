@@ -40,10 +40,60 @@
     ]
   },
   {
+    "source": "Construction/SD Node.drawio",
+    "sha256": "954a830a73321a3e359e29a8a3b78eeab2e771b391a6ecc7092a4613a4e05164",
+    "output": "sd-node--4e388bf08af6fb26.md",
+    "output_sha256": "e3de375656c7576fa609ce6fa687ae318f498f4ab0387cdd52ca0e2e5febe4f7",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/SD Orchestrator.drawio",
+    "sha256": "e19eb13904629133f48b2ef6427dc500347f44cd560f5f914bfc324eb9fbd55e",
+    "output": "sd-orchestrator--870c4d0edb8c3230.md",
+    "output_sha256": "ccaeff1a1b5c925ac7e45f0851bafd282695bee3ba5a049ea6fa5539732b5053",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
     "source": "Construction/SD UC1 Lokaliser lydhændelse.drawio",
-    "sha256": "199dd938c06aaf6b7366846391248d37d1900aaa7a26c6698280e576e82a5be6",
+    "sha256": "64d6d36fab18eac37f0ea62f1b9c60793212529c575391fb4e17fced12ce201c",
     "output": "sd-uc1-lokaliser-lydh-ndelse--5b999b29003084f5.md",
-    "output_sha256": "b761591e78c559636f0c3953fd8a1657ea5fb96603e9ebe8d1753ffbe13954b6",
+    "output_sha256": "d44a185ef49920bd93e648f4ddf9d1204191e6a183da531cf4e4673b426400c3",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/SD UC2 Konfigurer opstilling.drawio",
+    "sha256": "99090724b18be2d1ad966c1034cab995ddc991f5a814dc749a4f130855614d62",
+    "output": "sd-uc2-konfigurer-opstilling--1d51e44f4bbde04f.md",
+    "output_sha256": "833fa2f02e68fd6fca10e82e1700189f9123d0369e817dd6cf98050047a30901",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/SSD UC1 Lokaliser lydhændelse.drawio",
+    "sha256": "e1c78273f189ad1ba46822cd604baa86af587ff57d9e1d465c13ba2f36c4bda9",
+    "output": "ssd-uc1-lokaliser-lydh-ndelse--5ca54e98ae2ba602.md",
+    "output_sha256": "58dc36147f8617321860af75ddd4d77b25028cae57084f2ceb28bf3b6d5e4dfe",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/SSD UC2 Konfigurer opstilling.drawio",
+    "sha256": "022bde53431be476c72d2a479f86be28630d4a2bdf8c8c4c2b4c8b3dc32dd236",
+    "output": "ssd-uc2-konfigurer-opstilling--6e14369beaae9e45.md",
+    "output_sha256": "d89387bea67e4bd22c967e566d31b3a7656295c4ddcd87700f69d6013d56305d",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -275,9 +325,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "dc136108291a6ac810a7a472cf3802a86d94a4b08aaa8a26950b5f90cc41c733",
+    "sha256": "8d11364aa3e1cb0050c883bc64610de613e845c6f8a4ae9073c8e3a036885e91",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "dc5900727bb686fe8e6b83e4bfea38e4551f91fef89c39d05b57ee879f9884be",
+    "output_sha256": "cda812b3f3c6c89f82a20732f124a31e870ffdc3d48bd2fd1a2eacfe45a028b8",
     "status": "klar til læsning",
     "notes": []
   },
