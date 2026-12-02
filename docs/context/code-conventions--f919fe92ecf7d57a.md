@@ -3,7 +3,7 @@
 > Genereret fil. Ret originalen, ikke denne kopi.
 
 - Kilde: [Projektstyring/code-conventions.md](../Projektstyring/code-conventions.md)
-- SHA-256: `ca531321e472a006e87a58c3c8a52dd29441437114e1c90394f7eebf50893a86`
+- SHA-256: `c38239f87a5ef01b0ce313365c2ca3715dab98db3ec98ae5aa5a73f2cf0d7ac1`
 - Status: klar til læsning
 
 
@@ -40,7 +40,9 @@ Den tidligere README brugte staveformen »no_cammelcase_with_underscore«; tabel
 
 ## Doxygen i headerfiler
 
-Dokumentér grænseflader i headerfiler med Doxygen. Brug `@enum` og `@class` til typer, `@brief` til en kort forklaring, `@param` til parametre og `@return` til returværdien. Forklar relevante enheder, ejerskab og fejltilfælde.
+Dokumentér grænseflader i headerfiler med Doxygen. Brug `@enum`, `@struct` og `@class` til typer, `@brief` til en kort forklaring, `@details` til en længere beskrivelse, `@param` til parametre og `@return` til returværdien. Forklar relevante enheder, ejerskab og fejltilfælde.
+
+Alle Doxygen-kommentarer skrives som en blok over det, de beskriver: `/**` på egen linje, én linje pr. tag og `*/` på egen linje. Det gælder også medlemmer, enum-værdier og makroer. Brug ikke enlinjede `/** ... */` eller `///<` efter koden.
 
 ``` cpp
 /**
@@ -49,9 +51,20 @@ Dokumentér grænseflader i headerfiler med Doxygen. Brug `@enum` og `@class` ti
  */
 enum AUDIO_STATUS
 {
-    AUDIO_OK,       ///< A complete frame is available.
-    AUDIO_TIMEOUT,  ///< No frame arrived within the requested timeout.
-    AUDIO_ERROR     ///< The audio interface reported an error.
+    /**
+     * @brief A complete frame is available.
+     */
+    AUDIO_OK,
+
+    /**
+     * @brief No frame arrived within the requested timeout.
+     */
+    AUDIO_TIMEOUT,
+
+    /**
+     * @brief The audio interface reported an error.
+     */
+    AUDIO_ERROR
 };
 
 /**
