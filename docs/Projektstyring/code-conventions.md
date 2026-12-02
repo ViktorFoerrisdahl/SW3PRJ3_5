@@ -28,7 +28,9 @@ Den tidligere README brugte staveformen »no_cammelcase_with_underscore«; tabel
 
 ## Doxygen i headerfiler
 
-Dokumentér grænseflader i headerfiler med Doxygen. Brug `@enum` og `@class` til typer, `@brief` til en kort forklaring, `@param` til parametre og `@return` til returværdien. Forklar relevante enheder, ejerskab og fejltilfælde.
+Dokumentér grænseflader i headerfiler med Doxygen. Brug `@enum`, `@struct` og `@class` til typer, `@brief` til en kort forklaring, `@details` til en længere beskrivelse, `@param` til parametre og `@return` til returværdien. Forklar relevante enheder, ejerskab og fejltilfælde.
+
+Alle Doxygen-kommentarer skrives som en blok over det, de beskriver: `/**` på egen linje, én linje pr. tag og `*/` på egen linje. Det gælder også medlemmer, enum-værdier og makroer. Brug ikke enlinjede `/** ... */` eller `///<` efter koden.
 
 ```cpp
 /**
@@ -37,9 +39,20 @@ Dokumentér grænseflader i headerfiler med Doxygen. Brug `@enum` og `@class` ti
  */
 enum AUDIO_STATUS
 {
-    AUDIO_OK,       ///< A complete frame is available.
-    AUDIO_TIMEOUT,  ///< No frame arrived within the requested timeout.
-    AUDIO_ERROR     ///< The audio interface reported an error.
+    /**
+     * @brief A complete frame is available.
+     */
+    AUDIO_OK,
+
+    /**
+     * @brief No frame arrived within the requested timeout.
+     */
+    AUDIO_TIMEOUT,
+
+    /**
+     * @brief The audio interface reported an error.
+     */
+    AUDIO_ERROR
 };
 
 /**

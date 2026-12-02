@@ -13,7 +13,10 @@
 class plot
 {
 private:
-    int EventID_; ///< Event counter, starts at 0.
+    /**
+     * @brief Event counter, starts at 0.
+     */
+    int EventID_;
 
     /**
      * @brief Pipe to plot.py's stdin.

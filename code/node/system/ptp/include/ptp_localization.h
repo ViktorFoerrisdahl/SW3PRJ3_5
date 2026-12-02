@@ -6,14 +6,36 @@
 #include <array>
 #include <chrono>
 
-/** @brief Latest PTP status of one node. */
+/**
+ * @struct PTP_NODE_STATUS
+ * @brief Latest PTP status of one node.
+ */
 struct PTP_NODE_STATUS
 {
-    std::uint16_t node_id; ///< ID of the node.
-    std::int64_t offset_budget_ns; ///< Total PTP offset budget in ns.
-    bool synchronized; ///< true when the node's clock is synchronized.
-    std::chrono::steady_clock::time_point received_at; ///< Local time when the status was received.
-    bool connected; ///< false after the connection to the node is lost.
+    /**
+     * @brief ID of the node.
+     */
+    std::uint16_t node_id;
+
+    /**
+     * @brief Total PTP offset budget in ns.
+     */
+    std::int64_t offset_budget_ns;
+
+    /**
+     * @brief true when the node's clock is synchronized.
+     */
+    bool synchronized;
+
+    /**
+     * @brief Local time when the status was received.
+     */
+    std::chrono::steady_clock::time_point received_at;
+
+    /**
+     * @brief false after the connection to the node is lost.
+     */
+    bool connected;
 };
 
 /**

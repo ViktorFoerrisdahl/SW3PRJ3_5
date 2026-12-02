@@ -5,8 +5,7 @@
 /**
  * @class DcRemover
  * @brief Removes DC offset from one channel with a running mean (1st-order filter).
- *
- * mean_new = mean_old + (x - mean_old) / 2^k and y = x - mean_new.
+ * @details mean_new = mean_old + (x - mean_old) / 2^k and y = x - mean_new.
  * The mean is stored in fixed point (acc = mean * 2^k), so only integer
  * operations are used. With a large k a short clap barely moves the mean,
  * while slow offset drift is followed.
@@ -37,11 +36,24 @@ public:
         return x - static_cast<int32_t>(acc_ >> k_);
     }
 
-    /** @brief Forget the mean, so it restarts on the next sample. */
+    /**
+     * @brief Forget the mean, so it restarts on the next sample.
+     */
     void reset() { initialized_ = false; }
 
 private:
-    int k_; ///< Time constant shift k.
-    int64_t acc_ = 0; ///< Mean in fixed point (mean * 2^k).
-    bool initialized_ = false; ///< true once the first sample has been seen.
+    /**
+     * @brief Time constant shift k.
+     */
+    int k_;
+
+    /**
+     * @brief Mean in fixed point (mean * 2^k).
+     */
+    int64_t acc_ = 0;
+
+    /**
+     * @brief true once the first sample has been seen.
+     */
+    bool initialized_ = false;
 };

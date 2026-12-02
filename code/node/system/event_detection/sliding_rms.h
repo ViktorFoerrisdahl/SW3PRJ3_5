@@ -6,8 +6,7 @@
 /**
  * @class SlidingRms
  * @brief Sliding RMS window for one channel.
- *
- * For each new sample its square is added to the sum and the square of the
+ * @details For each new sample its square is added to the sum and the square of the
  * oldest sample is subtracted (sum_new = sum_old + x_n^2 - x_(n-N)^2), so the
  * window is not summed again. The square root is avoided by comparing the sum
  * directly with N * THRESHOLD_RAW^2.
@@ -28,8 +27,7 @@ public:
 
     /**
      * @brief Sum of the squares in the window.
-     *
-     * With 18-bit samples (up to ~2^18 after DC removal) even 240 squares give
+     * @details With 18-bit samples (up to ~2^18 after DC removal) even 240 squares give
      * ~1.6e13, far below the int64_t limit of ~9.2e18.
      * @return Sum of squares.
      */
@@ -41,12 +39,29 @@ public:
      */
     bool full() const { return count_ >= squares_.size(); }
 
-    /** @brief Empty the window. */
+    /**
+     * @brief Empty the window.
+     */
     void reset();
 
 private:
-    std::vector<int64_t> squares_;  ///< Squares in the window, used as a ring buffer.
-    std::size_t pos_ = 0;           ///< Position of the oldest square.
-    std::size_t count_ = 0;         ///< Number of samples added since reset.
-    int64_t sum_ = 0; ///< Current sum of squares.
+    /**
+     * @brief Squares in the window, used as a ring buffer.
+     */
+    std::vector<int64_t> squares_;
+
+    /**
+     * @brief Position of the oldest square.
+     */
+    std::size_t pos_ = 0;
+
+    /**
+     * @brief Number of samples added since reset.
+     */
+    std::size_t count_ = 0;
+
+    /**
+     * @brief Current sum of squares.
+     */
+    int64_t sum_ = 0;
 };

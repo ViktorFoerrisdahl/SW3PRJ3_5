@@ -12,22 +12,42 @@
 
 #include "frame.h"
 
-/** @brief A known point on the line from frame number to synced time. */
+/**
+ * @struct TIME_ANCHOR
+ * @brief A known point on the line from frame number to synced time.
+ */
 struct TIME_ANCHOR
 {
-    uint64_t frame;  ///< Global frame number
-    int64_t t_ns;    ///< Synced (PTP) time when that frame was sampled
+    /**
+     * @brief Global frame number
+     */
+    uint64_t frame;
+
+    /**
+     * @brief Synced (PTP) time when that frame was sampled
+     */
+    int64_t t_ns;
 };
 
-#define MAX_TIME_ANCHORS 256      ///< About 2.7 s of anchors at one per 512-frame period
-#define MIN_TIME_ANCHORS 8        ///< Fewer than this and timestampNs() refuses
-#define CLOCK_STEP_LIMIT_NS 2000000  ///< An anchor this far off the line means the clock jumped
+/**
+ * @brief About 2.7 s of anchors at one per 512-frame period
+ */
+#define MAX_TIME_ANCHORS 256
+
+/**
+ * @brief Fewer than this and timestampNs() refuses
+ */
+#define MIN_TIME_ANCHORS 8
+
+/**
+ * @brief An anchor this far off the line means the clock jumped
+ */
+#define CLOCK_STEP_LIMIT_NS 2000000
 
 /**
  * @class RingBuffer
  * @brief Ring buffer for the microphone node.
- *
- * Same public interface as the mock in tests/event_detection/mocks/ring_buffer.h,
+ * @details Same public interface as the mock in tests/event_detection/mocks/ring_buffer.h,
  * so the event detection works against both. It also has the functions the ALSA
  * capture thread uses to write frames and record time anchors.
  */
@@ -64,8 +84,7 @@ public:
 
     /**
      * @brief Record that @p frame was sampled at synced time @p t_ns.
-     *
-     * If the anchor is far off the line through the existing anchors, the clock
+     * @details If the anchor is far off the line through the existing anchors, the clock
      * has jumped (e.g. phc2sys stepped it), and the old anchors are discarded.
      * @param frame Global frame number.
      * @param t_ns Synced (PTP) time in ns.
@@ -91,8 +110,7 @@ public:
 
     /**
      * @brief Discard all anchors. Frames before @p from_frame can no longer be timestamped.
-     *
-     * Called after an ALSA overrun: frames were lost, so frame numbers before and
+     * @details Called after an ALSA overrun: frames were lost, so frame numbers before and
      * after the overrun are no longer on the same line.
      * @param from_frame First global frame number that can be timestamped again.
      */
@@ -151,8 +169,7 @@ public:
 
     /**
      * @brief Synced timestamp in ns for a global frame number.
-     *
-     * Fits a straight line through the recent anchors (least squares). The slope
+     * @details Fits a straight line through the recent anchors (least squares). The slope
      * is the real sample period, which differs slightly from 1/sample_rate
      * because the I2S clock crystal is not exact.
      * @param frame Global frame number.
@@ -211,11 +228,38 @@ private:
         return true;
     }
 
-    mutable std::mutex mutex_; ///< Protects all members below.
-    mutable std::condition_variable_any cv_; ///< Wakes readers in waitForFrames().
-    std::vector<Frame> data_; ///< Frames, used as a ring buffer.
-    uint64_t write_ = 0; ///< Global write index (frames written in total).
-    uint32_t sample_rate_; ///< Nominal sample rate in Hz.
-    std::deque<TIME_ANCHOR> anchors_; ///< Recent time anchors, oldest first.
-    uint64_t valid_from_frame_ = 0; ///< First frame that can be timestamped.
+    /**
+     * @brief Protects all members below.
+     */
+    mutable std::mutex mutex_;
+
+    /**
+     * @brief Wakes readers in waitForFrames().
+     */
+    mutable std::condition_variable_any cv_;
+
+    /**
+     * @brief Frames, used as a ring buffer.
+     */
+    std::vector<Frame> data_;
+
+    /**
+     * @brief Global write index (frames written in total).
+     */
+    uint64_t write_ = 0;
+
+    /**
+     * @brief Nominal sample rate in Hz.
+     */
+    uint32_t sample_rate_;
+
+    /**
+     * @brief Recent time anchors, oldest first.
+     */
+    std::deque<TIME_ANCHOR> anchors_;
+
+    /**
+     * @brief First frame that can be timestamped.
+     */
+    uint64_t valid_from_frame_ = 0;
 };

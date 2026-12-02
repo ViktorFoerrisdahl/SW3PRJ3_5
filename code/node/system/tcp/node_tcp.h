@@ -17,8 +17,7 @@ std::string eventToJSONMessage(const DetectedEvent& ev);
 /**
  * @class NodeTCP
  * @brief Sends DetectedEvents from the EventQueue to the orchestrator over TCP.
- *
- * Runs in its own thread and reconnects when the connection is lost.
+ * @details Runs in its own thread and reconnects when the connection is lost.
  */
 class NodeTCP {
 public:
@@ -32,7 +31,9 @@ public:
 	 */
 	NodeTCP(std::string serverIp, int serverPort, EventQueue& queue);
 
-	/** @brief Start the sender thread and return immediately. */
+	/**
+	 * @brief Start the sender thread and return immediately.
+	 */
 	void start();
 
 private:
@@ -55,9 +56,28 @@ private:
 	 */
 	void sendAsJSON(DetectedEvent& ev);
 
-	int fd_ = -1; ///< Socket to the orchestrator, -1 = not connected.
-	sockaddr_in addr_; ///< Address of the orchestrator.
-	EventQueue& queue_; ///< Queue to send events from (not owned).
-	bool running = false; ///< true while connected.
-	std::jthread thread_; ///< Sender thread.
+	/**
+	 * @brief Socket to the orchestrator, -1 = not connected.
+	 */
+	int fd_ = -1;
+
+	/**
+	 * @brief Address of the orchestrator.
+	 */
+	sockaddr_in addr_;
+
+	/**
+	 * @brief Queue to send events from (not owned).
+	 */
+	EventQueue& queue_;
+
+	/**
+	 * @brief true while connected.
+	 */
+	bool running = false;
+
+	/**
+	 * @brief Sender thread.
+	 */
+	std::jthread thread_;
 };

@@ -13,8 +13,7 @@
 /**
  * @class EventQueue
  * @brief Thread-safe queue from the detector thread (producer) to the TCP module (consumer).
- *
- * The detector never waits for the network: when the queue is full, the oldest
+ * @details The detector never waits for the network: when the queue is full, the oldest
  * event is dropped, so the newest always gets through.
  */
 class EventQueue
@@ -99,9 +98,28 @@ public:
 	}
 
 private:
-	mutable std::mutex mutex_; ///< Protects queue_ and dropped_.
-	std::condition_variable_any cv_; ///< _any, so pop() can be aborted with a stop_token.
-	std::deque<DetectedEvent> queue_; ///< Queued events, oldest first.
-	std::size_t max_size_; ///< Max number of events, 0 = unlimited.
-	uint64_t dropped_ = 0; ///< Number of dropped events.
+	/**
+	 * @brief Protects queue_ and dropped_.
+	 */
+	mutable std::mutex mutex_;
+
+	/**
+	 * @brief _any, so pop() can be aborted with a stop_token.
+	 */
+	std::condition_variable_any cv_;
+
+	/**
+	 * @brief Queued events, oldest first.
+	 */
+	std::deque<DetectedEvent> queue_;
+
+	/**
+	 * @brief Max number of events, 0 = unlimited.
+	 */
+	std::size_t max_size_;
+
+	/**
+	 * @brief Number of dropped events.
+	 */
+	uint64_t dropped_ = 0;
 };

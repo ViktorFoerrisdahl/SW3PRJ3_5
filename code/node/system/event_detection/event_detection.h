@@ -17,12 +17,10 @@
 /**
  * @class EventDetector
  * @brief Event detection on one microphone node.
- *
- * Runs in its own thread and reads frames from the node's ring buffer with its
+ * @details Runs in its own thread and reads frames from the node's ring buffer with its
  * own read pointer. For each microphone the sample is shifted to 18 bits, the
  * DC offset is removed, and the sliding RMS sum is compared with N * THRESHOLD_RAW^2.
- *
- * An event is reported only if both microphones cross the threshold within
+ * @details An event is reported only if both microphones cross the threshold within
  * pair_window_ms. The first crossing is the trigger point T. When post_ms of data
  * after T is written, the raw excerpt [T - pre, T + post) is pushed to the
  * EventQueue. New events are then ignored for holdoff_ms from T.
@@ -37,32 +35,45 @@ public:
      * @throw std::invalid_argument if the configuration is invalid, e.g. the threshold is not set.
      */
     EventDetector(const RingBuffer& ring_buffer, EventQueue& output, const DetectorConfig& config);
-    /** @brief Stop the detector thread if it is running. */
+    /**
+     * @brief Stop the detector thread if it is running.
+     */
     ~EventDetector();
 
     EventDetector(const EventDetector&) = delete;
     EventDetector& operator=(const EventDetector&) = delete;
 
-    /** @brief Start the detector thread. Does nothing if it is already running. */
+    /**
+     * @brief Start the detector thread. Does nothing if it is already running.
+     */
     void start();
 
-    /** @brief Request the detector thread to stop and wait until it has finished. */
+    /**
+     * @brief Request the detector thread to stop and wait until it has finished.
+     */
     void stop();
 
     /**
      * @brief Process all frames written to the ring buffer so far, without waiting for new ones.
-     *
-     * Used by run() and directly by the tests.
+     * @details Used by run() and directly by the tests.
      */
     void processAvailable();
 
-    /** @brief Number of events pushed to the queue. Thread-safe. */
+    /**
+     * @brief Number of events pushed to the queue. Thread-safe.
+     */
     uint64_t eventsSent() const { return events_sent_; }
-    /** @brief Number of excerpts discarded (overwritten or without timestamp). Thread-safe. */
+    /**
+     * @brief Number of excerpts discarded (overwritten or without timestamp). Thread-safe.
+     */
     uint64_t eventsDiscarded() const { return events_discarded_; }
-    /** @brief Number of triggers where only one microphone crossed the threshold. Thread-safe. */
+    /**
+     * @brief Number of triggers where only one microphone crossed the threshold. Thread-safe.
+     */
     uint64_t unpairedTriggers() const { return unpaired_triggers_; }
-    /** @brief Number of times the detector was overtaken by the writer. Thread-safe. */
+    /**
+     * @brief Number of times the detector was overtaken by the writer. Thread-safe.
+     */
     uint64_t resyncs() const { return resyncs_; }
 
 private:
@@ -71,9 +82,20 @@ private:
      * @brief State of the detection.
      */
     enum class State {
-        Listening,      ///< Waiting for a microphone to cross the threshold.
-        WaitingSecond,  ///< One microphone crossed, waiting for the other.
-        WaitingPost,    ///< Both crossed, waiting for data after the trigger point.
+        /**
+         * @brief Waiting for a microphone to cross the threshold.
+         */
+        Listening,
+
+        /**
+         * @brief One microphone crossed, waiting for the other.
+         */
+        WaitingSecond,
+
+        /**
+         * @brief Both crossed, waiting for data after the trigger point.
+         */
+        WaitingPost,
     };
 
     /**
@@ -89,7 +111,9 @@ private:
      */
     void processFrame(uint64_t f, const Frame& frame);
 
-    /** @brief Copy the excerpt around the trigger point and push it to the queue. */
+    /**
+     * @brief Copy the excerpt around the trigger point and push it to the queue.
+     */
     void extractAndSend();
 
     /**
@@ -98,37 +122,133 @@ private:
      */
     void resync(uint64_t new_read);
 
-    const RingBuffer& ring_buffer_; ///< Ring buffer to read from (not owned).
-    EventQueue& output_; ///< Queue for detected events (not owned).
-    DetectorConfig config_; ///< Copy of the configuration.
+    /**
+     * @brief Ring buffer to read from (not owned).
+     */
+    const RingBuffer& ring_buffer_;
 
-    uint32_t window_frames_; ///< RMS window length N in frames.
-    uint32_t pair_frames_; ///< Pair window in frames.
-    uint32_t pre_frames_; ///< Excerpt frames before the trigger point.
-    uint32_t post_frames_; ///< Excerpt frames after the trigger point.
-    uint32_t holdoff_frames_; ///< Holdoff in frames.
-    uint32_t warmup_frames_; ///< Frames to skip before detection starts.
+    /**
+     * @brief Queue for detected events (not owned).
+     */
+    EventQueue& output_;
 
-    std::array<int64_t, 2> limit_{}; ///< N * THRESHOLD_RAW^2 per microphone, computed once at startup.
+    /**
+     * @brief Copy of the configuration.
+     */
+    DetectorConfig config_;
 
-    std::array<DcRemover, 2> dc_; ///< DC removers, one per microphone.
-    std::array<SlidingRms, 2> rms_; ///< Sliding RMS windows, one per microphone.
+    /**
+     * @brief RMS window length N in frames.
+     */
+    uint32_t window_frames_;
 
-    uint64_t read_ = 0;               ///< Detector read pointer (global frame number).
-    uint32_t warmup_left_ = 0;        ///< Frames left before detection is allowed.
-    State state_ = State::Listening; ///< Current detection state.
-    uint64_t trigger_ = 0;            ///< Trigger point T (global frame number).
-    int first_channel_ = 0;           ///< Microphone that crossed the threshold first.
-    uint64_t pair_deadline_ = 0;      ///< Last frame where the second microphone may cross.
-    uint64_t holdoff_until_ = 0;      ///< First frame where a new event may start.
-    uint32_t next_seq_ = 0;           ///< Sequence number for the next event.
+    /**
+     * @brief Pair window in frames.
+     */
+    uint32_t pair_frames_;
 
-    std::vector<Frame> chunk_;        ///< Work buffer for frames read from the ring buffer.
+    /**
+     * @brief Excerpt frames before the trigger point.
+     */
+    uint32_t pre_frames_;
 
-    std::atomic<uint64_t> events_sent_{0}; ///< See eventsSent().
-    std::atomic<uint64_t> events_discarded_{0}; ///< See eventsDiscarded().
-    std::atomic<uint64_t> unpaired_triggers_{0}; ///< See unpairedTriggers().
-    std::atomic<uint64_t> resyncs_{0}; ///< See resyncs().
+    /**
+     * @brief Excerpt frames after the trigger point.
+     */
+    uint32_t post_frames_;
 
-    std::jthread thread_; ///< Detector thread.
+    /**
+     * @brief Holdoff in frames.
+     */
+    uint32_t holdoff_frames_;
+
+    /**
+     * @brief Frames to skip before detection starts.
+     */
+    uint32_t warmup_frames_;
+
+    /**
+     * @brief N * THRESHOLD_RAW^2 per microphone, computed once at startup.
+     */
+    std::array<int64_t, 2> limit_{};
+
+    /**
+     * @brief DC removers, one per microphone.
+     */
+    std::array<DcRemover, 2> dc_;
+
+    /**
+     * @brief Sliding RMS windows, one per microphone.
+     */
+    std::array<SlidingRms, 2> rms_;
+
+    /**
+     * @brief Detector read pointer (global frame number).
+     */
+    uint64_t read_ = 0;
+
+    /**
+     * @brief Frames left before detection is allowed.
+     */
+    uint32_t warmup_left_ = 0;
+
+    /**
+     * @brief Current detection state.
+     */
+    State state_ = State::Listening;
+
+    /**
+     * @brief Trigger point T (global frame number).
+     */
+    uint64_t trigger_ = 0;
+
+    /**
+     * @brief Microphone that crossed the threshold first.
+     */
+    int first_channel_ = 0;
+
+    /**
+     * @brief Last frame where the second microphone may cross.
+     */
+    uint64_t pair_deadline_ = 0;
+
+    /**
+     * @brief First frame where a new event may start.
+     */
+    uint64_t holdoff_until_ = 0;
+
+    /**
+     * @brief Sequence number for the next event.
+     */
+    uint32_t next_seq_ = 0;
+
+    /**
+     * @brief Work buffer for frames read from the ring buffer.
+     */
+    std::vector<Frame> chunk_;
+
+    /**
+     * @brief See eventsSent().
+     */
+    std::atomic<uint64_t> events_sent_{0};
+
+    /**
+     * @brief See eventsDiscarded().
+     */
+    std::atomic<uint64_t> events_discarded_{0};
+
+    /**
+     * @brief See unpairedTriggers().
+     */
+    std::atomic<uint64_t> unpaired_triggers_{0};
+
+    /**
+     * @brief See resyncs().
+     */
+    std::atomic<uint64_t> resyncs_{0};
+
+    /**
+     * @brief Detector thread.
+     */
+    std::jthread thread_;
 };

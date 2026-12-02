@@ -8,9 +8,9 @@
 #include "frame.h" // Frame (fra common/frame.h)
 
 /**
+ * @struct FramesJsonRW
  * @brief json_dto read/write helper for std::vector<Frame>.
- *
- * Frames are stored as one flat JSON array with interleaved channels
+ * @details Frames are stored as one flat JSON array with interleaved channels
  * [ch0, ch1, ch0, ch1, ...], same order as in the ALSA buffer.
  */
 struct FramesJsonRW
@@ -55,18 +55,41 @@ struct FramesJsonRW
 };
 
 /**
+ * @struct DetectedEvent
  * @brief One detected event, the output of the event detection on a node.
- *
- * Sent as one JSON line from NodeTCP to OrchestratorTCP.
+ * @details Sent as one JSON line from NodeTCP to OrchestratorTCP.
  */
 struct DetectedEvent
 {
-	uint16_t node_id = 0;		 ///< ID of the microphone node that detected the event.
-	uint32_t event_seq = 0;		 ///< Sequence number of the event on this node.
-	uint32_t sample_rate = 0;	 ///< Sample rate in Hz, e.g. 48000.
-	int64_t t_first_ns = 0;		 ///< PTP-synchronised timestamp of the first frame in ns.
-	uint32_t trigger_offset = 0; ///< Position of the trigger point in the excerpt (frame index).
-	std::vector<Frame> frames;	 ///< Raw S32_LE samples, channels interleaved in each frame.
+	/**
+	 * @brief ID of the microphone node that detected the event.
+	 */
+	uint16_t node_id = 0;
+
+	/**
+	 * @brief Sequence number of the event on this node.
+	 */
+	uint32_t event_seq = 0;
+
+	/**
+	 * @brief Sample rate in Hz, e.g. 48000.
+	 */
+	uint32_t sample_rate = 0;
+
+	/**
+	 * @brief PTP-synchronised timestamp of the first frame in ns.
+	 */
+	int64_t t_first_ns = 0;
+
+	/**
+	 * @brief Position of the trigger point in the excerpt (frame index).
+	 */
+	uint32_t trigger_offset = 0;
+
+	/**
+	 * @brief Raw S32_LE samples, channels interleaved in each frame.
+	 */
+	std::vector<Frame> frames;
 
 	/**
 	 * @brief Define the JSON format for json_dto (used for both reading and writing).

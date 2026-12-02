@@ -4,14 +4,36 @@
 #include "detected_event.h"  // DetectedEvent (code/common)
 #include "microphones.h"  // MIC_POSITION
 
-/** @brief Estimated source position from TDOA. */
+/**
+ * @struct TDOA_RESULT
+ * @brief Estimated source position from TDOA.
+ */
 struct TDOA_RESULT
 {
-    bool valid; ///< true if the residual RMS is below MAX_RESIDUAL_M.
-    double x_m; ///< x position in metres.
-    double y_m; ///< y position in metres.
-    int64_t time_stamp_ns; ///< PTP time of the trigger point in ns (from the first event).
-    double rms; ///< Residual RMS of the position estimate in metres.
+    /**
+     * @brief true if the residual RMS is below MAX_RESIDUAL_M.
+     */
+    bool valid;
+
+    /**
+     * @brief x position in metres.
+     */
+    double x_m;
+
+    /**
+     * @brief y position in metres.
+     */
+    double y_m;
+
+    /**
+     * @brief PTP time of the trigger point in ns (from the first event).
+     */
+    int64_t time_stamp_ns;
+
+    /**
+     * @brief Residual RMS of the position estimate in metres.
+     */
+    double rms;
 };
 
 
@@ -23,8 +45,15 @@ class tdoa
 {
 
 private:
-    static const int MAX_LAG_SAMPLES = 600; ///< Max lag between mics in samples: 3x3 m diagonal (4.24 m) / speed of sound * 48 kHz = ~594, capped at 600.
-    static constexpr double MAX_RESIDUAL_M = 0.15; ///< Max allowed residual RMS in metres (15 cm).
+    /**
+     * @brief Max lag between mics in samples: 3x3 m diagonal (4.24 m) / speed of sound * 48 kHz = ~594, capped at 600.
+     */
+    static const int MAX_LAG_SAMPLES = 600;
+
+    /**
+     * @brief Max allowed residual RMS in metres (15 cm).
+     */
+    static constexpr double MAX_RESIDUAL_M = 0.15;
 
     /**
      * @brief Find a specific microphone, so the mics are used in the right order.
@@ -69,7 +98,10 @@ private:
     static double SolvePosition(const std::vector<MIC_POSITION> &mics, const std::vector<double> &tdoa_s, double &x_m, double &y_m);
 
 public:
-    static constexpr double SPEED_OF_SOUND_M_PER_S = 343.0; ///< Speed of sound in m/s. Public because the mock test uses it.
+    /**
+     * @brief Speed of sound in m/s. Public because the mock test uses it.
+     */
+    static constexpr double SPEED_OF_SOUND_M_PER_S = 343.0;
 
     /**
      * @brief Compute the position from a pair of events.

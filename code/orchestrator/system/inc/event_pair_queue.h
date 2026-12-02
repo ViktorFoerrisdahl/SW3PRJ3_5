@@ -13,16 +13,14 @@
 
 /**
  * @brief Two events from different nodes that belong to the same clap.
- *
- * Always size 2, and [0] is the event from the node with the lowest node_id.
+ * @details Always size 2, and [0] is the event from the node with the lowest node_id.
  */
 using EventPair = std::vector<DetectedEvent>;
 
 /**
  * @class EventPairQueue
  * @brief Thread-safe queue from OrchestratorTCP (producer) to TDOA (consumer).
- *
- * When the queue is full, the oldest pair is dropped, so the newest always gets through.
+ * @details When the queue is full, the oldest pair is dropped, so the newest always gets through.
  */
 class EventPairQueue
 {
@@ -106,9 +104,28 @@ public:
 	}
 
 private:
-	mutable std::mutex mutex_; ///< Protects queue_ and dropped_.
-	std::condition_variable_any cv_; ///< _any, so pop() can be aborted with a stop_token.
-	std::deque<EventPair> queue_; ///< Queued pairs, oldest first.
-	std::size_t max_size_; ///< Max number of pairs, 0 = unlimited.
-	uint64_t dropped_ = 0; ///< Number of dropped pairs.
+	/**
+	 * @brief Protects queue_ and dropped_.
+	 */
+	mutable std::mutex mutex_;
+
+	/**
+	 * @brief _any, so pop() can be aborted with a stop_token.
+	 */
+	std::condition_variable_any cv_;
+
+	/**
+	 * @brief Queued pairs, oldest first.
+	 */
+	std::deque<EventPair> queue_;
+
+	/**
+	 * @brief Max number of pairs, 0 = unlimited.
+	 */
+	std::size_t max_size_;
+
+	/**
+	 * @brief Number of dropped pairs.
+	 */
+	uint64_t dropped_ = 0;
 };

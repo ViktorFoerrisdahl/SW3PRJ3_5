@@ -2,7 +2,9 @@
 
 #include <cstdint>
 
-/** @brief Max allowed PTP offset budget in ns (200 us). */
+/**
+ * @brief Max allowed PTP offset budget in ns (200 us).
+ */
 inline constexpr std::int64_t PTP_MAX_OFFSET_NS = 200000;
 
 /**
@@ -11,8 +13,15 @@ inline constexpr std::int64_t PTP_MAX_OFFSET_NS = 200000;
  */
 enum class PtpRole
 {
-    Grandmaster, ///< Sets the clock of the other node.
-    Slave ///< Follows the grandmaster's clock.
+    /**
+     * @brief Sets the clock of the other node.
+     */
+    Grandmaster,
+
+    /**
+     * @brief Follows the grandmaster's clock.
+     */
+    Slave
 };
 
 /**
@@ -47,5 +56,8 @@ public:
     bool readOffsetBudgetNs(std::int64_t &offset_ns) const;
 
 private:
-    PtpRole role_; ///< PTP role of this node.
+    /**
+     * @brief PTP role of this node.
+     */
+    PtpRole role_;
 };
