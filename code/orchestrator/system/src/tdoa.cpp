@@ -26,10 +26,10 @@ void tdoa::GridSearch(const std::vector<MIC_POSITION> &mics, const std::vector<d
     
     // Loop through mics and overwrite min and max values
     for (const auto &mic : mics){
-        std::max(max_x, mic.x_m);
-        std::max(max_y, mic.y_m);
-        std::min(min_x, mic.x_m);
-        std::min(min_y, mic.y_m);
+        max_x = std::max(max_x, mic.x_m);
+        max_y = std::max(max_y, mic.y_m);
+        min_x = std::min(min_x, mic.x_m);
+        min_y = std::min(min_y, mic.y_m);
     }
 
     // For x and y move 20 cm in the grid
