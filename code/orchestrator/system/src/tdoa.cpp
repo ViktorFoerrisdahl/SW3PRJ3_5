@@ -41,7 +41,7 @@ void tdoa::GridSearch(const std::vector<MIC_POSITION> &mics, const std::vector<d
 
             double dist_ref = std::sqrt(std::pow(mics[0].x_m - x, 2) + std::pow(mics[0].y_m - y, 2)); // The distance to the reference microphone
 
-            for (int i = 1; i < mics.size(); i++) // Looping through each microphone except reference 0
+            for (size_t i = 1; i < mics.size(); i++) // Looping through each microphone except reference 0
             {
                 double dist_i = std::sqrt(std::pow(mics[i].x_m - x, 2) + std::pow(mics[i].y_m - y, 2)); // Distance to any of the other microphones
 
