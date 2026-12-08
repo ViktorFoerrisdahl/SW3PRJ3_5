@@ -11,7 +11,17 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Construction/Activity diagram TCP (kode).drawio](../Construction/Activity%20diagram%20TCP%20%28kode%29.drawio) | [Læs](activity-diagram-tcp-kode--a0020e11f79a32b5.md) | manuel læsning kræves |
 | [Construction/Activity diagram node.drawio](../Construction/Activity%20diagram%20node.drawio) | [Læs](activity-diagram-node--858746c70587b0e6.md) | manuel læsning kræves |
 | [Construction/Activity diagram orchestrator v4.drawio](../Construction/Activity%20diagram%20orchestrator%20v4.drawio) | [Læs](activity-diagram-orchestrator-v4--3a89febe6a5b8bbb.md) | manuel læsning kræves |
+| [Construction/Domænemodel.drawio](../Construction/Dom%C3%A6nemodel.drawio) | [Læs](dom-nemodel--bb6bd06bde3ae3e7.md) | manuel læsning kræves |
+| [Construction/SD Node.drawio](../Construction/SD%20Node.drawio) | [Læs](sd-node--4e388bf08af6fb26.md) | manuel læsning kræves |
+| [Construction/SD Orchestrator.drawio](../Construction/SD%20Orchestrator.drawio) | [Læs](sd-orchestrator--870c4d0edb8c3230.md) | manuel læsning kræves |
 | [Construction/SD UC1 Lokaliser lydhændelse.drawio](../Construction/SD%20UC1%20Lokaliser%20lydh%C3%A6ndelse.drawio) | [Læs](sd-uc1-lokaliser-lydh-ndelse--5b999b29003084f5.md) | manuel læsning kræves |
+| [Construction/SD UC2 Konfigurer opstilling.drawio](../Construction/SD%20UC2%20Konfigurer%20opstilling.drawio) | [Læs](sd-uc2-konfigurer-opstilling--1d51e44f4bbde04f.md) | manuel læsning kræves |
+| [Construction/SSD UC1 Lokaliser lydhændelse.drawio](../Construction/SSD%20UC1%20Lokaliser%20lydh%C3%A6ndelse.drawio) | [Læs](ssd-uc1-lokaliser-lydh-ndelse--5ca54e98ae2ba602.md) | manuel læsning kræves |
+| [Construction/SSD UC2 Konfigurer opstilling.drawio](../Construction/SSD%20UC2%20Konfigurer%20opstilling.drawio) | [Læs](ssd-uc2-konfigurer-opstilling--6e14369beaae9e45.md) | manuel læsning kræves |
+| [Construction/UML_klassediagram_NODE_old.drawio](../Construction/UML_klassediagram_NODE_old.drawio) | [Læs](uml-klassediagram-node-old--3b45baa42dca7cf4.md) | manuel læsning kræves |
+| [Construction/UML_klassediagram_ORCHESTRATOR.drawio](../Construction/UML_klassediagram_ORCHESTRATOR.drawio) | [Læs](uml-klassediagram-orchestrator--7f5aa733a07756a5.md) | manuel læsning kræves |
+| [Construction/alsa_til_frame.drawio](../Construction/alsa_til_frame.drawio) | [Læs](alsa-til-frame--38196bc298c12988.md) | manuel læsning kræves |
+| [Construction/datatyper.drawio](../Construction/datatyper.drawio) | [Læs](datatyper--b5bec4aac4a66c8e.md) | manuel læsning kræves |
 | [Elaboration E1/Domænemodel.url](../Elaboration%20E1/Dom%C3%A6nemodel.url) | [Læs](dom-nemodel--28236135411e0141.md) | manuel læsning kræves |
 | [Elaboration E2/Deployment diagram 29092026.png](../Elaboration%20E2/Deployment%20diagram%2029092026.png) | [Læs](deployment-diagram-29092026--287283c36e98f852.md) | billede med OCR |
 | [Elaboration E2/Mikrofon og Hændelsesdetektering/Hændelsesdetektering.docx](../Elaboration%20E2/Mikrofon%20og%20H%C3%A6ndelsesdetektering/H%C3%A6ndelsesdetektering.docx) | [Læs](h-ndelsesdetektering--f60e91899e42f164.md) | klar til læsning |
@@ -40,6 +50,7 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Referater/Referat #5 - 25-09-2026.docx](../Referater/Referat%20%235%20-%2025-09-2026.docx) | [Læs](referat-5-25-09-2026--01957541a68ea745.md) | klar til læsning |
 | [Referater/Referat af sprint 1.txt](../Referater/Referat%20af%20sprint%201.txt) | [Læs](referat-af-sprint-1--818e92b490a4ebdd.md) | tekst kopieret |
 | [Referater/Referat af sprint 3.txt](../Referater/Referat%20af%20sprint%203.txt) | [Læs](referat-af-sprint-3--c7113cabbb5a913d.md) | tekst kopieret |
+| [Referater/Sprintbeskrivelse fra brightspace.txt](../Referater/Sprintbeskrivelse%20fra%20brightspace.txt) | [Læs](sprintbeskrivelse-fra-brightspace--7890871fe1a1363b.md) | tekst kopieret |
 | [Referater/referat af sprint 2.txt](../Referater/referat%20af%20sprint%202.txt) | [Læs](referat-af-sprint-2--579a821d1142525b.md) | tekst kopieret |
 | [construction/Activity diagram orchestrator_WIP.drawio](../construction/Activity%20diagram%20orchestrator_WIP.drawio) | [Læs](activity-diagram-orchestrator-wip--17cdec5e94030dcf.md) | manuel læsning kræves |
 | [construction/BDD-ATLAS.drawio](../construction/BDD-ATLAS.drawio) | [Læs](bdd-atlas--10871c22180e6716.md) | manuel læsning kræves |
@@ -49,6 +60,7 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [construction/UML_klassediagram_NODE.drawio](../construction/UML_klassediagram_NODE.drawio) | [Læs](uml-klassediagram-node--8aa3364638b772cf.md) | manuel læsning kræves |
 | [construction/tegnet_udkast_softwarearkitekttur_node.jpeg](../construction/tegnet_udkast_softwarearkitekttur_node.jpeg) | [Læs](tegnet-udkast-softwarearkitekttur-node--26bf1d8f4377f069.md) | billede med OCR |
 | [rapport/bilag/ATLAS systemskitse.png](../rapport/bilag/ATLAS%20systemskitse.png) | [Læs](atlas-systemskitse--093af2fc393c2103.md) | billede med OCR |
+| [rapport/bilag/Github commit graph.svg](../rapport/bilag/Github%20commit%20graph.svg) | [Læs](github-commit-graph--12b993aa0c88b22f.md) | billede |
 | [rapport/bilag/aulogo_dk_var2_blaa.png](../rapport/bilag/aulogo_dk_var2_blaa.png) | [Læs](aulogo-dk-var2-blaa--15360835d25d0fe8.md) | billede med OCR |
 | [rapport/bilag/ausegl_blaa.png](../rapport/bilag/ausegl_blaa.png) | [Læs](ausegl-blaa--776324719b80f4ff.md) | billede med OCR |
 | [rapport/kravanalyse.tex](../rapport/kravanalyse.tex) | [Læs](kravanalyse--ce9a3597f7b7d747.md) | manuel læsning kræves |

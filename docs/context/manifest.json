@@ -30,10 +30,110 @@
     ]
   },
   {
+    "source": "Construction/Domænemodel.drawio",
+    "sha256": "793de872170607eb4878e80695e73aa1c2748d463657191f3d7c0ce9d444495e",
+    "output": "dom-nemodel--bb6bd06bde3ae3e7.md",
+    "output_sha256": "ae01812054ed070d7ddbaeafdad9539a736b92d0aa408c6106b5001c9637c063",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/SD Node.drawio",
+    "sha256": "954a830a73321a3e359e29a8a3b78eeab2e771b391a6ecc7092a4613a4e05164",
+    "output": "sd-node--4e388bf08af6fb26.md",
+    "output_sha256": "e3de375656c7576fa609ce6fa687ae318f498f4ab0387cdd52ca0e2e5febe4f7",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/SD Orchestrator.drawio",
+    "sha256": "e19eb13904629133f48b2ef6427dc500347f44cd560f5f914bfc324eb9fbd55e",
+    "output": "sd-orchestrator--870c4d0edb8c3230.md",
+    "output_sha256": "ccaeff1a1b5c925ac7e45f0851bafd282695bee3ba5a049ea6fa5539732b5053",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
     "source": "Construction/SD UC1 Lokaliser lydhændelse.drawio",
-    "sha256": "199dd938c06aaf6b7366846391248d37d1900aaa7a26c6698280e576e82a5be6",
+    "sha256": "64d6d36fab18eac37f0ea62f1b9c60793212529c575391fb4e17fced12ce201c",
     "output": "sd-uc1-lokaliser-lydh-ndelse--5b999b29003084f5.md",
-    "output_sha256": "b761591e78c559636f0c3953fd8a1657ea5fb96603e9ebe8d1753ffbe13954b6",
+    "output_sha256": "d44a185ef49920bd93e648f4ddf9d1204191e6a183da531cf4e4673b426400c3",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/SD UC2 Konfigurer opstilling.drawio",
+    "sha256": "99090724b18be2d1ad966c1034cab995ddc991f5a814dc749a4f130855614d62",
+    "output": "sd-uc2-konfigurer-opstilling--1d51e44f4bbde04f.md",
+    "output_sha256": "833fa2f02e68fd6fca10e82e1700189f9123d0369e817dd6cf98050047a30901",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/SSD UC1 Lokaliser lydhændelse.drawio",
+    "sha256": "e1c78273f189ad1ba46822cd604baa86af587ff57d9e1d465c13ba2f36c4bda9",
+    "output": "ssd-uc1-lokaliser-lydh-ndelse--5ca54e98ae2ba602.md",
+    "output_sha256": "58dc36147f8617321860af75ddd4d77b25028cae57084f2ceb28bf3b6d5e4dfe",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/SSD UC2 Konfigurer opstilling.drawio",
+    "sha256": "022bde53431be476c72d2a479f86be28630d4a2bdf8c8c4c2b4c8b3dc32dd236",
+    "output": "ssd-uc2-konfigurer-opstilling--6e14369beaae9e45.md",
+    "output_sha256": "d89387bea67e4bd22c967e566d31b3a7656295c4ddcd87700f69d6013d56305d",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/UML_klassediagram_NODE_old.drawio",
+    "sha256": "5a34b326f566dd46c1d224fe73d37498a20dc9acaf1a2e718fc9e92f38f83fb0",
+    "output": "uml-klassediagram-node-old--3b45baa42dca7cf4.md",
+    "output_sha256": "274abbc2eba16547a6cdf61afac317ea002c0be06346623cf23b8ebc303f46c4",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/UML_klassediagram_ORCHESTRATOR.drawio",
+    "sha256": "cc7f33740d42c51e7b8e533008b574e11d9a58ec3505f1c77f52e98e10e4d226",
+    "output": "uml-klassediagram-orchestrator--7f5aa733a07756a5.md",
+    "output_sha256": "6ebb87ebf0a8fad82cbeb75bd0e57736f0f45fe4b299723ce95a17e5b9496460",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/alsa_til_frame.drawio",
+    "sha256": "7ceaf1ac35dfdd78a77287511f14f41b760dec29903d37e1418dd06c5deb5fec",
+    "output": "alsa-til-frame--38196bc298c12988.md",
+    "output_sha256": "433a50882bc62674d85a271f15f01c78983d5bfa228e85b6446ee6d6d7f34a62",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "Construction/datatyper.drawio",
+    "sha256": "7311ed8d58f8e51b94269d8beb9cb73df953075ea13e7fb4eee3521a4e7c8aab",
+    "output": "datatyper--b5bec4aac4a66c8e.md",
+    "output_sha256": "fd47fa14224078527f88f6e11f448d69121419f1c669cd7a3f338207da96a7ee",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -209,9 +309,9 @@
   },
   {
     "source": "Projektstyring/code-conventions.md",
-    "sha256": "ca531321e472a006e87a58c3c8a52dd29441437114e1c90394f7eebf50893a86",
+    "sha256": "c38239f87a5ef01b0ce313365c2ca3715dab98db3ec98ae5aa5a73f2cf0d7ac1",
     "output": "code-conventions--f919fe92ecf7d57a.md",
-    "output_sha256": "ffa46a31e418d261a38ab2fd8d1b9de7a09fe9cb598a20b8a3aa89244a3f7f26",
+    "output_sha256": "51784f4021ed67cb46cd2155b6e8e81ed53e441277d347e0753cebbe14536b9c",
     "status": "klar til læsning",
     "notes": []
   },
@@ -225,9 +325,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "21e500dc62526fa451c5e10bdcac7a7d58696f7ae4db3241c63844674ecdd3c4",
+    "sha256": "8d11364aa3e1cb0050c883bc64610de613e845c6f8a4ae9073c8e3a036885e91",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "77818654f40ff023122a20ea0cb2c2edacc8e2c5efcfb1679480503aa0b5b987",
+    "output_sha256": "cda812b3f3c6c89f82a20732f124a31e870ffdc3d48bd2fd1a2eacfe45a028b8",
     "status": "klar til læsning",
     "notes": []
   },
@@ -288,6 +388,14 @@
     "notes": []
   },
   {
+    "source": "Referater/Sprintbeskrivelse fra brightspace.txt",
+    "sha256": "217df0672c33ffa6328787170aca6714fa7c570e09b3927266909bbe8ee1f2fe",
+    "output": "sprintbeskrivelse-fra-brightspace--7890871fe1a1363b.md",
+    "output_sha256": "4728d045fe6235eb59e46d0d66a07d23343ef39d64c774b114c5b51e01d2772c",
+    "status": "tekst kopieret",
+    "notes": []
+  },
+  {
     "source": "Referater/referat af sprint 2.txt",
     "sha256": "c791e440cb3949909275344c8427dbb71f1838183f18e3f9d0d0a54803657315",
     "output": "referat-af-sprint-2--579a821d1142525b.md",
@@ -307,9 +415,9 @@
   },
   {
     "source": "construction/BDD-ATLAS.drawio",
-    "sha256": "942e3a0b4351273f98b7e3f03d8e593aee068281bee7c35b0c5dabd2eb252e13",
+    "sha256": "c7de470c7d8fa599a9a6a6a2d5830853a28cded15b9bd197de1b47f5624a2e3f",
     "output": "bdd-atlas--10871c22180e6716.md",
-    "output_sha256": "fd0ff7831719fdaba18848c55e713f2ce9aef3483956df67b4195e83287e0c38",
+    "output_sha256": "1a241d45ea2bfb8d7871861ef737fa8a15c4ec2e2e64053e9fa6729ae24afecd",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -337,9 +445,9 @@
   },
   {
     "source": "construction/Package diagram.drawio",
-    "sha256": "42b44ff412f4d8ee91a96b078c909c69c0c4fd3b8ee2ab098a7bbbef62d6d5ec",
+    "sha256": "56c1e77d1c9db7e4e60909c0fa62f3587aee53984fd7c8cdb57fb977fb582189",
     "output": "package-diagram--ed503d2bc63cea95.md",
-    "output_sha256": "18391f0591f05a94d038beead448b6fbbb98c433d813d6ffc15fa3bf8f73f658",
+    "output_sha256": "f71ba3b920e043c142c594528b34d0a0ca74bd2064f56ef15df03281aea18fb6",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -347,9 +455,9 @@
   },
   {
     "source": "construction/UML_klassediagram_NODE.drawio",
-    "sha256": "5a34b326f566dd46c1d224fe73d37498a20dc9acaf1a2e718fc9e92f38f83fb0",
+    "sha256": "686f2ce59a1c55956e4f08edd8d5fff2d82252b7fbac612547a88e065591b083",
     "output": "uml-klassediagram-node--8aa3364638b772cf.md",
-    "output_sha256": "d2d37dae7c5cabb96cb17b0fed437ac297f40638656f51f9827256e1719afdb7",
+    "output_sha256": "5acfb9e302c8683fad2f551020975fa1dc5196da7610ab73daa4824641f542f5",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -374,6 +482,17 @@
     "status": "billede med OCR",
     "notes": [
       "OCR markerer 115 af 145 ord som usikre; sammenhold dem med den viste illustration.",
+      "OCR gengiver tekst, ikke pile, geometri eller relationer. Brug den viste illustration til visuel information."
+    ]
+  },
+  {
+    "source": "rapport/bilag/Github commit graph.svg",
+    "sha256": "11d2e4ba2a05aefca43326829b8012f366db1bde4032d8f247827612bb8ada40",
+    "output": "github-commit-graph--12b993aa0c88b22f.md",
+    "output_sha256": "ee96706b0fe2d241f454dcba0a0cfbc5d6e540f37d4bf711a6523c2bed665ea3",
+    "status": "billede",
+    "notes": [
+      "OCR kunne ikke læse dette billedformat; billedet er vist ovenfor.",
       "OCR gengiver tekst, ikke pile, geometri eller relationer. Brug den viste illustration til visuel information."
     ]
   },

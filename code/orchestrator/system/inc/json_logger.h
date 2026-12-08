@@ -4,10 +4,9 @@
 #include "tdoa.h"
 
 /**
- * @brief Tilføj ét TDOA-resultat som en JSON-linje.
- * @param result Lokaliseringsresultat med koordinater i meter.
- * @param file_path Sti til logfilen; den overordnede mappe skal findes.
- * @return true, hvis skrivning og lukning lykkes; false ved filfejl.
+ * @brief Append one TDOA result as a JSON line to code/orchestrator/system/logs/events.jsonl.
+ * @param result Localization result with coordinates in metres. The logs folder must exist.
+ * @return true if writing and closing the file succeed, false on file error.
  */
 bool JsonLogger_AppendEvent(
     const TDOA_RESULT& result);

@@ -92,6 +92,7 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [tools/context/generate.py](tools/context/generate.py)
 - [tools/context/quality.py](tools/context/quality.py)
 - [tools/context/requirements.txt](tools/context/requirements.txt)
+- [tools/doxygen/Doxyfile](tools/doxygen/Doxyfile)
 - [tools/external/json_dto/json_dto/pub.hpp](tools/external/json_dto/json_dto/pub.hpp)
 - [tools/external/json_dto/json_dto/validators.hpp](tools/external/json_dto/json_dto/validators.hpp)
 - [tools/external/json_dto/LICENSE](tools/external/json_dto/LICENSE)

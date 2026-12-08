@@ -5,24 +5,41 @@
 #include "microphones.h"     // MIC_POSITION
 
 /**
- * @brief Estimated source position from one event pair.
+ * @struct TDOA_RESULT
+ * @brief Estimated source position from TDOA.
  */
 struct TDOA_RESULT
 {
-    bool valid;             ///< True if the residual RMS is below the limit; false if the event was rejected.
-    double x_m;             ///< Estimated x position in metres.
-    double y_m;             ///< Estimated y position in metres.
-    int64_t time_stamp_ns;  ///< PTP time of the trigger point on the first node, in ns since the epoch.
-    double rms;             ///< RMS of the residuals at the final position, in metres.
+    /**
+     * @brief true if the residual RMS is below MAX_RESIDUAL_M.
+     */
+    bool valid;
+
+    /**
+     * @brief x position in metres.
+     */
+    double x_m;
+
+    /**
+     * @brief y position in metres.
+     */
+    double y_m;
+
+    /**
+     * @brief PTP time of the trigger point in ns (from the first event).
+     */
+    int64_t time_stamp_ns;
+
+    /**
+     * @brief Residual RMS of the position estimate in metres.
+     */
+    double rms;
 };
+
 
 /**
  * @class tdoa
- * @brief Locates a sound source from the time difference of arrival (TDOA) between four microphones.
- *
- * The arrival time on each microphone is the onset (first arrival) of the sound, so
- * reflections arriving later are ignored. The position is found with a coarse grid
- * search followed by Gauss-Newton least squares.
+ * @brief Computes the source position from a pair of events with TDOA.
  */
 class tdoa
 {

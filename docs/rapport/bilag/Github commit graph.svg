@@ -1,0 +1,2777 @@
+<svg height="4305" style="font-family:monospace;font-size:12px;" viewBox="-380.40002 0 1956.0001 4305" width="1971.0001" xmlns="http://www.w3.org/2000/svg">
+<g>
+<path d="M30,15 L30,22.5 L30,30 L30,30" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="15" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>64acb9feaaf2612dd5ae9867d9043ff9586f4439</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="17">
+docs: update navigation and generated project context
+</text>
+<g transform="translate(30, 15)">
+<g>
+<text x="-62.4" y="3.5">
+develop
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-61.4 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+<g>
+<text x="-100.200005" y="3.5">
+HEAD
+</text>
+<path d="M-69.4,6.5 l6,-7 l-6,-7 h-39.800003 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+<g>
+<text x="-218" y="3.5">
+origin/develop
+</text>
+<path d="M-115.200005,6.5 l6,-7 l-6,-7 h-111.8 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+<g>
+<text x="-314.2" y="3.5">
+origin/tdoa
+</text>
+<path d="M-233,6.5 l6,-7 l-6,-7 h-90.200005 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+<g>
+<text x="-410.40002" y="3.5">
+tags/v1.0.0
+</text>
+<path d="M-329.2,6.5 l6,-7 l-6,-7 h-90.200005 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M30,30 L30,37.5 L30,45 L30,45" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="30" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>23acd86f90667be99a980cc321cac5cf36cbca41</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="32">
+Fixed Boxes left behind in Deployment Diagram.drawio
+</text>
+<g>
+<path d="M30,45 L30,52.5 L30,60 L30,60" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="45" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>8fa7949572020de27ac6441453179915693b0591</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="47">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,60 L30,67.5 L30,75 L30,75" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="60" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>75dea708d8489ea544b80d69da5a9fd328156ce5</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="62">
+Added Deployment Diagram.drawio
+</text>
+<g>
+<path d="M30,75 L30,82.5 L30,90 L30,90" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="75" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>e8c1d35fde30fa744f2c87c9b25f4d1353226751</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="77">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,90 L30,97.5 L30,105 L30,105" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="90" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>2597c7703d1fdebd9db7dc3fe90d9e1fca137652</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="92">
+tilføjet refarater fra sprints til docs mappen
+</text>
+<g>
+<path d="M30,105 L30,112.5 L30,120 L30,120" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="105" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>94879053f61be67a6bb85b0098ba3180ef74eb98</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="107">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,120 L30,127.5 L30,135 L30,195" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="120" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>8509dae6f4f8757935e7a73badb49992eec8dbf1</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="122">
+Add startup scripts for orchestrator and nodes
+</text>
+<g>
+<path d="M45,135 L45,142.5 L45,150 L45,150" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="135" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>c504da1f91b9b5dbe9ef8bd8d3b321d248527329</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="137">
+Revert "Print each received PTP status"
+</text>
+<g transform="translate(45, 135)">
+<g>
+<text x="-170.40001" y="3.5">
+origin/ptp-integration
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-169.40001 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M45,150 L45,157.5 L45,165 L45,165" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="150" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>26a46803283ca809e4c5c007714d489b439cbe78</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="152">
+Add startup scripts for orchestrator and nodes
+</text>
+<g>
+<path d="M45,165 L45,172.5 L45,180 L45,180" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="165" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>be874a2449ccd803e96427af21b77d01f14d521c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="167">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M45,180 L45,187.5 L45,195 L45,225" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="180" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>8ef0f2437b35dd925da9e75b80ec14a3bcd26968</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="182">
+Print each received PTP status
+</text>
+<g>
+<path d="M30,195 L30,202.5 L30,210 L30,210" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="195" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>dd8e15537c124cc0a236325519989233e388273b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="197">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,210 L30,217.5 L30,225 L30,255" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="210" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>e72db142c7bd9f6c5cb89b6327b2a87b277eb798</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="212">
+Test run with new code using onset
+</text>
+<g>
+<path d="M45,225 L45,232.5 L45,240 L45,240" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="225" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>178b0c9a4d50dee47ada0c27aa25ee5ff6664db9</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="227">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M45,240 L45,247.5 L30,255 L30,255" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="240" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>9742fa6541102d91af3f7485beeb54699b54a69b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="242">
+Integrate PTP status into localization
+</text>
+<g>
+<path d="M30,255 L30,262.5 L30,270 L30,270" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,255 L30,255 L45,262.5 L45,285" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="30" cy="255" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>f2731bac1732f3ab5aa59aa38c67fd230aaac463</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="257">
+Merge branch 'develop' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into develop
+</text>
+<g>
+<path d="M30,270 L30,277.5 L30,285 L30,300" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="270" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>eebf5996028e6de0203819395c3e6a727018d135</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="272">
+Extra word
+</text>
+<g>
+<path d="M45,285 L45,292.5 L30,300 L30,300" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="285" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>4e91daea611026f7a4825abdc5cb9e13beab3330</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="287">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,300 L30,307.5 L30,315 L30,315" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="300" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>2b9776e924757f86cbe1b2b4746b8782cfac879d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="302">
+Changed rms threshold
+</text>
+<g>
+<path d="M30,315 L30,322.5 L30,330 L30,330" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="315" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>c1248f0a6d4a17bbebfa1b0bf0cf7cbab5219509</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="317">
+Changed = mistake
+</text>
+<g>
+<path d="M30,330 L30,337.5 L30,345 L30,345" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="330" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>b6674cb0d955d76f487ca7fd58ca23a02f3b86ad</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="332">
+Changed cerror logic tdoa
+</text>
+<g>
+<path d="M30,345 L30,352.5 L30,360 L30,360" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,345 L30,345 L45,352.5 L45,375" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="30" cy="345" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>e6524d02ca761dbe2aa62419066bcc8c391fea7a</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="347">
+Merge branch 'develop' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into develop
+</text>
+<g>
+<path d="M30,360 L30,367.5 L30,375 L30,390" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="360" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>884ac09b27f82f7a980f26c97a9e575c980cf2f4</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="362">
+typo
+</text>
+<g>
+<path d="M45,375 L45,382.5 L30,390 L30,390" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="45" cy="375" fill="purple" r="4" stroke="purple" stroke-width="1">
+<title>a7413a799f9c54952aeb45b62e18f3cf0fccc486</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="377">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,390 L30,397.5 L30,405 L30,405" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="390" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>164859585a2fd19b95e6de9aad8e22532b61d41b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="392">
+fjernede victors dumme sleep
+</text>
+<g>
+<path d="M30,405 L30,412.5 L30,420 L30,420" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="405" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>fbbcc01e9ffe0751f8a92764facfa4194483a7fc</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="407">
+logging ved event der ikke plottes
+</text>
+<g>
+<path d="M30,420 L30,427.5 L30,435 L30,840" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,420 L30,420 L45,427.5 L45,435" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="30" cy="420" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>b9987c4a0581124e6c133efb511b8e60b7e50a4d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="422">
+Merge branch 'develop' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into develop
+</text>
+<g>
+<path d="M45,435 L45,442.5 L45,450 L45,450" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="435" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>035ac7421f968f5da5d53227e32ad564de82fd13</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="437">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M45,450 L45,457.5 L45,465 L45,540" fill="none" stroke="turquoise" stroke-width="1"/>
+<path d="M45,450 L45,450 L90,457.5 L90,465" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="450" fill="white" r="4" stroke="turquoise" stroke-width="1">
+<title>f2e0d87b46396889a9bba93b7744d63a58cce0f4</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="452">
+Merge pull request #20 from ViktorFoerrisdahl/TUI
+</text>
+<g>
+<path d="M90,465 L90,472.5 L90,480 L90,480" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="465" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>c643ff85a722447209ecd3385164e4917c31bc70</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="467">
+docs: update navigation and generated project context
+</text>
+<g transform="translate(90, 465)">
+<g>
+<text x="-84" y="3.5">
+origin/TUI
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-83 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M90,480 L90,487.5 L90,495 L90,495" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,480 L90,487.5 L45,495 L45,540" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="90" cy="480" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>7674e7264590d5c776639e01c4bb9d7ba9e1b614</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="482">
+Merge branch 'develop' into TUI
+</text>
+<g>
+<path d="M90,495 L90,502.5 L90,510 L90,510" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="495" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>8301b9690d500dc90f63068d6aed9f5de579a5ef</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="497">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M90,510 L90,517.5 L90,525 L90,525" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="510" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>a5909ecbc55c3c7d42cdf3bc268147efff9a985d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="512">
+Changed plot to use "rms" instead of "RMS" and pyplot now succesfully plots rms value with datapoint
+</text>
+<g>
+<path d="M90,525 L90,532.5 L90,540 L90,675" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="525" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>276cd4232d43e9ccbe543a92619d7fbd961ab26d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="527">
+Changed name of menu.h to menu1.h to avoid conflicts with py own libs.
+</text>
+<g>
+<path d="M45,540 L45,547.5 L45,555 L45,555" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="540" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>fd214308960c5ef53ad03081ae0fa2faa10954ef</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="542">
+Fix TDOA_RESULT attr. name mismatches in json_logger.cpp
+</text>
+<g transform="translate(45, 540)">
+<g>
+<text x="-112.8" y="3.5">
+origin/logging
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-111.8 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M45,555 L45,562.5 L45,570 L45,570" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="555" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>159159fb3fbef9bac425cf79b24af4cb65c1a12a</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="557">
+logging of plotted events
+</text>
+<g>
+<path d="M45,570 L45,577.5 L45,585 L45,585" fill="none" stroke="turquoise" stroke-width="1"/>
+<path d="M45,570 L45,570 L60,577.5 L60,615" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="570" fill="white" r="4" stroke="turquoise" stroke-width="1">
+<title>df545e8adb80afdf6c7e43d82742900a09b625d5</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="572">
+Co-authored-by: Emil Lytzen Beck &lt;emillytzenbeck-a11y@users.noreply.github.com&gt;
+</text>
+<g>
+<path d="M45,585 L45,592.5 L45,600 L45,735" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="585" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>cb1eb3bbc69e84d05f6c2e743878228a51d18baa</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="587">
+WIP
+</text>
+<g>
+<path d="M105,600 L105,637.5 L60,645 L60,645" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="105" cy="600" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>cb345f5c6559b066864c9b456ec7531a1c372d75</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="602">
+docs: update navigation and generated project context
+</text>
+<g transform="translate(105, 600)">
+<g>
+<text x="-177.6" y="3.5">
+origin/integration-test
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-176.6 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M60,615 L60,622.5 L60,630 L60,645" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M60,615 L60,615 L75,622.5 L75,630" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="615" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>ccf819717a634b7072cd1ca0c5eafe99b90e2da3</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="617">
+Merge pull request #19 from ViktorFoerrisdahl/json_logger
+</text>
+<g>
+<path d="M75,630 L75,637.5 L75,645 L75,660" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="630" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>b693f61afeb13d84315128b296c2eab00993c354</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="632">
+docs: update navigation and generated project context
+</text>
+<g transform="translate(75, 630)">
+<g>
+<text x="-141.6" y="3.5">
+origin/json_logger
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-140.6 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M60,645 L60,727.5 L45,735 L45,735" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="645" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>b6d1a1055d4e4fde76f5d77fc10ee5d395b57593</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="647">
+Implemented result giving rms value to TUI and a fix for crosscorrelate
+</text>
+<g>
+<path d="M75,660 L75,667.5 L75,675 L75,705" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="660" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>da3604629617c5a96253408ced342ad6401fa72a</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="662">
+whitespace
+</text>
+<g>
+<path d="M90,675 L90,682.5 L90,690 L90,690" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="675" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>78cb341145cbd559e9d2bd4c36d815b0baa6a91c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="677">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M90,690 L90,727.5 L45,735 L45,735" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="690" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>612f6b49de5ed73f3029bcd64b470c8c2280d8e1</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="692">
+Made extra argument to display RMS value on event in pyplot
+</text>
+<g transform="translate(90, 690)">
+<g>
+<text x="-33.6" y="3.5">
+TUI
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-32.6 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M75,705 L75,712.5 L75,720 L75,720" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="705" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>b2ee4cc9c29063a51993671b50ab3d48127ddcd9</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="707">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M75,720 L75,817.5 L45,825 L45,825" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="720" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>9661b821643b225b8aef302ced29d7c204815d9a</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="722">
+opdatering af json_logger med RMS og læsligtid
+</text>
+<g>
+<path d="M45,735 L45,742.5 L45,750 L45,825" fill="none" stroke="turquoise" stroke-width="1"/>
+<path d="M45,735 L45,735 L120,742.5 L120,750" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="735" fill="white" r="4" stroke="turquoise" stroke-width="1">
+<title>37c5f296779e019d48f389e199889fcc9cefc3f6</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="737">
+Merge pull request #18 from ViktorFoerrisdahl/ptp
+</text>
+<g>
+<path d="M120,750 L120,757.5 L120,765 L120,765" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="120" cy="750" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>61a5d6cd7e55f5f0fcedc4ffefe41563bce846b7</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="752">
+docs: update navigation and generated project context
+</text>
+<g transform="translate(120, 750)">
+<g>
+<text x="-84" y="3.5">
+origin/ptp
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-83 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M120,765 L120,772.5 L120,780 L120,780" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M120,765 L120,772.5 L45,780 L45,825" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="120" cy="765" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>69dbb28dee195d8ac0574a0dc34ef9ae966f611c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="767">
+Merge develop into ptp and resolve C++ test
+</text>
+<g>
+<path d="M120,780 L120,787.5 L120,795 L120,795" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="120" cy="780" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>aacaeb32828d77cd665e230b7d62ae5c295e0872</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="782">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M120,795 L120,802.5 L120,810 L120,810" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="120" cy="795" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>541c2c097b6a185c1c44d23bda8708f837ef717d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="797">
+test: rewrite PTP service test in C++
+</text>
+<g>
+<path d="M120,810 L120,817.5 L120,825 L120,2490" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="120" cy="810" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>b0db33943515182ec23af1370b9a57c2172a3dde</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="812">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M45,825 L45,832.5 L45,840 L45,855" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="825" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>da3375fd9322f5289a3ba26678a17cfdc1817081</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="827">
+Updated Package Diagram to match current system
+</text>
+<g>
+<path d="M30,840 L30,847.5 L30,855 L30,870" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="840" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>1ab958da3e39036612481c78f6c0ecadeb38d278</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="842">
+plot.py lyt til alle enheder på netværk
+</text>
+<g>
+<path d="M45,855 L45,862.5 L30,870 L30,870" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="855" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>86c61360b79fb44909729cf1a951a37fa20d9e75</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="857">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,870 L30,877.5 L30,885 L30,885" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,870 L30,870 L45,877.5 L45,900" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="30" cy="870" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>a0f6a6556419915e14463d6a5c3ea96af4985f3b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="872">
+Merge branch 'develop' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into develop
+</text>
+<g>
+<path d="M30,885 L30,892.5 L30,900 L30,1005" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="885" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>f22514e1409ab0561b50b454a2160a96b26d7cdc</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="887">
+opdateret cmakefiles
+</text>
+<g>
+<path d="M45,900 L45,907.5 L45,915 L45,915" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="45" cy="900" fill="purple" r="4" stroke="purple" stroke-width="1">
+<title>c1c20cb84ceb4f5ff22ce0c12bca52034cc5c0b1</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="902">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M45,915 L45,922.5 L30,930 L30,1005" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M45,915 L45,915 L75,922.5 L75,930" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="915" fill="white" r="4" stroke="purple" stroke-width="1">
+<title>88c18c63d1b73af1ff957d2aa83e154292ccfcef</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="917">
+Merge pull request #17 from ViktorFoerrisdahl/tdoa
+</text>
+<g>
+<path d="M75,930 L75,937.5 L75,945 L75,945" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="930" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>80972cb726d46ff212eae92abad3194e58b15bec</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="932">
+Remove trailing whitespace in tdoa.cpp
+</text>
+<g>
+<path d="M75,945 L75,952.5 L75,960 L75,960" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="945" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>87591a69762cc145281384084c58c7a9ede534f8</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="947">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M75,960 L75,967.5 L75,975 L75,975" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="960" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>dd81102b1bbd270edba5c3b74623e842bf7c4784</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="962">
+Fixed poorly placed cerror failsafe
+</text>
+<g>
+<path d="M75,975 L75,982.5 L75,990 L75,990" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="975" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>e82daf4068fdef561d26ab93c140981ff2c36f74</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="977">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M75,990 L75,997.5 L75,1005 L75,1035" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="990" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>06eba3b98df181d63bb7f4ae685085ba9653ab58</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="992">
+Added residual error check
+</text>
+<g>
+<path d="M30,1005 L30,1012.5 L30,1020 L30,1110" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,1005 L30,1005 L60,1012.5 L60,1020" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="1005" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>8abcd9f6b7822de424f8ac35c152b80e9695bae8</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1007">
+Merge pull request #16 from ViktorFoerrisdahl/Thread_implementation
+</text>
+<g>
+<path d="M60,1020 L60,1027.5 L60,1035 L60,1170" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M60,1020 L60,1027.5 L30,1035 L30,1110" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="60" cy="1020" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>72ae5609770fc223d8f33e41d258fbcf4b2b6161</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1022">
+merge Merge branch 'develop' into Thread_implementation
+</text>
+<g transform="translate(60, 1020)">
+<g>
+<text x="-163.20001" y="3.5">
+Thread_implementation
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-162.20001 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+<g>
+<text x="-381.80002" y="3.5">
+origin/Thread_implementation
+</text>
+<path d="M-178.20001,6.5 l6,-7 l-6,-7 h-212.6 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M75,1035 L75,1042.5 L75,1050 L75,1050" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="1035" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>11357eefa1d2692d2f685d16ae3347f039ea1413</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1037">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M75,1050 L75,1057.5 L75,1065 L75,1065" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M75,1050 L75,1057.5 L45,1065 L45,1080" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="75" cy="1050" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>480bb2e1e5110db961b963a03ea093c1d5c5e82b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1052">
+Merge branch 'tdoa' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into tdoa
+</text>
+<g>
+<path d="M75,1065 L75,1072.5 L75,1080 L75,1095" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="1065" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>7029d08666e25160394dde392113a4cd35b164b4</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1067">
+Changed logic of cerrors
+</text>
+<g>
+<path d="M45,1080 L45,1080 L75,1087.5 L75,1095" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="1080" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>8ade3f533c6fc3e7ea69437e5089262a97b53eb6</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1082">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M75,1095 L75,1102.5 L75,1110 L75,1245" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="1095" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>4584a86ec88fbf068b9a68782185adb8df05d474</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1097">
+Added tdoa thread cerror and fixed bloated mic checks in tdoa
+</text>
+<g>
+<path d="M30,1110 L30,1117.5 L30,1125 L30,1125" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1110" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>e83274181a55372d1f9ff8c03ba75a9794e9d774</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1112">
+chore: trigger GitHub Linguist recalculation
+</text>
+<g>
+<path d="M30,1125 L30,1132.5 L30,1140 L30,1140" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1125" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>523d01754db3e7b516e5b713c354337b0844711e</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1127">
+Removed some files from linguist detectable
+</text>
+<g>
+<path d="M30,1140 L30,1147.5 L30,1155 L30,1155" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1140" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>cf2a2596476c645d3f59bf4f5998c40fe72436db</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1142">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,1155 L30,1162.5 L30,1170 L30,1200" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1155" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>0f00536e35832ff75d9b904b9a6e479b4696466f</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1157">
+orch. tcp errorn helperfunction
+</text>
+<g>
+<path d="M60,1170 L60,1177.5 L60,1185 L60,1185" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="1170" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>50c079753e7e1783a47877e9e0d77a84195b8e39</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1172">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M60,1185 L60,1192.5 L30,1200 L30,1200" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="1185" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>9d853b7e546b31a66f9358915fe70165d6467d31</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1187">
+Implemented Threads according to activity diagram for orchestrator. TDOA and TCP has own threads and program builds! not tested
+</text>
+<g>
+<path d="M30,1200 L30,1207.5 L30,1215 L30,1215" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1200" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>24575ce89d858526f124854201a1087583ef2df4</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1202">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,1215 L30,1222.5 L30,1230 L30,1230" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,1215 L30,1215 L75,1222.5 L75,1245" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="1215" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>6c471c52911f5cd77017c7ca427f17e63b7f9278</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1217">
+Merge pull request #15 from ViktorFoerrisdahl/tdoa
+</text>
+<g>
+<path d="M30,1230 L30,1237.5 L30,1245 L30,1350" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,1230 L30,1230 L90,1237.5 L90,1380" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="1230" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>3f32608113af3d2686f6937fbb1ca5b48144c1b4</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1232">
+Merge pull request #14 from ViktorFoerrisdahl/tcp
+</text>
+<g>
+<path d="M75,1245 L75,1252.5 L75,1260 L75,1260" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="1245" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>61a5a81713f06f6ce50369f305585cbc23ea2dce</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1247">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M75,1260 L75,1267.5 L75,1275 L75,1275" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="1260" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>0e34e090ddf8ccb21cb8bc5818b86839d73580ce</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1262">
+Small change tdoa_thread
+</text>
+<g>
+<path d="M75,1275 L75,1282.5 L75,1290 L75,1290" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M75,1275 L75,1282.5 L45,1290 L45,1320" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="75" cy="1275" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>5e4e25797bb0118df010bca9593110fcd68c2e21</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1277">
+Merge branch 'tdoa' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into tdoa
+</text>
+<g>
+<path d="M75,1290 L75,1297.5 L75,1305 L75,1305" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="1290" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>8af743fd38236db099294cdbbeda785e4d3f0ce8</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1292">
+Changed tdoa thread to fit event_pair_queue
+</text>
+<g>
+<path d="M75,1305 L75,1312.5 L75,1320 L75,1335" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M75,1305 L75,1312.5 L30,1320 L30,1350" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="75" cy="1305" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>f30f6af3c6cb5be18d8ce3a77a7bdb0d1730b54c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1307">
+Merge branch 'develop' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into tdoa
+</text>
+<g>
+<path d="M45,1320 L45,1320 L75,1327.5 L75,1335" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="45" cy="1320" fill="purple" r="4" stroke="purple" stroke-width="1">
+<title>0a53843e8677de1b2ca37322a9e463003bc21215</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1322">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M75,1335 L75,1777.5 L30,1785 L30,1785" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="1335" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>ccc738bc7cae8ed72dc44b17fd447beb79d1eef2</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1337">
+Added tdoa thread implementation
+</text>
+<g>
+<path d="M30,1350 L30,1357.5 L30,1365 L30,1365" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1350" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>7efead4d893039ad0d59e4e42b861d73f8390812</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1352">
+Opdated Cmake to include all cpp files to be ready to build
+</text>
+<g>
+<path d="M30,1365 L30,1372.5 L30,1380 L30,1395" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1365" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>d381c857cc64c0a6afcd68c9effedca9728bde5d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1367">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M90,1380 L90,1387.5 L90,1395 L90,1410" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="1380" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>4c9227024a110f6fee37ec64d1540f2a6644f69c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1382">
+docs: update navigation and generated project context
+</text>
+<g transform="translate(90, 1380)">
+<g>
+<text x="-84" y="3.5">
+origin/tcp
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-83 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M30,1395 L30,1402.5 L30,1410 L30,1425" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,1395 L30,1395 L90,1402.5 L90,1410" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="1395" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>fb649e89d317c9fa4bf82ce26b20bf5f2a6cb464</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1397">
+Merge pull request #13 from ViktorFoerrisdahl/tcp
+</text>
+<g>
+<path d="M90,1410 L90,1417.5 L90,1425 L90,1455" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,1410 L90,1417.5 L30,1425 L30,1425" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="90" cy="1410" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>0ab2e394f7233f1666701413d968fda6e0e43420</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1412">
+Merge branch 'develop' into tcp
+</text>
+<g>
+<path d="M30,1425 L30,1432.5 L30,1440 L30,1440" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1425" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>800ffffee002e2b1300e7c88c2a795a57d37629f</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1427">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,1440 L30,1447.5 L30,1455 L30,1500" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1440" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>ab8b5ed9ca22b58936f687c5c16503342f74bf84</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1442">
+opdatering af .gitignore
+</text>
+<g>
+<path d="M90,1455 L90,1462.5 L90,1470 L90,1470" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="1455" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>3ebea1743b4a68045319a425bc139d7bae209f41</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1457">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M90,1470 L90,1477.5 L90,1485 L90,1575" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,1470 L90,1477.5 L45,1485 L45,1485" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="1470" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>ac8d9f0e07f2f9912f5a3367e73f411d95ecf0bd</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1472">
+Merge pull request #12 from ViktorFoerrisdahl/node-threading
+</text>
+<g>
+<path d="M45,1485 L45,1492.5 L45,1500 L45,1530" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M45,1485 L45,1485 L90,1492.5 L90,1575" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="1485" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>7422625f75e7d0a0e800f1a3df74762393e44d81</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1487">
+Merge branch 'tcp' into node-threading
+</text>
+<g>
+<path d="M30,1500 L30,1507.5 L30,1515 L30,1515" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1500" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>86b28133a49f0ae312c58829480a4516097c1627</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1502">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,1515 L30,1522.5 L30,1530 L30,1635" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1515" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>78566b5cb2a6cf890f62cb729ee863f1a7e52ef0</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1517">
+Complete JSON logger test and project-relative log path
+</text>
+<g>
+<path d="M45,1530 L45,1537.5 L45,1545 L45,1545" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="1530" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>2b48ec40e026985af9b372aa49e0c837a3f8dc2e</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1532">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M45,1545 L45,1552.5 L45,1560 L45,1560" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M45,1545 L45,1552.5 L30,1560 L30,1635" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="45" cy="1545" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>c1a9deac3d0ff90bb13da8981647ee6de2c0d1f3</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1547">
+Merge branch 'develop' into node-threading
+</text>
+<g>
+<path d="M45,1560 L45,1567.5 L45,1575 L45,1590" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="1560" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>9a9223cd0f89744f20c8da269fb6242380c33c19</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1562">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M90,1575 L90,1582.5 L90,1590 L90,1605" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="1575" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>d47d4c1ee0f3bf2ca8f3154e7307b089f57925ea</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1577">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M45,1590 L45,1597.5 L45,1605 L45,1845" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="1590" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>6f7cfb55c654c01f4c7610a319c23a01c5b3fc1c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1592">
+node-threading og main færdig
+</text>
+<g>
+<path d="M90,1605 L90,1612.5 L90,1620 L90,1620" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,1605 L90,1612.5 L45,1620 L45,1845" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="1605" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>23854b28ea687908bf7948437de8a4c13530264f</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1607">
+Merge branch 'tcp' of github.com:ViktorFoerrisdahl/SW3PRJ3_5 into tcp
+</text>
+<g>
+<path d="M90,1620 L90,1627.5 L90,1635 L90,1860" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="1620" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>8a748164ce78b727a267eaf76b29c17a43d53c1f</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1622">
+refactor
+</text>
+<g>
+<path d="M30,1635 L30,1642.5 L30,1650 L30,1785" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,1635 L30,1635 L60,1642.5 L60,1650" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="1635" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>eacb92f1f467f701d5cd31762eef6abe01bca888</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1637">
+Merge pull request #11 from ViktorFoerrisdahl/TUI_TO_OWN_THREAD
+</text>
+<g>
+<path d="M60,1650 L60,1657.5 L60,1665 L60,1665" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="1650" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>6c0dbec45817df813066732793c9f9695670ab5c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1652">
+docs: update navigation and generated project context
+</text>
+<g transform="translate(60, 1650)">
+<g>
+<text x="-184.8" y="3.5">
+origin/TUI_TO_OWN_THREAD
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-183.8 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M60,1665 L60,1672.5 L60,1680 L60,1680" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="1665" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>588039ea30b8d5e88922339715ed02568279d525</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1667">
+Edited x and y to double instead of float to match MIC_POSITION struct
+</text>
+<g>
+<path d="M60,1680 L60,1687.5 L60,1695 L60,1695" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="1680" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>46ff501840d5cb03d30ae35c5ad7726c24642f3d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1682">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M60,1695 L60,1702.5 L60,1710 L60,1710" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="1695" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>2c4c5fb17d3c079fa8f8c05bd2f4056512974900</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1697">
+Stoptoken is now init and ready to be parsed to tdoa and tcp threads
+</text>
+<g>
+<path d="M60,1710 L60,1717.5 L60,1725 L60,1725" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="1710" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>a85f28422893fa51a6cb2bd6031b0db86634f329</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1712">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M60,1725 L60,1732.5 L60,1740 L60,1755" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="1725" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>e9c9c9f4ca9c6561239791f8b0ae7027b52453db</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1727">
+Removed unessasary microphone functions from before. Made inputMics to own function. Implemented TUI's own thread. TUI works
+</text>
+<g>
+<path d="M135,1740 L135,1762.5 L105,1770 L105,1770" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="135" cy="1740" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>3bdaa03627fc2312b12f3a633937a33c9070b57f</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1742">
+docs: update navigation and generated project context
+</text>
+<g transform="translate(135, 1740)">
+<g>
+<text x="-127.200005" y="3.5">
+origin/mic_mutex
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-126.200005 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M60,1755 L60,1837.5 L30,1845 L30,2010" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M60,1755 L60,1755 L105,1762.5 L105,1770" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="1755" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>cfa06557e302e8174b0549f30ea92d057041fd25</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1757">
+Merge remote-tracking branch 'origin/mic_mutex' into TUI_TO_OWN_THREAD
+</text>
+<g>
+<path d="M105,1770 L105,2122.5 L30,2130 L30,2130" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="105" cy="1770" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>9863d46aba5814dcff93353ba13984b33afd6122</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1772">
+ændret microphone interface, samt lavet locks
+</text>
+<g>
+<path d="M30,1785 L30,1792.5 L30,1800 L30,1800" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1785" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>aac510836aff34e3f4b9b36a0b9fbcf6c89ef2ca</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1787">
+Fixed tdoa path to events
+</text>
+<g>
+<path d="M30,1800 L30,1807.5 L30,1815 L30,1815" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1800" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>31f225127c7c1726721a701e620b59567ac7669c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1802">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,1815 L30,1822.5 L30,1830 L30,1830" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="1815" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>f1600c250fd9e56d5c7d8133e0d2854454b67b21</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1817">
+Deleted garbage files
+</text>
+<g>
+<path d="M30,1830 L30,1837.5 L30,1845 L30,2010" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,1830 L30,1830 L75,1837.5 L75,1890" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="1830" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>9d0a65376d3de2da50b07c55ac817e611155400b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1832">
+Merge pull request #10 from ViktorFoerrisdahl/tdoa
+</text>
+<g>
+<path d="M45,1845 L45,1845 L90,1852.5 L90,1860" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="1845" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>5a941ac2cf45a546eaf6b40e1dc1f99827144d91</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1847">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M90,1860 L90,1867.5 L90,1875 L90,1875" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,1860 L90,1867.5 L45,1875 L45,1920" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="90" cy="1860" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>dd44b90a89a80d97aa5f66a52ec1906c15309351</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1862">
+Merge branch 'tcp' of github.com:ViktorFoerrisdahl/SW3PRJ3_5 into tcp
+</text>
+<g>
+<path d="M90,1875 L90,1882.5 L90,1890 L90,1935" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="1875" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>243f7d9f444d22ed4d31d0db660a369b628a93ca</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1877">
+tests for node and orchestrator
+</text>
+<g>
+<path d="M75,1890 L75,1897.5 L75,1905 L75,1905" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="1890" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>1d1b92aeef13accdace694ca65e2e70cf5ca5fd8</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1892">
+Fix TDOA timestamp conversion and update json logger to time_stamp_ns
+</text>
+<g>
+<path d="M75,1905 L75,1912.5 L75,1920 L75,2265" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M75,1905 L75,1912.5 L30,1920 L30,2010" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="75" cy="1905" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>7ebee04fb73e0271343a369f1aab80f904a8fc67</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1907">
+Merge remote-tracking branch 'origin/develop' into tdoa
+</text>
+<g>
+<path d="M45,1920 L45,1920 L90,1927.5 L90,1935" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="1920" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>891c3a3cb7a6b9c9185ef9db4687f7fa3fbf2919</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1922">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M90,1935 L90,1942.5 L90,1950 L90,1950" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="1935" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>8dd0c07702810cfb3eba4346fb095f3732c02eb1</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1937">
+fix whitespaces
+</text>
+<g>
+<path d="M90,1950 L90,1957.5 L90,1965 L90,1965" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,1950 L90,1957.5 L45,1965 L45,1980" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="90" cy="1950" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>9b9045524ac8fe7bbde97fe66c071893df5c8b2b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1952">
+Merge branch 'tcp' of github.com:ViktorFoerrisdahl/SW3PRJ3_5 into tcp
+</text>
+<g>
+<path d="M90,1965 L90,1972.5 L90,1980 L90,1995" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,1965 L90,1972.5 L30,1980 L30,2010" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="90" cy="1965" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>ce51e70a66e25fa9c42d89ff1e470e359c865899</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1967">
+Merge branch 'develop' into tcp
+</text>
+<g>
+<path d="M45,1980 L45,1980 L90,1987.5 L90,1995" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="45" cy="1980" fill="purple" r="4" stroke="purple" stroke-width="1">
+<title>ec2f6d1fbb9d74978a4feb8b02883bf0eaf53b0b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1982">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M90,1995 L90,2002.5 L90,2010 L90,2340" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="1995" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>fb3cc10ced1738bc30ffe9f7372940748869d1bc</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="1997">
+orchestrator tcp implementation
+</text>
+<g>
+<path d="M30,2010 L30,2017.5 L30,2025 L30,2025" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2010" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>b80000b778975ed4c9f17ef8d3cc25175dc23e29</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2012">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,2025 L30,2032.5 L30,2040 L30,2070" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,2025 L30,2025 L60,2032.5 L60,2040" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="2025" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>028d912daadbb9773c06561655f2769ab272f04c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2027">
+Merger json_logger ind i develop
+</text>
+<g>
+<path d="M60,2040 L60,2047.5 L60,2055 L60,2055" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2040" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>1aab8dbd7d7e2363e1691cf01ae7b27bafcefbfa</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2042">
+Fix trailing whitespace in RapidJSON
+</text>
+<g>
+<path d="M60,2055 L60,2107.5 L45,2115 L45,2115" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2055" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>ce2c10d0df6fb2686c2536686c7484b87dc8172e</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2057">
+tilføjelse af JSON logning
+</text>
+<g>
+<path d="M30,2070 L30,2077.5 L30,2085 L30,2085" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2070" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>5d9bf69c609dc6d1fbcc748fd6c50bb30f1e5d70</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2072">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,2085 L30,2092.5 L30,2100 L30,2100" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,2085 L30,2085 L45,2092.5 L45,2115" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="30" cy="2085" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>5f641093549d16a48dcd22283cded842aa3f4b9f</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2087">
+Merge branch 'develop' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into develop
+</text>
+<g>
+<path d="M30,2100 L30,2107.5 L30,2115 L30,2130" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2100" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>69146ec2eaf4d22d4f6f9331717562a1ee9f5d45</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2102">
+Activity diagram tilføjet
+</text>
+<g>
+<path d="M45,2115 L45,2122.5 L30,2130 L30,2130" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="45" cy="2115" fill="purple" r="4" stroke="purple" stroke-width="1">
+<title>1723404efa40192afa38b11bffd88a4845765dc0</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2117">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,2130 L30,2137.5 L30,2145 L30,2145" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2130" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>385f48f49f1093028c48386a62f921582528e88b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2132">
+docs: add orchestrator activity diagram (WIP)
+</text>
+<g>
+<path d="M30,2145 L30,2152.5 L30,2160 L30,2160" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2145" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>15d45ce5fc8d5ad253ffb666edebe9386ad21b3f</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2147">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,2160 L30,2167.5 L30,2175 L30,2175" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2160" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>32a2494339f53a800af6cdddb582976bae2ca7e7</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2162">
+Updated file structure in orcestrator to be ready to implement all modules together. Tested TUI and it works on the pi after installing requirements.
+</text>
+<g>
+<path d="M30,2175 L30,2182.5 L30,2190 L30,2190" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2175" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>2c6d96d0efdfd999402076a808c9ab26582b9d9e</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2177">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,2190 L30,2197.5 L30,2205 L30,2205" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2190" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>1c42b9f30326906d0e5803f6fed2ae2129b45c53</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2192">
+Fixed wrong import path
+</text>
+<g>
+<path d="M30,2205 L30,2212.5 L30,2220 L30,2220" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2205" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>9bd2e24e9dcc7d8a62118a8e279474b71cf84a52</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2207">
+Update readme paths
+</text>
+<g>
+<path d="M30,2220 L30,2227.5 L30,2235 L30,2235" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2220" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>4dba3f304804f09029c9b2115d00d90c43243071</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2222">
+Fix dead link
+</text>
+<g>
+<path d="M30,2235 L30,2242.5 L30,2250 L30,2250" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2235" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>23616dc3d5043a9ef3c5ac975ee015792d119fe9</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2237">
+moved /tools back to /code dir
+</text>
+<g>
+<path d="M30,2250 L30,2257.5 L30,2265 L30,2280" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2250" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>4919651c325ba61f5e0064c6ade8585b1c3d2879</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2252">
+New file structure
+</text>
+<g>
+<path d="M75,2265 L75,2272.5 L75,2280 L75,2385" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="2265" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>4d4102d0180a3a87cd151d07c66d949862a8242b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2267">
+changes to tdoa with timestamp
+</text>
+<g>
+<path d="M30,2280 L30,2287.5 L30,2295 L30,2295" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2280" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>f6126116e542d1e1104075c9ae4f116096cc448a</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2282">
+removed duplicates from git ignore
+</text>
+<g>
+<path d="M30,2295 L30,2302.5 L30,2310 L30,2310" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,2295 L30,2295 L60,2302.5 L60,2400" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="2295" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>1ab9ba716ea27ff158610a9d688043b94a3588f0</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2297">
+Merge branch 'TUI' into develop
+</text>
+<g>
+<path d="M30,2310 L30,2317.5 L30,2325 L30,2325" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2310" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>4cc2a4e9f35b18e4d94b498ed8859173669f9b42</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2312">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,2325 L30,2332.5 L30,2340 L30,2460" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,2325 L30,2325 L90,2332.5 L90,2340" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="2325" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>437b1025bcb565bbfc844aad6425d3af04b25d28</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2327">
+Merge pull request #9 from ViktorFoerrisdahl/tcp
+</text>
+<g>
+<path d="M90,2340 L90,2347.5 L90,2355 L90,2355" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="2340" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>b181f20a24fc8fe7f0143784ac864fe0a9ae70d1</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2342">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M90,2355 L90,2362.5 L90,2370 L90,2370" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,2355 L90,2362.5 L45,2370 L45,2415" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="2355" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>24226e2821b428c46f33acf83614932e8c31acdf</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2357">
+gitMerge branch 'develop' into tcp
+</text>
+<g>
+<path d="M90,2370 L90,2377.5 L90,2385 L90,2430" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,2370 L90,2377.5 L30,2385 L30,2460" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="90" cy="2370" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>05e14a9b9cb7a5b88c5492775f502b620802fc25</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2372">
+removed tdoa/node_event.h from tcp branch
+</text>
+<g>
+<path d="M75,2385 L75,2392.5 L75,2400 L75,2535" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="2385" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>24d91e6831ec8aade751da40495dec59a31b1128</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2387">
+Liveshare August
+</text>
+<g>
+<path d="M60,2400 L60,2407.5 L60,2415 L60,2445" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2400" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>15a2225b61c4d750789c8f92df93ca20993b2fe5</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2402">
+Implemented mutex with lock guard to secure only one thread can write to pythons stdin at a time.
+</text>
+<g>
+<path d="M45,2415 L45,2415 L90,2422.5 L90,2430" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="2415" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>4d6ad09cb3af96d5bd83313a60d99b41335ca3ad</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2417">
+docs: update generated project context
+</text>
+<g>
+<path d="M90,2430 L90,2437.5 L90,2445 L90,2595" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="2430" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>0c804eb77f2fbc5e6edc15b8a12a95e04c867dd4</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2432">
+fix whitespaces
+</text>
+<g>
+<path d="M60,2445 L60,2452.5 L60,2460 L60,2625" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2445" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>e5d2b28bbd51029754c9b77b30c081b9e40f0b36</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2447">
+Updated MENU til load big atlas text line by line
+</text>
+<g>
+<path d="M30,2460 L30,2467.5 L30,2475 L30,2475" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2460" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>dd7dad6e22deac7f1cc25a33066783f783ca79f6</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2462">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M30,2475 L30,2482.5 L30,2490 L30,2520" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,2475 L30,2475 L120,2482.5 L120,2490" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="2475" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>6e746850ba4c3e1ad600b586991c7cba3c03ef6f</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2477">
+Merge ptp into develop
+</text>
+<g>
+<path d="M120,2490 L120,2497.5 L120,2505 L120,2505" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="120" cy="2490" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>76c5479b12138a14d27a48ed703e2e090675927a</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2492">
+docs: update navigation and generated project context
+</text>
+<g>
+<path d="M120,2505 L120,3667.5 L30,3675 L30,3675" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="120" cy="2505" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>fe6c0a8e5cc9c3f1e04de55b8095970ed58e4796</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2507">
+Added PTP module
+</text>
+<g>
+<path d="M30,2520 L30,2527.5 L30,2535 L30,2550" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,2520 L30,2520 L75,2527.5 L75,2535" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="2520" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>6ca5fa8eaa3c1b1c3cf5d64c5811dadd1fabf92d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2522">
+Merge branch 'tdoa' into develop Fix whitespaces
+</text>
+<g>
+<path d="M75,2535 L75,2542.5 L75,2550 L75,2565" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="2535" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>dcf66dcbb47a36ffdc65a11480fcad3e57482ce0</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2537">
+Whitespace errors fixed
+</text>
+<g>
+<path d="M30,2550 L30,2557.5 L30,2565 L30,2850" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,2550 L30,2550 L75,2557.5 L75,2565" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="2550" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>a277eb44daee88bcd573d8756a46fc5815789683</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2552">
+Co-authored-by: wedter &lt;wedter@users.noreply.github.com&gt;
+</text>
+<g>
+<path d="M75,2565 L75,2572.5 L75,2580 L75,2580" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="2565" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>18af1b3c33ed6ce162a73376e7a3ebb1d343e94c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2567">
+Unfinished changes to TDOA_RESULT
+</text>
+<g>
+<path d="M75,2580 L75,2587.5 L75,2595 L75,2790" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="2580" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>35a3269740c4816bfdc57e54535c99a603818f3e</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2582">
+Added parabolic interpolation
+</text>
+<g>
+<path d="M90,2595 L90,2602.5 L90,2610 L90,2610" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="2595" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>a58e383df7a11a22c668f80e234e877f34126965</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2597">
+Fixed white spaces
+</text>
+<g>
+<path d="M90,2610 L90,2617.5 L90,2625 L90,2820" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="2610" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>b1d57afcd2eba671f4c47f0e3e5f7483b80abdfa</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2612">
+WIP TCP_Ochestartor module
+</text>
+<g>
+<path d="M60,2625 L60,2632.5 L60,2640 L60,2640" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2625" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>ca215202779fc48bbfbd3f0cf1e7f58bf17e252b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2627">
+Small extra comment to explain logic
+</text>
+<g>
+<path d="M60,2640 L60,2647.5 L60,2655 L60,2655" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2640" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>988f0d3d6a4fa08448f5135041b18b58c3a97ffa</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2642">
+User can now succesfully adjust and enter new mic positions during runtime and they are updated on the pyplot instantly
+</text>
+<g>
+<path d="M60,2655 L60,2662.5 L60,2670 L60,2670" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2655" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>9bc19ff81037dc1dea5942739d037cea96e6f0bd</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2657">
+Main loop now shows menu when ATLAS is running and is safely shuts down when user want it to
+</text>
+<g>
+<path d="M60,2670 L60,2677.5 L60,2685 L60,2685" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2670" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>9a3d73baeb677e466c6e59233b736be6508bda9b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2672">
+Plot.py now closes down webagg server both if cpp is closed unexspectetly but only if it receives "STOP".
+</text>
+<g>
+<path d="M60,2685 L60,2692.5 L60,2700 L60,2700" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2685" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>ecf3cdcaa487deee7663072d130ab18a539f5095</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2687">
+Cpp can now stop pyplot from user menu
+</text>
+<g>
+<path d="M60,2700 L60,2707.5 L60,2715 L60,2715" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2700" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>0df871f835cc72b6c068e6ad4aa96cb76c2d50db</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2702">
+Menu now shows user information and main program now starts by asking user information before starting plot. User now has options when plot is opened.
+</text>
+<g>
+<path d="M60,2715 L60,2722.5 L60,2730 L60,2730" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2715" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>dd23d20922f2c0318cd232c23e19ce395fc78bfb</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2717">
+Added loading bar in terminal, when ATLAS is starting
+</text>
+<g>
+<path d="M60,2730 L60,2737.5 L60,2745 L60,2745" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2730" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>c7b5d6a09f2200ecd4e85e1355794775ce0670b7</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2732">
+Cpp main program now starts pyplot with popen call and with "w" flag to be able to write to the file. The plotNewEventAndDelete works on multiple threads and plots and deletes new events succesfully
+</text>
+<g>
+<path d="M60,2745 L60,2752.5 L60,2760 L60,2760" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2745" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>b5cc256bad395e209309b469c51e67b44c8e2b57</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2747">
+Plot now runs very cheaply on one thread. Timers was used to make update function run every 200 ms. FuncAnimation protocol was removed to save cpu power. Now sits at 1 % while running
+</text>
+<g>
+<path d="M60,2760 L60,2767.5 L60,2775 L60,2775" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2760" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>98af94d306dc83e974158f955c743559a61f727e</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2762">
+Plot.py can now take new mics and plot them correctly.
+</text>
+<g>
+<path d="M60,2775 L60,2782.5 L60,2790 L60,2805" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2775" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>88adeadbd953dd4ec7ffa8f586bc0926c4f1b735</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2777">
+Python for plot now runs on one thread constantly and only runs if a new message is recieved. This saved a lot of CPU power.
+</text>
+<g>
+<path d="M75,2790 L75,2797.5 L75,2805 L75,3165" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="2790" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>2179fa831ab5a28b57485d68d1c572dba9de6379</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2792">
+Created tdoa class and updated implementation
+</text>
+<g>
+<path d="M60,2805 L60,2812.5 L60,2820 L60,2835" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2805" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>dfce09c97a3f43858ff6060be2887b97e9afde29</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2807">
+Made pyplot use select instead of sys.stdin to implement only using one thread instead of two threads. Made comments to explain logic. Adjusting MICs from stdin is still not implemented
+</text>
+<g>
+<path d="M90,2820 L90,2827.5 L90,2835 L90,2985" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="2820" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>ca2ef57de1046a55b956838b66baf33075c4833e</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2822">
+tcp for nodes implemented
+</text>
+<g>
+<path d="M60,2835 L60,2842.5 L60,2850 L60,3090" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="2835" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>e2e16b55c2c2f34902fd4e939205d8f10b501598</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2837">
+Made mic input put in channel and node id's to be ready to send to TDOA
+</text>
+<g>
+<path d="M30,2850 L30,2857.5 L30,2865 L30,2865" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2850" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>e48b2611e4a32b0bd492f44e6d4fff24c9c345e3</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2852">
+docs: update generated project context
+</text>
+<g>
+<path d="M30,2865 L30,2872.5 L30,2880 L30,2880" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2865" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>491efebb6b0b95b782818ddd09faa5277d2eb531</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2867">
+Deleted small error - Package Diagram
+</text>
+<g>
+<path d="M30,2880 L30,2887.5 L30,2895 L30,2895" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2880" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>798754a7120049ce04985c2ce9291f1a5d3986f8</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2882">
+docs: update generated project context
+</text>
+<g>
+<path d="M30,2895 L30,2902.5 L30,2910 L30,2910" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2895" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>fa335eeb7542f5808cf29fea59eef0fe1dd71b1d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2897">
+Up to data Package - Package Diagram
+</text>
+<g>
+<path d="M30,2910 L30,2917.5 L30,2925 L30,2925" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2910" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>3aed2afcc46fa4241ea5f175dfdf788e884aad7e</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2912">
+docs: update generated project context
+</text>
+<g>
+<path d="M30,2925 L30,2932.5 L30,2940 L30,2940" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2925" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>775ab04c572639926c5bf91cddd129eb5ee9bed5</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2927">
+Tilføjet Package diagram.drawio
+</text>
+<g>
+<path d="M30,2940 L30,2947.5 L30,2955 L30,2955" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2940" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>fb1099a72caf1047ae9f6d81d3246ca3e540e824</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2942">
+docs: update generated project context
+</text>
+<g>
+<path d="M30,2955 L30,2962.5 L30,2970 L30,2970" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,2955 L30,2955 L45,2962.5 L45,3000" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="30" cy="2955" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>e818dac12e1b96873f1c9cd8027043d579672186</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2957">
+Merge branch 'develop' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into develop
+</text>
+<g>
+<path d="M30,2970 L30,2977.5 L30,2985 L30,3675" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="2970" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>b6a8359f5882f940ddec5e1521fe52455002a833</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2972">
+uml controller skelet
+</text>
+<g>
+<path d="M90,2985 L90,2992.5 L90,3000 L90,3390" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M90,2985 L90,2992.5 L45,3000 L45,3000" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="90" cy="2985" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>ecca4a0a1463d7df620427a1854e069db8bb79b9</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="2987">
+up to date with develop
+</text>
+<g>
+<path d="M45,3000 L45,3007.5 L45,3015 L45,3015" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3000" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>e4482e6c67b6b6b6ec024f086210434b3ba9ea2d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3002">
+docs: update generated project context
+</text>
+<g>
+<path d="M45,3015 L45,3022.5 L45,3030 L45,3030" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3015" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>c27e315a4148306531fbf2c0a756cfb0fda4b481</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3017">
+Opdater IBD-ATLAS.drawio
+</text>
+<g>
+<path d="M45,3030 L45,3037.5 L45,3045 L45,3045" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3030" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>32ba779e6a740b6fad88c1f4686063d19ac38950</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3032">
+docs: update generated project context
+</text>
+<g>
+<path d="M45,3045 L45,3052.5 L45,3060 L45,3060" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3045" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>a725e3808a01099910043bd01283505666ea0acb</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3047">
+Opdater BDD-ATLAS.drawio
+</text>
+<g>
+<path d="M45,3060 L45,3067.5 L45,3075 L45,3075" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3060" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>fbf2010a41d0009ec19ca675daedf06d0d951121</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3062">
+Rettet helt til - BDD-ATLAS.drawio
+</text>
+<g>
+<path d="M45,3075 L45,3082.5 L45,3090 L45,3150" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3075" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>c9a19f0b69a78c4485c366fbfc0fd85704ab59e5</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3077">
+Rettede små fejl -  BDD-ATLAS.drawio
+</text>
+<g>
+<path d="M60,3090 L60,3097.5 L60,3105 L60,3105" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="3090" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>de19e4c1f2f0fcfa338261e9558359664a69b37c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3092">
+Made comments in code on relavant places to explain logic. Added dynamic messaging to pipe, so we can implement mic locations changes being made in the future
+</text>
+<g>
+<path d="M60,3105 L60,3112.5 L60,3120 L60,3120" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="3105" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>f95a21d6bf581b01d3045b3717af0939625a6af9</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3107">
+Plot.py now works as intented with new data being displayed on website after being passed in the terminal. new data shows up :D
+</text>
+<g>
+<path d="M60,3120 L60,3127.5 L60,3135 L60,3135" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="3120" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>5a1d9fe5233677bf017c8118b873dc98c59feade</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3122">
+Prober naming of struct to carry x and y positions of mics. Made x and y axis adaptive to biggest and smallist numbers of x and y arrays to avoid a mic being outside of the plot area
+</text>
+<g>
+<path d="M60,3135 L60,3142.5 L60,3150 L60,3345" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="3135" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>c99c6c50cf6af0b1a9e60674dc215b3363893efb</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3137">
+Microphones now display as dots and text is displayed aswell. All is made from main where user inputs coordinates from cin
+</text>
+<g>
+<path d="M45,3150 L45,3157.5 L45,3165 L45,3180" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3150" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>6e1823aa6fe40974fd62ad7450a0191e7f778826</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3152">
+Test fuldført af event_detection med ringbuffer, op mindre ændringer
+</text>
+<g>
+<path d="M75,3165 L75,3172.5 L75,3180 L75,3285" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="3165" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>47fe38f39b5ae1fe8fb719f5fde7fc243d26616f</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3167">
+New Mock Data tests
+</text>
+<g>
+<path d="M45,3180 L45,3187.5 L45,3195 L45,3195" fill="none" stroke="turquoise" stroke-width="1"/>
+<path d="M45,3180 L45,3187.5 L15,3195 L15,3210" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="45" cy="3180" fill="white" r="4" stroke="turquoise" stroke-width="1">
+<title>b6de69b478b6e1509e6368bda7c9a004b6b733c7</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3182">
+Merge branch 'develop' of github.com:ViktorFoerrisdahl/SW3PRJ3_5 into develop
+</text>
+<g>
+<path d="M45,3195 L45,3202.5 L45,3210 L45,3375" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3195" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>ed84e930b7cb09c9a180db3e1bead0e5ffbab077</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3197">
+event detection hw test
+</text>
+<g>
+<path d="M15,3210 L15,3217.5 L15,3225 L15,3225" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="15" cy="3210" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>fb9bc677fe1dae9ca6c36052fc6f03dafa85f44a</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3212">
+Fixed ownership - BDD-ATLAS.drawio
+</text>
+<g>
+<path d="M15,3225 L15,3232.5 L15,3240 L15,3240" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="15" cy="3225" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>da83e38974e7d441ae5d6b2228458d7b7a884538</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3227">
+Nodes not owning mics - IBD-ATLAS.drawio
+</text>
+<g>
+<path d="M15,3240 L15,3247.5 L15,3255 L15,3255" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="15" cy="3240" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>d2678c439b3a9797df79c891300e1a66c572b8e7</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3242">
+Opdater IBD-ATLAS.drawio
+</text>
+<g>
+<path d="M15,3255 L15,3262.5 L15,3270 L15,3270" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="15" cy="3255" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>20e84df474668b61f303edc8fc204527eaac9f76</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3257">
+docs: update generated project context
+</text>
+<g>
+<path d="M15,3270 L15,3277.5 L15,3285 L15,3315" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="15" cy="3270" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>c8aaa15cfecd721a9388129474715f5bafa8e603</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3272">
+Nodes not owning Mics anymore - IBD-ATLAS.drawio
+</text>
+<g>
+<path d="M75,3285 L75,3292.5 L75,3300 L75,3300" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="3285" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>cf7333503846832d63b123527b310066938b25bc</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3287">
+Additional changes to tdoa.cpp and .h
+</text>
+<g>
+<path d="M75,3300 L75,3307.5 L75,3315 L75,3360" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="3300" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>97e24571ba9fe17ef113ced62314d6938cd2a125</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3302">
+New main
+</text>
+<g>
+<path d="M15,3315 L15,3322.5 L15,3330 L15,3330" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="15" cy="3315" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>f81cf931a5d6aec7a366dbefe6a0a74367fc7a62</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3317">
+docs: update generated project context
+</text>
+<g>
+<path d="M15,3330 L15,3360 L45,3367.5 L45,3375" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="15" cy="3330" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>0b6e94bce93d9fdfaa51b71a9e347f397cb00481</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3332">
+Every block point to Atlas - BDD-ATLAS.drawio
+</text>
+<g>
+<path d="M60,3345 L60,3352.5 L60,3360 L60,3825" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="3345" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>70282af1738be9c4c1dcea1285c33e278ae9ed7d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3347">
+Code on pi now shows pyplot on localhost.
+</text>
+<g>
+<path d="M75,3360 L75,3367.5 L75,3375 L75,3435" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="3360" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>dbe58093c8f1fa79df32bcc8d0321de1737c0be3</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3362">
+Updates to ComputePositions
+</text>
+<g>
+<path d="M45,3375 L45,3382.5 L45,3390 L45,3405" fill="none" stroke="turquoise" stroke-width="1"/>
+<path d="M45,3375 L45,3375 L105,3382.5 L105,3600" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="3375" fill="white" r="4" stroke="turquoise" stroke-width="1">
+<title>dbf0c29b3931f112de78a4faf9f237a6e70f6a24</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3377">
+Merge pull request #8 from ViktorFoerrisdahl/haendelses-detektering
+</text>
+<g>
+<path d="M90,3390 L90,3397.5 L90,3405 L90,3585" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="3390" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>bc898092a192c01fa2ec8d3e7c4328f8a7721d29</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3392">
+WIP node tcp
+</text>
+<g>
+<path d="M45,3405 L45,3412.5 L45,3420 L45,3420" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3405" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>2a6a7aaae92a02329b636dd6c6a8b56ea081825b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3407">
+docs: update generated project context
+</text>
+<g>
+<path d="M45,3420 L45,3427.5 L45,3435 L45,3450" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3420" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>e20fab96bfb6270559f8ef778a2f32dec7cae9d3</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3422">
+Removed arrow between blocks - BDD
+</text>
+<g>
+<path d="M75,3435 L75,3442.5 L75,3450 L75,3630" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="3435" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>2bcca0a627abeea59f76320feb1d499cb34645de</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3437">
+GaussNewton() implementation
+</text>
+<g>
+<path d="M45,3450 L45,3457.5 L45,3465 L45,3465" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3450" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>d3565c69b59e9bf0eb5624fcd5f7f8905cd91e92</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3452">
+docs: update generated project context
+</text>
+<g>
+<path d="M45,3465 L45,3472.5 L45,3480 L45,3480" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3465" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>3d75190596eaf27b0872aed41413727401742014</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3467">
+Tilføjet BDD-ATLAS.drawio
+</text>
+<g>
+<path d="M45,3480 L45,3487.5 L45,3495 L45,3495" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3480" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>a5901def77783a9593673a6ccd388aa7ea3b601c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3482">
+docs: update generated project context
+</text>
+<g>
+<path d="M45,3495 L45,3502.5 L45,3510 L45,3510" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3495" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>20128686a5c5cea3881eae0e224af44479766027</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3497">
+Tilføjet IBD-ATLAS.drawio
+</text>
+<g>
+<path d="M45,3510 L45,3517.5 L45,3525 L45,3525" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3510" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>66755ef23323618e4eddbff3e7a2af738e57f912</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3512">
+Tilføjet UML_klassediagram_NODE.drawio
+</text>
+<g>
+<path d="M45,3525 L45,3532.5 L45,3540 L45,3540" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3525" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>19f4c5c7819a828bbc1228fb45cd5ac32a3f0f76</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3527">
+docs: update generated project context
+</text>
+<g>
+<path d="M45,3540 L45,3547.5 L45,3555 L45,3555" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3540" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>b2162d6aed676ba2bb540b4735c1b0b3c3393f05</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3542">
+Tilføjet UML_klassediagram_NODE.drawio
+</text>
+<g>
+<path d="M45,3555 L45,3562.5 L45,3570 L45,3570" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3555" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>9b3dcfbf2661a5184082b17d6fe72c88a07fee94</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3557">
+docs: update generated project context
+</text>
+<g>
+<path d="M45,3570 L45,3667.5 L30,3675 L30,3675" fill="none" stroke="turquoise" stroke-width="1"/>
+<circle cx="45" cy="3570" fill="turquoise" r="4" stroke="turquoise" stroke-width="1">
+<title>2fe70c87125e6c587b5426254a2c48cf18c9c999</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3572">
+tilføjelse af construction mappe og softwarearkitektture billede
+</text>
+<g>
+<path d="M90,3585 L90,3592.5 L90,3600 L90,3615" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="3585" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>e410b541b89d832e6fadb786756c1376c3c014d3</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3587">
+Omdøb code/slave til code/node
+</text>
+<g>
+<path d="M105,3600 L105,3787.5 L90,3795 L90,3795" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="105" cy="3600" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>e63e35177c8f8fc3d4beb724b94e5d146dea2779</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3602">
+Omdøb code/slave til code/node
+</text>
+<g transform="translate(105, 3600)">
+<g>
+<text x="-220.8" y="3.5">
+origin/haendelses-detektering
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-219.8 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M90,3615 L90,3622.5 L90,3630 L90,3795" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="3615" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>58c52046e56b1ab53e8336fc6815b743110735e3</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3617">
+update names from using slave to node + tcp WIP
+</text>
+<g>
+<path d="M75,3630 L75,3637.5 L75,3645 L75,3645" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="3630" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>4b07ec0d4618f32f2c82e21e5354d91de994b3af</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3632">
+Test2 hej
+</text>
+<g>
+<path d="M75,3645 L75,3652.5 L75,3660 L75,3660" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="3645" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>ce4fcb3ba7e016eb8be39812a7f6b03a430d75d0</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3647">
+Fix whitespace (CRLF + trailing spaces), untrack tdoa binary
+</text>
+<g>
+<path d="M75,3660 L75,3667.5 L75,3675 L75,3780" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="3660" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>3bd68cbe976e94a6c2a6cd87f9a2e8d70eb16b52</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3662">
+Structure change - unfinished code
+</text>
+<g>
+<path d="M30,3675 L30,3682.5 L30,3690 L30,3690" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,3675 L30,3675 L45,3682.5 L45,3705" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="30" cy="3675" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>90382deccb6b4461cc813257ed3f363eb1176849</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3677">
+Merge pull request #7 from ViktorFoerrisdahl/ringbuffer
+</text>
+<g>
+<path d="M30,3690 L30,3697.5 L30,3705 L30,3810" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="3690" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>ef4d3abd847bc6b78f486f1cbce72124d324d938</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3692">
+fixede whitespaces
+</text>
+<g>
+<path d="M45,3705 L45,3712.5 L45,3720 L45,3720" fill="none" stroke="gray" stroke-width="1"/>
+<path d="M45,3705 L45,3712.5 L30,3720 L30,3810" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="45" cy="3705" fill="white" r="4" stroke="gray" stroke-width="1">
+<title>e8efc4e0559e3b0602c93f73ad84b19795dbe0a0</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3707">
+Merge branch 'develop' into ringbuffer
+</text>
+<g>
+<path d="M45,3720 L45,3727.5 L45,3735 L45,3735" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="3720" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>81b93328b9a6c13c107430b2ecbdd7455f1786da</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3722">
+bedre test til ringbuffer
+</text>
+<g>
+<path d="M45,3735 L45,3742.5 L45,3750 L45,3750" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="3735" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>7943ccad67e48085a4b9311c1f1ca3e4ed7727ea</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3737">
+test lavet til ringbuffer
+</text>
+<g>
+<path d="M45,3750 L45,3757.5 L45,3765 L45,4035" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="3750" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>e4c2cf092f9aa2bb964e1abae215433abfdef314</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3752">
+udkast ringbuffer
+</text>
+<g>
+<path d="M120,3765 L120,3772.5 L120,3780 L120,4095" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="120" cy="3765" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>e7e24a0f05272a2e9cb93094dfceb8b14ab2efee</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3767">
+start af datastreaming og ringbuffer
+</text>
+<g transform="translate(120, 3765)">
+<g>
+<text x="-156" y="3.5">
+origin/datastreaming
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-155 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M75,3780 L75,3802.5 L30,3810 L30,3810" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="75" cy="3780" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>c0ffa6da41e56c381b3554d25b7f0cd9ab946e79</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3782">
+Small unfinished changes to tdoa using new struct
+</text>
+<g>
+<path d="M90,3795 L90,3802.5 L90,3810 L90,3855" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="3795" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>f50ac78b680c9cccfb28781122fa9d6ded776efc</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3797">
+removed channel attr. in detectedEvent
+</text>
+<g>
+<path d="M30,3810 L30,3817.5 L30,3825 L30,3930" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="3810" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>7acfa741cb74fbb83ec7d42db82752e8cdf4d28b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3812">
+tdoa sprint0
+</text>
+<g>
+<path d="M60,3825 L60,3832.5 L60,3840 L60,3840" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="3825" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>b85ddfee5efcfc98366454827ea599a7425dceaa</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3827">
+cmake implemented. Now builds and tui displays initial grid with blue reqtangle to show microphone area.
+</text>
+<g>
+<path d="M60,3840 L60,3847.5 L60,3855 L60,3915" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="3840" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>db77ea9758bbd964d15354cc207bcd522c4f086d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3842">
+Initial first test. Succesfully made cpp program run a python program to open plot.
+</text>
+<g>
+<path d="M90,3855 L90,3862.5 L90,3870 L90,3870" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="3855" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>b52ac861386c51c4c3d2bd8442e14980fbcfaae2</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3857">
+Remove whitespaces
+</text>
+<g>
+<path d="M90,3870 L90,3877.5 L90,3885 L90,3885" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="3870" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>841b4456a9dd28cfd6148c839820373e90585f93</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3872">
+haendelses detektering draft
+</text>
+<g>
+<path d="M90,3885 L90,3892.5 L90,3900 L90,3900" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="3885" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>f7f9ef8430579217dc3be89e2beb34b0641b47f0</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3887">
+Sync rapport fra Overleaf (2026-10-13 14:27)
+</text>
+<g>
+<path d="M90,3900 L90,3922.5 L30,3930 L30,3930" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="90" cy="3900" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>abe42ead693e8f494e4df972b3d1d76996f3b076</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3902">
+Sync rapport fra Overleaf (2026-10-13 14:18)
+</text>
+<g>
+<path d="M60,3915 L60,3922.5 L60,3930 L60,4200" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="3915" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>c54b960dfe935077cc331827b59fb9581aef011c</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3917">
+added test terminal
+</text>
+<g>
+<path d="M30,3930 L30,3937.5 L30,3945 L30,3945" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="3930" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>34d75dbc99e530f879917b00b84df25436cbc1c3</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3932">
+add sync_overleaf script
+</text>
+<g>
+<path d="M30,3945 L30,3952.5 L30,3960 L30,3960" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="3945" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>5c14911c081a48c8cfdd121ee7c7d294d1ecfaa1</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3947">
+Sync rapport fra Overleaf (2026-09-29 22:03)
+</text>
+<g>
+<path d="M30,3960 L30,3967.5 L30,3975 L30,3975" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="3960" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>bb6f546246c98e9eea5f2bde30e0662524f0c290</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3962">
+remove latex buildfiles
+</text>
+<g>
+<path d="M30,3975 L30,3982.5 L30,3990 L30,3990" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="3975" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>fc00f9da7d18ee1d126ff4fe564a9c9750ce1a58</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3977">
+Sync rapport fra Overleaf (2026-09-29 21:35)
+</text>
+<g>
+<path d="M30,3990 L30,3997.5 L30,4005 L30,4005" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="3990" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>9e02054aa6f3eeac74fdfdc07ab8e30365ed10e6</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="3992">
+Sync rapport fra Overleaf (2026-09-29 21:35)
+</text>
+<g>
+<path d="M30,4005 L30,4012.5 L30,4020 L30,4020" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4005" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>4ef3bf0f9355e268b9ef5003221c5f8942733afa</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4007">
+Sync rapport fra Overleaf (2026-09-29 21:31)
+</text>
+<g>
+<path d="M30,4020 L30,4027.5 L30,4035 L30,4050" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4020" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>ce2751a9dec960c85f45d9e3877121d89a71d530</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4022">
+Remove Dependabot version update automation
+</text>
+<g>
+<path d="M45,4035 L45,4042.5 L45,4050 L45,4125" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="4035" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>98fa9211e57b0da8a06090782710287b048da8ea</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4037">
+første udkast
+</text>
+<g transform="translate(45, 4035)">
+<g>
+<text x="-127.200005" y="3.5">
+origin/simulator
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-126.200005 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M30,4050 L30,4057.5 L30,4065 L30,4065" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4050" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>308f28ab496f25b4a76ea0007dec9593535845a7</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4052">
+Group GitHub Actions dependency updates
+</text>
+<g>
+<path d="M30,4065 L30,4072.5 L30,4080 L30,4080" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4065" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>dcb826bd249e6df56c0433665180fa61660463f5</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4067">
+docs: update generated project context
+</text>
+<g>
+<path d="M30,4080 L30,4087.5 L30,4095 L30,4140" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4080" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>b1abdbfac1fc99bf86e87b594e93b8c4b5ada9e2</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4082">
+Organize project documentation and automate AI context generation
+</text>
+<g>
+<path d="M120,4095 L120,4102.5 L120,4110 L120,4110" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="120" cy="4095" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>6577f846ac89622971c28fa6fc01d658a70c00b3</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4097">
+docs: update generated project context
+</text>
+<g>
+<path d="M120,4110 L120,4132.5 L30,4140 L30,4140" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="120" cy="4110" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>5188d964eab18844e771144ec1d95ed9913431f1</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4112">
+Organize project documentation and automate AI context generation
+</text>
+<g>
+<path d="M45,4125 L45,4132.5 L30,4140 L30,4140" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="45" cy="4125" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>e335bf2f7465ed9c2aac6335da3c7048a33e5205</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4127">
+Simulator skeleton
+</text>
+<g>
+<path d="M30,4140 L30,4147.5 L30,4155 L30,4155" fill="none" stroke="orange" stroke-width="1"/>
+<path d="M30,4140 L30,4140 L45,4147.5 L45,4170" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="30" cy="4140" fill="white" r="4" stroke="orange" stroke-width="1">
+<title>f93aa8f7aff1f7a5de8a67ba93236bf62e647376</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4142">
+Merge branch 'develop' of https://github.com/ViktorFoerrisdahl/SW3PRJ3_5 into develop
+</text>
+<g>
+<path d="M30,4155 L30,4162.5 L30,4170 L30,4185" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4155" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>85e07ccc1b145c981cffa2c00b504fcdb3f6635b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4157">
+Deployment diagram added
+</text>
+<g>
+<path d="M45,4170 L45,4177.5 L30,4185 L30,4185" fill="none" stroke="purple" stroke-width="1"/>
+<circle cx="45" cy="4170" fill="purple" r="4" stroke="purple" stroke-width="1">
+<title>2cfe8ca7e5eadcdee80bb8a77b437bf7aa6626a8</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4172">
+Update README for English naming and comments
+</text>
+<g>
+<path d="M30,4185 L30,4192.5 L30,4200 L30,4230" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4185" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>6c2b43fc974aacb2c352cd40711913452ea89688</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4187">
+tilføjede dokumentation fra teams
+</text>
+<g>
+<path d="M60,4200 L60,4207.5 L60,4215 L60,4215" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="4200" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>80f7cf0cc9ba020a9dd333208c25cdd9ad13d50a</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4202">
+made version of plot with blue sqaure to represent microfone capture area
+</text>
+<g>
+<path d="M60,4215 L60,4222.5 L30,4230 L30,4230" fill="none" stroke="gray" stroke-width="1"/>
+<circle cx="60" cy="4215" fill="gray" r="4" stroke="gray" stroke-width="1">
+<title>92f18f28d23d0dd6da51d130edeb72ca8d9cdf4a</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4217">
+made test to run python script to plot from cpp file
+</text>
+<g>
+<path d="M30,4230 L30,4237.5 L30,4245 L30,4245" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4230" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>7f3be2e7e9ce829222a3fe3b525ee5a0dd9a5518</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4232">
+Revise README with new project name and conventions
+</text>
+<g transform="translate(30, 4230)">
+<g>
+<text x="-62.4" y="3.5">
+release
+</text>
+<path d="M-10,6.5 l6,-7 l-6,-7 h-61.4 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+<g>
+<text x="-180.20001" y="3.5">
+origin/release
+</text>
+<path d="M-77.4,6.5 l6,-7 l-6,-7 h-111.8 l6,7 l-6,7 z" fill="#00000030" stroke="#00000000"/>
+</g>
+</g>
+<g>
+<path d="M30,4245 L30,4252.5 L30,4260 L30,4260" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4245" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>441b8e5b88289810dfa1b071889d0f57f30e6d97</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4247">
+Improve README formatting and add Doxygen section
+</text>
+<g>
+<path d="M30,4260 L30,4267.5 L30,4275 L30,4275" fill="none" stroke="orange" stroke-width="1"/>
+<circle cx="30" cy="4260" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>9c35cfdbfde1a15159e0812e8809bfbe5936f60d</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4262">
+Update README with code conventions
+</text>
+<g>
+<circle cx="30" cy="4275" fill="orange" r="4" stroke="orange" stroke-width="1">
+<title>9c338a7a579b77425be2211dde0331b1a61c1a8b</title>
+</circle>
+</g>
+<text style="font-family:monospace;font-size:12px" x="150" y="4277">
+Initial commit
+</text>
+</svg>

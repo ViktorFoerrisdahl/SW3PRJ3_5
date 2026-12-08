@@ -7,11 +7,20 @@
 
 #include "frame.h" // Frame (fra common/frame.h)
 
-// Fortæller json_dto, hvordan std::vector<Frame> skrives/læses som JSON.
-// Frames bliver til ét fladt array med kanalerne interleaved:
-// [ch0, ch1, ch0, ch1, ...], samme rækkefølge som i ALSA-bufferen.
+/**
+ * @struct FramesJsonRW
+ * @brief json_dto read/write helper for std::vector<Frame>.
+ * @details Frames are stored as one flat JSON array with interleaved channels
+ * [ch0, ch1, ch0, ch1, ...], same order as in the ALSA buffer.
+ */
 struct FramesJsonRW
 {
+	/**
+	 * @brief Write frames as a flat interleaved JSON array.
+	 * @param frames Frames to write.
+	 * @param to Destination JSON value.
+	 * @param allocator RapidJSON allocator.
+	 */
 	void write(const std::vector<Frame> &frames, rapidjson::Value &to,
 			   rapidjson::MemoryPoolAllocator<> &allocator) const
 	{
@@ -24,6 +33,12 @@ struct FramesJsonRW
 		}
 	}
 
+	/**
+	 * @brief Read frames from a flat interleaved JSON array.
+	 * @param frames Output frames, cleared before reading.
+	 * @param from Source JSON value.
+	 * @throw json_dto::ex_t if from is not an array with an even number of samples.
+	 */
 	void read(std::vector<Frame> &frames, const rapidjson::Value &from) const
 	{
 		if (!from.IsArray() || from.Size() % 2 != 0)
@@ -39,18 +54,47 @@ struct FramesJsonRW
 	}
 };
 
-// Én detekteret hændelse. Den er hændelsesdetekteringens output på noden og
-// sendes som én linje JSON (se json_io) fra NodeTCP til OrchestratorTCP.
+/**
+ * @struct DetectedEvent
+ * @brief One detected event, the output of the event detection on a node.
+ * @details Sent as one JSON line from NodeTCP to OrchestratorTCP.
+ */
 struct DetectedEvent
 {
-	uint16_t node_id = 0;		 // hvilken mikrofonnode hændelsen kommer fra
-	uint32_t event_seq = 0;		 // løbenummer for hændelsen på denne node
-	uint32_t sample_rate = 0;	 // fx 48000
-	int64_t t_first_ns = 0;		 // PTP-synkroniseret timestamp for udsnittets første frame
-	uint32_t trigger_offset = 0; // triggerpunktets placering i udsnittet (frame-nr.)
-	std::vector<Frame> frames;	 // de rå S32_LE-samples, kanalerne interleaved i hver frame
+	/**
+	 * @brief ID of the microphone node that detected the event.
+	 */
+	uint16_t node_id = 0;
 
-	// Bestemmer JSON-formatet for json_dto (bruges både til at skrive og læse).
+	/**
+	 * @brief Sequence number of the event on this node.
+	 */
+	uint32_t event_seq = 0;
+
+	/**
+	 * @brief Sample rate in Hz, e.g. 48000.
+	 */
+	uint32_t sample_rate = 0;
+
+	/**
+	 * @brief PTP-synchronised timestamp of the first frame in ns.
+	 */
+	int64_t t_first_ns = 0;
+
+	/**
+	 * @brief Position of the trigger point in the excerpt (frame index).
+	 */
+	uint32_t trigger_offset = 0;
+
+	/**
+	 * @brief Raw S32_LE samples, channels interleaved in each frame.
+	 */
+	std::vector<Frame> frames;
+
+	/**
+	 * @brief Define the JSON format for json_dto (used for both reading and writing).
+	 * @param io json_dto reader or writer.
+	 */
 	template <typename Json_Io>
 	void json_io(Json_Io &io)
 	{

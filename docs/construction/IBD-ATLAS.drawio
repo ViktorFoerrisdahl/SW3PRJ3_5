@@ -1,16 +1,16 @@
 <mxfile host="app.diagrams.net" pages="3">
   <diagram name="IBD – Atlas" id="NfXR4EZiMoBuLiOLwNO0">
-    <mxGraphModel dx="1135" dy="696" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1493" dy="764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="f1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=420;height=30;fontStyle=1;fontSize=12;fontColor=#1b2330;strokeColor=#1b2330;strokeWidth=1.5;fillColor=none;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="ibd [Block] Atlas [IBD – Intern struktur]" vertex="1">
+        <mxCell id="f1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=170;height=30;fontStyle=1;fontSize=12;fontColor=#1b2330;strokeColor=#1b2330;strokeWidth=1.5;fillColor=none;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="IBD - ATLAS" vertex="1">
           <mxGeometry height="680" width="1420" x="20" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="ctrl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=center;spacingTop=6;fontSize=12;fontColor=#1b2330;fillColor=#ffffff;strokeColor=#1f4e9c;strokeWidth=1.5;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="&lt;b&gt;controller&lt;/b&gt; : Controller [1]" vertex="1">
+        <mxCell id="ctrl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=center;spacingTop=6;fontSize=12;fontColor=#1b2330;fillColor=#ffffff;strokeColor=#1f4e9c;strokeWidth=1.5;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;b&gt;controller&lt;/b&gt; : Controller [1]" vertex="1">
           <mxGeometry height="240" width="308" x="60" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="ctrl_eth_lbl" parent="ctrl" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout Eth_com : TCP" vertex="1">
+        <mxCell id="ctrl_eth_lbl" parent="ctrl" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout TCP: Wifi" vertex="1">
           <mxGeometry height="18" width="160" x="128" y="61" as="geometry" />
         </mxCell>
         <mxCell id="ctrl_gui_lbl" parent="ctrl" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout GUI : SSH" vertex="1">
@@ -32,9 +32,9 @@
           <mxGeometry height="20" width="20" x="140" y="-10" as="geometry" />
         </mxCell>
         <mxCell id="nodes" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=center;spacingTop=6;fontSize=12;fontColor=#1b2330;fillColor=#ffffff;strokeColor=#1f4e9c;strokeWidth=1.5;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;b&gt;nodes&lt;/b&gt; : Nodes [2]" vertex="1">
-          <mxGeometry height="450" width="370" x="560" y="100" as="geometry" />
+          <mxGeometry height="450" width="430" x="560" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="n_eth_lbl" parent="nodes" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout Eth_com : TCP" vertex="1">
+        <mxCell id="n_eth_lbl" parent="nodes" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout TCP : Wifi" vertex="1">
           <mxGeometry height="18" width="170" x="12" y="61" as="geometry" />
         </mxCell>
         <mxCell id="n_ptp_lbl" parent="nodes" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout PTP : PTP" vertex="1">
@@ -125,7 +125,7 @@
         <mxCell id="ASk74-GY1h75qxKgkLXu-26" parent="1" style="html=1;shape=mxgraph.sysml.port;sysMLPortType=flowN;rotation=-90;" value="i" vertex="1">
           <mxGeometry height="20" width="20" x="1430" y="408" as="geometry" />
         </mxCell>
-        <mxCell id="knZOiBaP7Jywiydl_R4m-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="in sound : dB" vertex="1">
+        <mxCell id="knZOiBaP7Jywiydl_R4m-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="in sound :&amp;nbsp; SPL" vertex="1">
           <mxGeometry height="18" width="200" x="1350" y="429" as="geometry" />
         </mxCell>
         <mxCell id="hJeCAv4hOwU8qvgDcOTy-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=center;spacingTop=6;fontSize=12;fontColor=#1b2330;fillColor=#ffffff;strokeColor=#1f4e9c;strokeWidth=1.5;" value="&lt;b&gt;mics&lt;/b&gt; : Mics[4]" vertex="1">
@@ -157,6 +157,22 @@
         </mxCell>
         <mxCell id="hJeCAv4hOwU8qvgDcOTy-21" parent="hJeCAv4hOwU8qvgDcOTy-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="out data : PCM" vertex="1">
           <mxGeometry height="18" width="105" x="20" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ugteMftJCV_I4Y71zF0M-3" parent="hJeCAv4hOwU8qvgDcOTy-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="in sel:&amp;nbsp; 0/3.3 V" vertex="1">
+          <mxGeometry height="18" width="105" x="20" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="ugteMftJCV_I4Y71zF0M-22" edge="1" parent="hJeCAv4hOwU8qvgDcOTy-1" source="ugteMftJCV_I4Y71zF0M-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=1.5;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-80" y="89" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ugteMftJCV_I4Y71zF0M-23" edge="1" parent="hJeCAv4hOwU8qvgDcOTy-1" source="ugteMftJCV_I4Y71zF0M-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=1.5;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-50.00000000000023" y="128.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ugteMftJCV_I4Y71zF0M-15" parent="hJeCAv4hOwU8qvgDcOTy-1" style="html=1;shape=mxgraph.sysml.port;sysMLPortType=flowN;rotation=90;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="-10" y="49" as="geometry" />
         </mxCell>
         <mxCell id="hJeCAv4hOwU8qvgDcOTy-9" edge="1" parent="1" source="ASk74-GY1h75qxKgkLXu-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="ASk74-GY1h75qxKgkLXu-24">
           <mxGeometry relative="1" as="geometry" />
