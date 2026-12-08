@@ -30,6 +30,7 @@ void microphones::inputMics()
         AmountOfMic = (static_cast<int>(AmountOfMic));
 
         std::vector<MIC_POSITION> tempVector;
+        double minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9;
 
         for (int i = 0; i < AmountOfMic; i++)
         {
@@ -71,7 +72,18 @@ void microphones::inputMics()
                     tempMicPos.node_id = 1;
                 }
             }
+            minX = std::min(minX, tempMicPos.x_m);
+            maxX = std::max(maxX, tempMicPos.x_m);
+            minY = std::min(minY, tempMicPos.y_m);
+            maxY = std::max(maxY, tempMicPos.y_m);
+
+
             tempVector.push_back(tempMicPos);
+        }
+        if (maxX - minX < 1.0 || maxY - minY < 1.0)   // NEW
+        {
+            std::cout << "Microphones must span at least 1 x 1 m. Try again\n";
+            return inputMics();   // ask again from the start
         }
 
         this->replace(tempVector);
