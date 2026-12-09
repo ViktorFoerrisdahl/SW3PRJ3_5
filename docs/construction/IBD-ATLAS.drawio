@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" pages="3">
   <diagram name="IBD – Atlas" id="NfXR4EZiMoBuLiOLwNO0">
-    <mxGraphModel dx="1493" dy="764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="858" dy="439" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -13,7 +13,7 @@
         <mxCell id="ctrl_eth_lbl" parent="ctrl" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout TCP: Wifi" vertex="1">
           <mxGeometry height="18" width="160" x="128" y="61" as="geometry" />
         </mxCell>
-        <mxCell id="ctrl_gui_lbl" parent="ctrl" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout GUI : SSH" vertex="1">
+        <mxCell id="ctrl_gui_lbl" parent="ctrl" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout TUI : SSH" vertex="1">
           <mxGeometry height="18" width="140" x="80" y="212" as="geometry" />
         </mxCell>
         <mxCell id="ASk74-GY1h75qxKgkLXu-1" parent="ctrl" style="html=1;shape=mxgraph.sysml.port;sysMLPortType=doubleH;" value="" vertex="1">
@@ -22,7 +22,7 @@
         <mxCell id="pc" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=center;spacingTop=6;fontSize=12;fontColor=#1b2330;fillColor=#ffffff;strokeColor=#1f4e9c;strokeWidth=1.5;" value="&lt;b&gt;pc&lt;/b&gt; : PC-Interface [1]" vertex="1">
           <mxGeometry height="180" width="300" x="60" y="480" as="geometry" />
         </mxCell>
-        <mxCell id="pc_gui_lbl" parent="pc" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout GUI : SSH" vertex="1">
+        <mxCell id="pc_gui_lbl" parent="pc" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="inout TUI : SSH" vertex="1">
           <mxGeometry height="18" width="140" x="80" y="30" as="geometry" />
         </mxCell>
         <mxCell id="pc_cmds_lbl" parent="pc" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontSize=10;fontColor=#1b2330;" value="in Cmds : ASCII" vertex="1">
