@@ -415,9 +415,9 @@
   },
   {
     "source": "construction/BDD-ATLAS.drawio",
-    "sha256": "0f71f46903eeed012a3779d47ae6a71dcae5fca991a3a8e4ac3b61fa899f3018",
+    "sha256": "144a2927ec078a792793bcf054e81745564cbc46419e557d3b0578c34a7244ee",
     "output": "bdd-atlas--10871c22180e6716.md",
-    "output_sha256": "dc3e760c40ee1d488a9dbbf365febe0b357949dd0cdf4b5d0bb1b55578610551",
+    "output_sha256": "74129234e399ca9eb3f0f2ed1b2c0d6baef43c958960c0aa70dbe3e0629c387a",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
