@@ -1,5 +1,5 @@
-#ifndef MENU1_H
-#define MENU1_H
+#ifndef MENU_H
+#define MENU_H
 
 /**
  * @class menu

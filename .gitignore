@@ -89,3 +89,7 @@ rapport/*.pdf
 # Logs
 /code/orchestrator/system/logs/*
 !/code/orchestrator/system/logs/.gitkeep
+
+# draw.io backup and temporary files
+.$*.bkp
+.$*.dtmp

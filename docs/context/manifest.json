@@ -11,9 +11,9 @@
   },
   {
     "source": "Construction/Activity diagram node.drawio",
-    "sha256": "4ab10fdce0afd285303375c2e4679d939a4addd763a1e0b30bf30f20a2749061",
+    "sha256": "3ebe3af5be7ce02954a0f583e692fb1990ee68b40900f6afccbc652ab81546ce",
     "output": "activity-diagram-node--858746c70587b0e6.md",
-    "output_sha256": "5a76a3e8f46353ddf4d95302b8a1e1d8f5608fd347016e2b18f3c4f7c7918973",
+    "output_sha256": "9ab83e6f1c5ed35b3a80f093cfd697e51bbc6e2b1b1af9090977b998c1a53011",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -21,9 +21,9 @@
   },
   {
     "source": "Construction/Activity diagram orchestrator v4.drawio",
-    "sha256": "fa555c47811d266d321729d71393a2be7cbe390095c0cd7072235efcbb635b2e",
+    "sha256": "fa52fbbe4d4f478b5ac8b04279fb8de71cb3ba51f410ce19cd2695382258e93a",
     "output": "activity-diagram-orchestrator-v4--3a89febe6a5b8bbb.md",
-    "output_sha256": "c864adcb2509081eb4d34dbbe76e18856cd620683f71f0db322e87f26cb96676",
+    "output_sha256": "726447a8e39faa8553e7778ef2af7d9b985f1b437b44ea05529ad319b79b2b02",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -111,9 +111,9 @@
   },
   {
     "source": "Construction/UML_klassediagram_ORCHESTRATOR.drawio",
-    "sha256": "cc7f33740d42c51e7b8e533008b574e11d9a58ec3505f1c77f52e98e10e4d226",
+    "sha256": "5cc860ea1e1427e66034e26e365f85bed13412a0d5cb856a937f4bb1507a9c4d",
     "output": "uml-klassediagram-orchestrator--7f5aa733a07756a5.md",
-    "output_sha256": "6ebb87ebf0a8fad82cbeb75bd0e57736f0f45fe4b299723ce95a17e5b9496460",
+    "output_sha256": "5c085902be620228489ac637656b699a1a23eb494dc23bc78d19fe942dcf9fa7",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -325,9 +325,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "c8d514f591ecea86b24ebc6cf5065196dbebd1718cf6385af2ef93b2c1ee48c1",
+    "sha256": "c84cd3f6e72a2d2586bf58bc1581f7c5dadc57ad9ffc91c7cf7f104a651f9879",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "e1199f3a421a1e58c75a0f13f6001969c0d9ed6fc811f6fc074ade664c32d832",
+    "output_sha256": "0bedfcc443758bc94629483631e65608e48ec5afb27256322f3291e509fb2318",
     "status": "klar til læsning",
     "notes": []
   },
@@ -415,9 +415,9 @@
   },
   {
     "source": "construction/BDD-ATLAS.drawio",
-    "sha256": "942e3a0b4351273f98b7e3f03d8e593aee068281bee7c35b0c5dabd2eb252e13",
+    "sha256": "ab5cae17055174f5bf3427e12efe9cf549289c3b3b7f8eafd40785ab5619fb24",
     "output": "bdd-atlas--10871c22180e6716.md",
-    "output_sha256": "fd0ff7831719fdaba18848c55e713f2ce9aef3483956df67b4195e83287e0c38",
+    "output_sha256": "641376df2f030e683b90f111adbe4bae731c412277e9f21a3e4acbb626af521a",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -435,9 +435,9 @@
   },
   {
     "source": "construction/IBD-ATLAS.drawio",
-    "sha256": "3564b26df0428bf41af4a8549129b156faae3f68ad91464dfdcd3ed6b631dfb0",
+    "sha256": "590056b2f42645544764ebd1f59ff5e3463b6bb3e17d7fce9d682534037e5c21",
     "output": "ibd-atlas--0815fca310c0e093.md",
-    "output_sha256": "f337560d3a65e0b063c5aae3833b20b4c7a3f511b5f1b903909d4c0e8c58d620",
+    "output_sha256": "f1098940826b190896f74db08e53f92e121940bec4bd18b5514a0d6e136f78b5",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."

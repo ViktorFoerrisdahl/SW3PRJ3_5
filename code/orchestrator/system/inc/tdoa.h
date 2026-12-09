@@ -2,7 +2,7 @@
 #include <string>
 #include <vector>
 #include "detected_event.h"  // DetectedEvent (code/common)
-#include "microphones.h"  // MIC_POSITION
+#include "microphones.h"     // MIC_POSITION
 
 /**
  * @struct TDOA_RESULT
@@ -45,69 +45,79 @@ class tdoa
 {
 
 private:
-    /**
-     * @brief Max lag between mics in samples: 3x3 m diagonal (4.24 m) / speed of sound * 48 kHz = ~594, capped at 600.
-     */
-    static const int MAX_LAG_SAMPLES = 600;
+    static constexpr size_t NOISE_SAMPLES = 128;    ///< Samples at the start of the buffer used as noise reference (2.7 ms at 48 kHz).
+    static constexpr double ONSET_FRACTION = 0.2;   ///< Onset threshold as a fraction of the peak...
+    static constexpr double NOISE_FACTOR = 6.0;     ///< ...but at least this many times the noise RMS.
+    static constexpr double MAX_RESIDUAL_M = 0.15;  ///< Max allowed residual RMS in metres for a valid result.
+    static constexpr double GRID_STEP_M = 0.20;     ///< Distance between grid search points in metres.
 
     /**
-     * @brief Max allowed residual RMS in metres (15 cm).
-     */
-    static constexpr double MAX_RESIDUAL_M = 0.15;
-
-    /**
-     * @brief Find a specific microphone, so the mics are used in the right order.
-     * @param mics Microphone list.
-     * @param node_id Node the mic is connected to.
-     * @param channel Channel on that node.
-     * @return Pointer into mics, or nullptr if not found.
+     * @brief Finds the microphone with a given node id and channel.
+     * @param mics Configured microphone positions.
+     * @param node_id Node the channel belongs to.
+     * @param channel Channel on the node (0 or 1).
+     * @return Pointer into @p mics, or nullptr if no microphone matches.
      */
     static const MIC_POSITION* FindMic(const std::vector<MIC_POSITION> &mics, const uint16_t &node_id, const uint16_t &channel);
+
     /**
-     * @brief Find the lag in samples where sig best matches ref.
-     * @param ref Reference signal.
-     * @param sig Signal to compare.
-     * @return Lag in samples with sub-sample precision, within +/- MAX_LAG_SAMPLES.
+     * @brief Finds the onset (first arrival) of the sound on one channel.
+     *
+     * Removes the DC offset, measures the noise in the first NOISE_SAMPLES samples and
+     * returns the first sample above max(ONSET_FRACTION * peak, NOISE_FACTOR * noise).
+     * Assumes the start of the buffer is silence (the node sends 15 ms before the trigger).
+     * @param event Event containing the interleaved samples.
+     * @param channel Channel to analyse (0 or 1).
+     * @return Sample index of the onset, or event.frames.size() if no sound was found.
      */
-    static double CrossCorrelate(const std::vector<double> &ref, const std::vector<double> &sig);
+    static size_t FindOnset(const DetectedEvent &event, int channel);
+
     /**
-     * @brief Rough position estimate with a grid search in 20 cm steps.
-     * @param mics Microphone positions.
-     * @param tdoa_s Time differences in s relative to the first mic.
-     * @param x_m Set to the estimated x position in metres.
-     * @param y_m Set to the estimated y position in metres.
+     * @brief Coarse search for a start guess for Gauss-Newton.
+     *
+     * Searches the rectangle spanned by the microphones in steps of GRID_STEP_M and picks
+     * the point with the smallest sum of squared residuals. Assumes the microphones span at
+     * least 1 x 1 m (validated in the TUI).
+     * @param mics Microphone positions; mics[0] is the reference.
+     * @param tdoa_s Time difference to the reference for each microphone, in seconds (tdoa_s[0] = 0).
+     * @param[out] x_m Best x position in metres.
+     * @param[out] y_m Best y position in metres.
      */
     static void GridSearch(const std::vector<MIC_POSITION> &mics, const std::vector<double> &tdoa_s, double &x_m, double &y_m);
+
     /**
-     * @brief Refine a position with Gauss-Newton least squares.
-     * @param mics Microphone positions.
-     * @param tdoa_s Time differences in s relative to the first mic.
-     * @param x_m Start guess in, refined x position out (metres).
-     * @param y_m Start guess in, refined y position out (metres).
-     * @return Residual RMS in metres.
+     * @brief Refines a position with Gauss-Newton least squares.
+     *
+     * Stops after 80 iterations, when the step is below 0.1 mm, or when the
+     * 2 x 2 matrix is (nearly) singular.
+     * @param mics Microphone positions; mics[0] is the reference.
+     * @param tdoa_s Time difference to the reference for each microphone, in seconds.
+     * @param[in,out] x_m Start guess on input, refined x position in metres on output.
+     * @param[in,out] y_m Start guess on input, refined y position in metres on output.
+     * @return RMS of the residuals at the final position, in metres.
      */
     static double GaussNewton(const std::vector<MIC_POSITION> &mics, const std::vector<double> &tdoa_s, double &x_m, double &y_m);
+
     /**
-     * @brief Solve the position with GridSearch() followed by GaussNewton().
-     * @param mics Microphone positions.
-     * @param tdoa_s Time differences in s relative to the first mic.
-     * @param x_m Set to the x position in metres.
-     * @param y_m Set to the y position in metres.
-     * @return Residual RMS in metres.
+     * @brief Runs GridSearch() followed by GaussNewton().
+     * @param mics Microphone positions; mics[0] is the reference.
+     * @param tdoa_s Time difference to the reference for each microphone, in seconds.
+     * @param[out] x_m Estimated x position in metres.
+     * @param[out] y_m Estimated y position in metres.
+     * @return RMS of the residuals at the final position, in metres.
      */
     static double SolvePosition(const std::vector<MIC_POSITION> &mics, const std::vector<double> &tdoa_s, double &x_m, double &y_m);
 
 public:
-    /**
-     * @brief Speed of sound in m/s. Public because the mock test uses it.
-     */
-    static constexpr double SPEED_OF_SOUND_M_PER_S = 343.0;
+    static constexpr double SPEED_OF_SOUND_M_PER_S = 343.0;  ///< Converts time differences to distance differences (m/s, ~20 °C).
 
     /**
-     * @brief Compute the position from a pair of events.
-     * @param events Two events, one per node, each with two channels.
-     * @param mics Microphone positions with node_id and channel.
-     * @return The result. valid is false if a mic is missing or the residual RMS is too large.
+     * @brief Computes the source position from one event pair.
+     * @param events One event per node from the same sound (normally two).
+     * @param mics Configured microphone positions; each channel is matched by node_id and channel.
+     * @return Position, residual RMS and timestamp. valid is false if a microphone is unknown,
+     *         an event is unusable, no onset was found, fewer than four microphones were matched,
+     *         or the residual RMS is at or above MAX_RESIDUAL_M.
      */
     TDOA_RESULT ComputePosition(const std::vector<DetectedEvent> &events, const std::vector<MIC_POSITION> &mics);
 };
