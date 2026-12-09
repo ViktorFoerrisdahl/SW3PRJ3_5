@@ -52,6 +52,7 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [node/tests/event_detection/integration_tests/event_detection_hw_test](node/tests/event_detection/integration_tests/event_detection_hw_test)
 - [node/tests/event_detection/integration_tests/event_detection_hw_test.cpp](node/tests/event_detection/integration_tests/event_detection_hw_test.cpp)
 - [node/tests/event_detection/integration_tests/Makefile](node/tests/event_detection/integration_tests/Makefile)
+- [node/tests/event_detection/Makefile](node/tests/event_detection/Makefile)
 - [node/tests/event_detection/mock_tests/mocks/ring_buffer_mock.h](node/tests/event_detection/mock_tests/mocks/ring_buffer_mock.h)
 - [node/tests/event_detection/mock_tests/test_event_detection.cpp](node/tests/event_detection/mock_tests/test_event_detection.cpp)
 - [node/tests/event_detection/mocks/ring_buffer.h](node/tests/event_detection/mocks/ring_buffer.h)
