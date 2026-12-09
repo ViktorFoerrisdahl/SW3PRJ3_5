@@ -12,6 +12,7 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 
 [Genereret AI-kontekst og kildeindeks](context/INDEX.md)
 
+- [Construction/.$Activity diagram node.drawio.bkp](Construction/.%24Activity%20diagram%20node.drawio.bkp)
 - [Construction/.$Activity diagram orchestrator v4.drawio.bkp](Construction/.%24Activity%20diagram%20orchestrator%20v4.drawio.bkp)
 - [Construction/.$alsa_til_frame.drawio.bkp](Construction/.%24alsa_til_frame.drawio.bkp)
 - [Construction/.$datatyper.drawio.bkp](Construction/.%24datatyper.drawio.bkp)
