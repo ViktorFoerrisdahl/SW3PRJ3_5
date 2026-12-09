@@ -31,9 +31,9 @@ add_executable(main.out
     menu.cpp
     microphones.cpp
     plot.cpp
-    TCP_thread.cpp
+    OrchestratorTCP.cpp
     TDOA_thread.cpp
-    TUI_thread.cpp
+    TUI.cpp
 )
 target_link_libraries(main.out PRIVATE
     orchestrator_tdoa

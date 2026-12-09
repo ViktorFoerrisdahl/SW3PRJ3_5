@@ -35,7 +35,7 @@ struct MIC_POSITION
 
 /**
  * @class microphones
- * @brief Thread-safe list of the microphone positions, written by the TUI thread and read by the TDOA thread.
+ * @brief Thread-safe list of the microphone positions, written by the TUI and read by the TDOA thread.
  */
 class microphones
 {
@@ -62,12 +62,6 @@ class microphones
      * @return Copy of the list, safe to use without the lock.
      */
     std::vector<MIC_POSITION> snapshot() const;
-
-    /**
-     * @brief Reads the number of mics and their positions (m) from the terminal. Negative positions are rejected.
-     * @note Mics 0-1 are mapped to node 0 and mics 2-3 to node 1 (channel 0, then 1).
-     */
-    void inputMics();
 };
 
 #endif

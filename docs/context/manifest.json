@@ -111,9 +111,9 @@
   },
   {
     "source": "Construction/UML_klassediagram_ORCHESTRATOR.drawio",
-    "sha256": "5de0954b7804e96e2632c52ce58037ae6c34a0d1af896b15e69c95b228ee5f08",
+    "sha256": "5cc860ea1e1427e66034e26e365f85bed13412a0d5cb856a937f4bb1507a9c4d",
     "output": "uml-klassediagram-orchestrator--7f5aa733a07756a5.md",
-    "output_sha256": "45768173098cb2fdfdd0f96f14fd47dc976b6fc08e781ba89e1538ac0047ab29",
+    "output_sha256": "5c085902be620228489ac637656b699a1a23eb494dc23bc78d19fe942dcf9fa7",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
