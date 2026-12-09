@@ -325,9 +325,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "8d11364aa3e1cb0050c883bc64610de613e845c6f8a4ae9073c8e3a036885e91",
+    "sha256": "c8d514f591ecea86b24ebc6cf5065196dbebd1718cf6385af2ef93b2c1ee48c1",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "cda812b3f3c6c89f82a20732f124a31e870ffdc3d48bd2fd1a2eacfe45a028b8",
+    "output_sha256": "e1199f3a421a1e58c75a0f13f6001969c0d9ed6fc811f6fc074ade664c32d832",
     "status": "klar til læsning",
     "notes": []
   },
@@ -471,6 +471,27 @@
     "status": "billede med OCR",
     "notes": [
       "OCR markerer 67 af 95 ord som usikre; sammenhold dem med den viste illustration.",
+      "OCR gengiver tekst, ikke pile, geometri eller relationer. Brug den viste illustration til visuel information."
+    ]
+  },
+  {
+    "source": "diagrams/UML_klassediagram_Haendelsesdetektering.drawio",
+    "sha256": "4f7e2cdaf944027d53d38f97bd54a937d4932fb4edb33d50ef4790a1df7727c4",
+    "output": "uml-klassediagram-haendelsesdetektering--70dbe6e73dea06e4.md",
+    "output_sha256": "2c882d3a31f158305828db2e89e0aa363a4e4908f25df8ce2d79bde5d2c7e4e9",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
+    "source": "diagrams/haendelsesdetektering.png",
+    "sha256": "473a642a3212c724e0bbe0f424ce6950587eb9ac0a3db58398551337c0b41fca",
+    "output": "haendelsesdetektering--da0f8e942b05f4aa.md",
+    "output_sha256": "c6dd44bd9ece2112e15faa75c84dc12246b3d3cb562e18080abaf8ce7e31315e",
+    "status": "billede med OCR",
+    "notes": [
+      "OCR markerer 87 af 449 ord som usikre; sammenhold dem med den viste illustration.",
       "OCR gengiver tekst, ikke pile, geometri eller relationer. Brug den viste illustration til visuel information."
     ]
   },
