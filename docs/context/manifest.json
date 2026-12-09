@@ -415,9 +415,9 @@
   },
   {
     "source": "construction/BDD-ATLAS.drawio",
-    "sha256": "c7de470c7d8fa599a9a6a6a2d5830853a28cded15b9bd197de1b47f5624a2e3f",
+    "sha256": "0f71f46903eeed012a3779d47ae6a71dcae5fca991a3a8e4ac3b61fa899f3018",
     "output": "bdd-atlas--10871c22180e6716.md",
-    "output_sha256": "1a241d45ea2bfb8d7871861ef737fa8a15c4ec2e2e64053e9fa6729ae24afecd",
+    "output_sha256": "dc3e760c40ee1d488a9dbbf365febe0b357949dd0cdf4b5d0bb1b55578610551",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
@@ -435,9 +435,9 @@
   },
   {
     "source": "construction/IBD-ATLAS.drawio",
-    "sha256": "491e75972f53b96e31209e883e9ec65a0d7e14e75fd5e561719853206085d319",
+    "sha256": "458dbb8bc35577255347e69051462612786826e53348aa13d5e8b395b0514087",
     "output": "ibd-atlas--0815fca310c0e093.md",
-    "output_sha256": "f665bc6e8215e52de67c02c09c02bc733eea03555ff60374972c73fa154504fb",
+    "output_sha256": "47ff19eafdc606ef19ed95e9d1ea78c1cd2c443a47e0932490f37ef5f315157f",
     "status": "manuel læsning kræves",
     "notes": [
       "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
