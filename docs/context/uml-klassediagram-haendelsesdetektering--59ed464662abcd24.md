@@ -2,7 +2,7 @@
 
 > Genereret fil. Ret originalen, ikke denne kopi.
 
-- Kilde: [diagrams/UML_klassediagram_Haendelsesdetektering.drawio](../diagrams/UML_klassediagram_Haendelsesdetektering.drawio)
+- Kilde: [Construction/UML_klassediagram_Haendelsesdetektering.drawio](../Construction/UML_klassediagram_Haendelsesdetektering.drawio)
 - SHA-256: `4f7e2cdaf944027d53d38f97bd54a937d4932fb4edb33d50ef4790a1df7727c4`
 - Status: manuel læsning kræves
 

@@ -11,28 +11,36 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Construction/Activity diagram TCP (kode).drawio](../Construction/Activity%20diagram%20TCP%20%28kode%29.drawio) | [Læs](activity-diagram-tcp-kode--a0020e11f79a32b5.md) | manuel læsning kræves |
 | [Construction/Activity diagram node.drawio](../Construction/Activity%20diagram%20node.drawio) | [Læs](activity-diagram-node--858746c70587b0e6.md) | manuel læsning kræves |
 | [Construction/Activity diagram orchestrator v4.drawio](../Construction/Activity%20diagram%20orchestrator%20v4.drawio) | [Læs](activity-diagram-orchestrator-v4--3a89febe6a5b8bbb.md) | manuel læsning kræves |
-| [Construction/Domænemodel.drawio](../Construction/Dom%C3%A6nemodel.drawio) | [Læs](dom-nemodel--bb6bd06bde3ae3e7.md) | manuel læsning kræves |
+| [Construction/Activity diagram orchestrator_WIP.drawio](../Construction/Activity%20diagram%20orchestrator_WIP.drawio) | [Læs](activity-diagram-orchestrator-wip--1341398c983f56f1.md) | manuel læsning kræves |
 | [Construction/SD Node.drawio](../Construction/SD%20Node.drawio) | [Læs](sd-node--4e388bf08af6fb26.md) | manuel læsning kræves |
 | [Construction/SD Orchestrator.drawio](../Construction/SD%20Orchestrator.drawio) | [Læs](sd-orchestrator--870c4d0edb8c3230.md) | manuel læsning kræves |
 | [Construction/SD UC1 Lokaliser lydhændelse.drawio](../Construction/SD%20UC1%20Lokaliser%20lydh%C3%A6ndelse.drawio) | [Læs](sd-uc1-lokaliser-lydh-ndelse--5b999b29003084f5.md) | manuel læsning kræves |
 | [Construction/SD UC2 Konfigurer opstilling.drawio](../Construction/SD%20UC2%20Konfigurer%20opstilling.drawio) | [Læs](sd-uc2-konfigurer-opstilling--1d51e44f4bbde04f.md) | manuel læsning kræves |
-| [Construction/SSD UC1 Lokaliser lydhændelse.drawio](../Construction/SSD%20UC1%20Lokaliser%20lydh%C3%A6ndelse.drawio) | [Læs](ssd-uc1-lokaliser-lydh-ndelse--5ca54e98ae2ba602.md) | manuel læsning kræves |
-| [Construction/SSD UC2 Konfigurer opstilling.drawio](../Construction/SSD%20UC2%20Konfigurer%20opstilling.drawio) | [Læs](ssd-uc2-konfigurer-opstilling--6e14369beaae9e45.md) | manuel læsning kræves |
+| [Construction/UML_klassediagram_Haendelsesdetektering.drawio](../Construction/UML_klassediagram_Haendelsesdetektering.drawio) | [Læs](uml-klassediagram-haendelsesdetektering--59ed464662abcd24.md) | manuel læsning kræves |
+| [Construction/UML_klassediagram_NODE.drawio](../Construction/UML_klassediagram_NODE.drawio) | [Læs](uml-klassediagram-node--8e9ed7f9ccee0d15.md) | manuel læsning kræves |
 | [Construction/UML_klassediagram_NODE_old.drawio](../Construction/UML_klassediagram_NODE_old.drawio) | [Læs](uml-klassediagram-node-old--3b45baa42dca7cf4.md) | manuel læsning kræves |
 | [Construction/UML_klassediagram_ORCHESTRATOR.drawio](../Construction/UML_klassediagram_ORCHESTRATOR.drawio) | [Læs](uml-klassediagram-orchestrator--7f5aa733a07756a5.md) | manuel læsning kræves |
 | [Construction/alsa_til_frame.drawio](../Construction/alsa_til_frame.drawio) | [Læs](alsa-til-frame--38196bc298c12988.md) | manuel læsning kræves |
-| [Construction/datatyper.drawio](../Construction/datatyper.drawio) | [Læs](datatyper--b5bec4aac4a66c8e.md) | manuel læsning kræves |
-| [Elaboration E1/Domænemodel.url](../Elaboration%20E1/Dom%C3%A6nemodel.url) | [Læs](dom-nemodel--28236135411e0141.md) | manuel læsning kræves |
+| [Construction/haendelsesdetektering.png](../Construction/haendelsesdetektering.png) | [Læs](haendelsesdetektering--31a06f8ec8125c1f.md) | billede med OCR |
+| [Elaboration E1/Domænemodel.drawio](../Elaboration%20E1/Dom%C3%A6nemodel.drawio) | [Læs](dom-nemodel--0a380208b69f20a3.md) | manuel læsning kræves |
+| [Elaboration E2/BDD-ATLAS.drawio](../Elaboration%20E2/BDD-ATLAS.drawio) | [Læs](bdd-atlas--24ba15c7a1d30ba2.md) | manuel læsning kræves |
+| [Elaboration E2/Deployment Diagram.drawio](../Elaboration%20E2/Deployment%20Diagram.drawio) | [Læs](deployment-diagram--71eae9b65878c9e5.md) | manuel læsning kræves |
 | [Elaboration E2/Deployment diagram 29092026.png](../Elaboration%20E2/Deployment%20diagram%2029092026.png) | [Læs](deployment-diagram-29092026--287283c36e98f852.md) | billede med OCR |
+| [Elaboration E2/IBD-ATLAS.drawio](../Elaboration%20E2/IBD-ATLAS.drawio) | [Læs](ibd-atlas--92a3874b59c967d9.md) | manuel læsning kræves |
 | [Elaboration E2/Mikrofon og Hændelsesdetektering/Hændelsesdetektering.docx](../Elaboration%20E2/Mikrofon%20og%20H%C3%A6ndelsesdetektering/H%C3%A6ndelsesdetektering.docx) | [Læs](h-ndelsesdetektering--f60e91899e42f164.md) | klar til læsning |
 | [Elaboration E2/Mikrofon og Hændelsesdetektering/Mikrofon_Analyse.docx](../Elaboration%20E2/Mikrofon%20og%20H%C3%A6ndelsesdetektering/Mikrofon_Analyse.docx) | [Læs](mikrofon-analyse--ebecfd292e90c633.md) | klar til læsning |
 | [Elaboration E2/Package Diagram 250926.jpg](../Elaboration%20E2/Package%20Diagram%20250926.jpg) | [Læs](package-diagram-250926--8b5608d5eb77dcc0.md) | billede med OCR |
 | [Elaboration E2/Package diagram 25092026.png](../Elaboration%20E2/Package%20diagram%2025092026.png) | [Læs](package-diagram-25092026--81a82897a42234fa.md) | billede med OCR |
+| [Elaboration E2/Package diagram.drawio](../Elaboration%20E2/Package%20diagram.drawio) | [Læs](package-diagram--5626bfec3cb31e30.md) | manuel læsning kræves |
+| [Elaboration E2/SSD UC1 Lokaliser lydhændelse.drawio](../Elaboration%20E2/SSD%20UC1%20Lokaliser%20lydh%C3%A6ndelse.drawio) | [Læs](ssd-uc1-lokaliser-lydh-ndelse--6ea31db354727ce1.md) | manuel læsning kræves |
+| [Elaboration E2/SSD UC2 Konfigurer opstilling.drawio](../Elaboration%20E2/SSD%20UC2%20Konfigurer%20opstilling.drawio) | [Læs](ssd-uc2-konfigurer-opstilling--dbb3cf1066527e4f.md) | manuel læsning kræves |
 | [Elaboration E2/SSD.png](../Elaboration%20E2/SSD.png) | [Læs](ssd--ba4a08b9c2a921b8.md) | billede med OCR |
 | [Elaboration E2/System Sekvens Diagram.url](../Elaboration%20E2/System%20Sekvens%20Diagram.url) | [Læs](system-sekvens-diagram--bf16987347345165.md) | manuel læsning kræves |
 | [Elaboration E2/Systemsekvensdiagram UC1.drawio](../Elaboration%20E2/Systemsekvensdiagram%20UC1.drawio) | [Læs](systemsekvensdiagram-uc1--bdb8f512dbfbc1f5.md) | manuel læsning kræves |
 | [Elaboration E2/Teknisk Analyse.docx](../Elaboration%20E2/Teknisk%20Analyse.docx) | [Læs](teknisk-analyse--a1f79ad9083580e7.md) | kontrollér markerede mangler |
 | [Elaboration E2/UML Controller (1).drawio](../Elaboration%20E2/UML%20Controller%20%281%29.drawio) | [Læs](uml-controller-1--781f015bfc7e898a.md) | manuel læsning kræves |
+| [Elaboration E2/datatyper.drawio](../Elaboration%20E2/datatyper.drawio) | [Læs](datatyper--855c9e9a2b928c01.md) | manuel læsning kræves |
+| [Elaboration E2/tegnet_udkast_softwarearkitekttur_node.jpeg](../Elaboration%20E2/tegnet_udkast_softwarearkitekttur_node.jpeg) | [Læs](tegnet-udkast-softwarearkitekttur-node--cfad9f8519acfc33.md) | billede med OCR |
 | [Inception/Noter/CNN Warehouse.md](../Inception/Noter/CNN%20Warehouse.md) | [Læs](cnn-warehouse--583fd4e8d12e9e18.md) | klar til læsning |
 | [Inception/Noter/TDOA.md](../Inception/Noter/TDOA.md) | [Læs](tdoa--6562ec8814fbbcac.md) | klar til læsning |
 | [Inception/PRJ3 Gruppe 5 Projektformulering.pdf](../Inception/PRJ3%20Gruppe%205%20Projektformulering.pdf) | [Læs](prj3-gruppe-5-projektformulering--4a15db61402076c4.md) | tekst og illustrationer |
@@ -53,15 +61,6 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Referater/Referat af sprint 3.txt](../Referater/Referat%20af%20sprint%203.txt) | [Læs](referat-af-sprint-3--c7113cabbb5a913d.md) | tekst kopieret |
 | [Referater/Sprintbeskrivelse fra brightspace.txt](../Referater/Sprintbeskrivelse%20fra%20brightspace.txt) | [Læs](sprintbeskrivelse-fra-brightspace--7890871fe1a1363b.md) | tekst kopieret |
 | [Referater/referat af sprint 2.txt](../Referater/referat%20af%20sprint%202.txt) | [Læs](referat-af-sprint-2--579a821d1142525b.md) | tekst kopieret |
-| [construction/Activity diagram orchestrator_WIP.drawio](../construction/Activity%20diagram%20orchestrator_WIP.drawio) | [Læs](activity-diagram-orchestrator-wip--17cdec5e94030dcf.md) | manuel læsning kræves |
-| [construction/BDD-ATLAS.drawio](../construction/BDD-ATLAS.drawio) | [Læs](bdd-atlas--10871c22180e6716.md) | manuel læsning kræves |
-| [construction/Deployment Diagram.drawio](../construction/Deployment%20Diagram.drawio) | [Læs](deployment-diagram--1b9ee7889c08328c.md) | manuel læsning kræves |
-| [construction/IBD-ATLAS.drawio](../construction/IBD-ATLAS.drawio) | [Læs](ibd-atlas--0815fca310c0e093.md) | manuel læsning kræves |
-| [construction/Package diagram.drawio](../construction/Package%20diagram.drawio) | [Læs](package-diagram--ed503d2bc63cea95.md) | manuel læsning kræves |
-| [construction/UML_klassediagram_NODE.drawio](../construction/UML_klassediagram_NODE.drawio) | [Læs](uml-klassediagram-node--8aa3364638b772cf.md) | manuel læsning kræves |
-| [construction/tegnet_udkast_softwarearkitekttur_node.jpeg](../construction/tegnet_udkast_softwarearkitekttur_node.jpeg) | [Læs](tegnet-udkast-softwarearkitekttur-node--26bf1d8f4377f069.md) | billede med OCR |
-| [diagrams/UML_klassediagram_Haendelsesdetektering.drawio](../diagrams/UML_klassediagram_Haendelsesdetektering.drawio) | [Læs](uml-klassediagram-haendelsesdetektering--70dbe6e73dea06e4.md) | manuel læsning kræves |
-| [diagrams/haendelsesdetektering.png](../diagrams/haendelsesdetektering.png) | [Læs](haendelsesdetektering--da0f8e942b05f4aa.md) | billede med OCR |
 | [rapport/bilag/ATLAS systemskitse.png](../rapport/bilag/ATLAS%20systemskitse.png) | [Læs](atlas-systemskitse--093af2fc393c2103.md) | billede med OCR |
 | [rapport/bilag/Github commit graph.svg](../rapport/bilag/Github%20commit%20graph.svg) | [Læs](github-commit-graph--12b993aa0c88b22f.md) | billede |
 | [rapport/bilag/aulogo_dk_var2_blaa.png](../rapport/bilag/aulogo_dk_var2_blaa.png) | [Læs](aulogo-dk-var2-blaa--15360835d25d0fe8.md) | billede med OCR |
