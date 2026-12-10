@@ -93,3 +93,4 @@ rapport/*.pdf
 # draw.io backup and temporary files
 .$*.bkp
 .$*.dtmp
+*.bkp

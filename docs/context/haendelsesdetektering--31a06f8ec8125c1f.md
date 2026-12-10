@@ -2,7 +2,7 @@
 
 > Genereret fil. Ret originalen, ikke denne kopi.
 
-- Kilde: [diagrams/haendelsesdetektering.png](../diagrams/haendelsesdetektering.png)
+- Kilde: [Construction/haendelsesdetektering.png](../Construction/haendelsesdetektering.png)
 - SHA-256: `473a642a3212c724e0bbe0f424ce6950587eb9ac0a3db58398551337c0b41fca`
 - Status: billede med OCR
 
@@ -11,7 +11,7 @@
 
 ---
 
-![haendelsesdetektering.png](../diagrams/haendelsesdetektering.png)
+![haendelsesdetektering.png](../Construction/haendelsesdetektering.png)
 
 ## Billedtekst (OCR)
 
