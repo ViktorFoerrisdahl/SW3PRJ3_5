@@ -219,6 +219,16 @@
     ]
   },
   {
+    "source": "Elaboration E2/Systemsekvensdiagram UC1.drawio",
+    "sha256": "8f8d62fb3b15a3ac59ace659dea3f51d97693d2d244c830ca68e9de57629ce13",
+    "output": "systemsekvensdiagram-uc1--bdb8f512dbfbc1f5.md",
+    "output_sha256": "a96252337637f75e7ddc3c2e40d1cdb77eca9a927727dd87ec6bfa529df0997f",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
+  },
+  {
     "source": "Elaboration E2/Teknisk Analyse.docx",
     "sha256": "ba291fbfa5fa44d84bd4d8e924fda6be96cdef7cbca71c7ada47b48eb92ea030",
     "output": "teknisk-analyse--a1f79ad9083580e7.md",
@@ -325,9 +335,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "c299fd7807f7af24642ecce8f6498bde17729fb38f0d963c884058d409b64199",
+    "sha256": "3efab060c4208c25a2bf576406638a723bff5c07c10362128e8325086a05c78e",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "828ab36a74b88f97f8cb875aa853ec6524208f1da08786d70e97c0ecc1c669a7",
+    "output_sha256": "81aba600183b857c0db55efdd58b23348257c767dd7a81ccaf4acbf59fd07872",
     "status": "klar til læsning",
     "notes": []
   },

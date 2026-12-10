@@ -48,6 +48,7 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [Elaboration E2/Package Diagram 250926.jpg](Elaboration%20E2/Package%20Diagram%20250926.jpg)
 - [Elaboration E2/SSD.png](Elaboration%20E2/SSD.png)
 - [Elaboration E2/System Sekvens Diagram.url](Elaboration%20E2/System%20Sekvens%20Diagram.url)
+- [Elaboration E2/Systemsekvensdiagram UC1.drawio](Elaboration%20E2/Systemsekvensdiagram%20UC1.drawio)
 - [Elaboration E2/Teknisk Analyse.docx](Elaboration%20E2/Teknisk%20Analyse.docx)
 - [Elaboration E2/UML Controller (1).drawio](Elaboration%20E2/UML%20Controller%20%281%29.drawio)
 - [Inception/billede - 20260908-084715-0d4273c9_6801.jpeg](Inception/billede%20-%2020260908-084715-0d4273c9_6801.jpeg)

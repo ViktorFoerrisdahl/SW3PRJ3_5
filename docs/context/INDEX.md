@@ -30,6 +30,7 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Elaboration E2/Package diagram 25092026.png](../Elaboration%20E2/Package%20diagram%2025092026.png) | [Læs](package-diagram-25092026--81a82897a42234fa.md) | billede med OCR |
 | [Elaboration E2/SSD.png](../Elaboration%20E2/SSD.png) | [Læs](ssd--ba4a08b9c2a921b8.md) | billede med OCR |
 | [Elaboration E2/System Sekvens Diagram.url](../Elaboration%20E2/System%20Sekvens%20Diagram.url) | [Læs](system-sekvens-diagram--bf16987347345165.md) | manuel læsning kræves |
+| [Elaboration E2/Systemsekvensdiagram UC1.drawio](../Elaboration%20E2/Systemsekvensdiagram%20UC1.drawio) | [Læs](systemsekvensdiagram-uc1--bdb8f512dbfbc1f5.md) | manuel læsning kræves |
 | [Elaboration E2/Teknisk Analyse.docx](../Elaboration%20E2/Teknisk%20Analyse.docx) | [Læs](teknisk-analyse--a1f79ad9083580e7.md) | kontrollér markerede mangler |
 | [Elaboration E2/UML Controller (1).drawio](../Elaboration%20E2/UML%20Controller%20%281%29.drawio) | [Læs](uml-controller-1--781f015bfc7e898a.md) | manuel læsning kræves |
 | [Inception/Noter/CNN Warehouse.md](../Inception/Noter/CNN%20Warehouse.md) | [Læs](cnn-warehouse--583fd4e8d12e9e18.md) | klar til læsning |
