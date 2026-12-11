@@ -22,6 +22,7 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Construction/UML_klassediagram_ORCHESTRATOR.drawio](../Construction/UML_klassediagram_ORCHESTRATOR.drawio) | [Læs](uml-klassediagram-orchestrator--7f5aa733a07756a5.md) | manuel læsning kræves |
 | [Construction/alsa_til_frame.drawio](../Construction/alsa_til_frame.drawio) | [Læs](alsa-til-frame--38196bc298c12988.md) | manuel læsning kræves |
 | [Construction/haendelsesdetektering.png](../Construction/haendelsesdetektering.png) | [Læs](haendelsesdetektering--31a06f8ec8125c1f.md) | billede med OCR |
+| [Elaboration E1/AktørKontekstDiagram.drawio](../Elaboration%20E1/Akt%C3%B8rKontekstDiagram.drawio) | [Læs](akt-rkontekstdiagram--75f2b945ce0cbac3.md) | manuel læsning kræves |
 | [Elaboration E1/Domænemodel.drawio](../Elaboration%20E1/Dom%C3%A6nemodel.drawio) | [Læs](dom-nemodel--0a380208b69f20a3.md) | manuel læsning kræves |
 | [Elaboration E2/BDD-ATLAS.drawio](../Elaboration%20E2/BDD-ATLAS.drawio) | [Læs](bdd-atlas--24ba15c7a1d30ba2.md) | manuel læsning kræves |
 | [Elaboration E2/Deployment Diagram.drawio](../Elaboration%20E2/Deployment%20Diagram.drawio) | [Læs](deployment-diagram--71eae9b65878c9e5.md) | manuel læsning kræves |

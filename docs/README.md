@@ -26,6 +26,7 @@ Dette afsnit opdateres automatisk af CI. Ret teksten uden for markørerne.
 - [Construction/UML_klassediagram_NODE.drawio](Construction/UML_klassediagram_NODE.drawio)
 - [Construction/UML_klassediagram_NODE_old.drawio](Construction/UML_klassediagram_NODE_old.drawio)
 - [Construction/UML_klassediagram_ORCHESTRATOR.drawio](Construction/UML_klassediagram_ORCHESTRATOR.drawio)
+- [Elaboration E1/AktørKontekstDiagram.drawio](Elaboration%20E1/Akt%C3%B8rKontekstDiagram.drawio)
 - [Elaboration E1/Domænemodel.drawio](Elaboration%20E1/Dom%C3%A6nemodel.drawio)
 - [Elaboration E2/BDD-ATLAS.drawio](Elaboration%20E2/BDD-ATLAS.drawio)
 - [Elaboration E2/datatyper.drawio](Elaboration%20E2/datatyper.drawio)
