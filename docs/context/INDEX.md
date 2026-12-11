@@ -58,10 +58,12 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Referater/Referat #3 - Møde med søren 150926.docx](../Referater/Referat%20%233%20-%20M%C3%B8de%20med%20s%C3%B8ren%20150926.docx) | [Læs](referat-3-m-de-med-s-ren-150926--5bf973b246ada4a5.md) | klar til læsning |
 | [Referater/Referat #4 - 18-09-2026 - Elaboration 1.docx](../Referater/Referat%20%234%20-%2018-09-2026%20-%20Elaboration%201.docx) | [Læs](referat-4-18-09-2026-elaboration-1--ef4106ff317643ab.md) | klar til læsning |
 | [Referater/Referat #5 - 25-09-2026.docx](../Referater/Referat%20%235%20-%2025-09-2026.docx) | [Læs](referat-5-25-09-2026--01957541a68ea745.md) | klar til læsning |
+| [Referater/Referat af møde 6.txt](../Referater/Referat%20af%20m%C3%B8de%206.txt) | [Læs](referat-af-m-de-6--e3620f9ebafbf131.md) | tekst kopieret |
 | [Referater/Referat af sprint 1.txt](../Referater/Referat%20af%20sprint%201.txt) | [Læs](referat-af-sprint-1--818e92b490a4ebdd.md) | tekst kopieret |
 | [Referater/Referat af sprint 3.txt](../Referater/Referat%20af%20sprint%203.txt) | [Læs](referat-af-sprint-3--c7113cabbb5a913d.md) | tekst kopieret |
 | [Referater/Sprintbeskrivelse fra brightspace.txt](../Referater/Sprintbeskrivelse%20fra%20brightspace.txt) | [Læs](sprintbeskrivelse-fra-brightspace--7890871fe1a1363b.md) | tekst kopieret |
 | [Referater/referat af sprint 2.txt](../Referater/referat%20af%20sprint%202.txt) | [Læs](referat-af-sprint-2--579a821d1142525b.md) | tekst kopieret |
+| [Referater/retrospektive for rapport sprint.txt](../Referater/retrospektive%20for%20rapport%20sprint.txt) | [Læs](retrospektive-for-rapport-sprint--15d4ed372cda9f2c.md) | tekst kopieret |
 | [diagrams/SD UC2.drawio](../diagrams/SD%20UC2.drawio) | [Læs](sd-uc2--876d5d4250ef03a9.md) | manuel læsning kræves |
 | [rapport/bilag/ATLAS systemskitse.png](../rapport/bilag/ATLAS%20systemskitse.png) | [Læs](atlas-systemskitse--093af2fc393c2103.md) | billede med OCR |
 | [rapport/bilag/Github commit graph.svg](../rapport/bilag/Github%20commit%20graph.svg) | [Læs](github-commit-graph--12b993aa0c88b22f.md) | billede |

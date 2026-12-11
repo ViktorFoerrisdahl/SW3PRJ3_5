@@ -427,9 +427,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "13aed5d7146608e6ee7a88693a385721c3d9b194cf41afbe7c9bd88c0c07a5e2",
+    "sha256": "688b831fca9f9fb4a8f8c1b861f933f29ce0086d34229302e15c0200e958f8d2",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "dab992f709f2f53f214b64041e44eade93eb6cffea3fe23f358763354b5e2781",
+    "output_sha256": "697757f9033d186fa6a4535c0f8cd9a0a59d32aad42f46bfc064f7c05282a2be",
     "status": "klar til læsning",
     "notes": []
   },
@@ -474,6 +474,14 @@
     "notes": []
   },
   {
+    "source": "Referater/Referat af møde 6.txt",
+    "sha256": "d4d8d6dac20172ba9be12a586a82da589256bbbcb92399260d55b452a51c362b",
+    "output": "referat-af-m-de-6--e3620f9ebafbf131.md",
+    "output_sha256": "8a92ebee825f278be1948b1789ef95eb831a24e0fa705967fbd3a1e014ed552b",
+    "status": "tekst kopieret",
+    "notes": []
+  },
+  {
     "source": "Referater/Referat af sprint 1.txt",
     "sha256": "a09dd5b23752edcef1688fb80ed11d9863a41a30494df53ed8152304ba31f911",
     "output": "referat-af-sprint-1--818e92b490a4ebdd.md",
@@ -502,6 +510,14 @@
     "sha256": "c791e440cb3949909275344c8427dbb71f1838183f18e3f9d0d0a54803657315",
     "output": "referat-af-sprint-2--579a821d1142525b.md",
     "output_sha256": "bf2080f42f24ac10d5e979f95b3d8df902f6a17fcd9de282d093200a925542c1",
+    "status": "tekst kopieret",
+    "notes": []
+  },
+  {
+    "source": "Referater/retrospektive for rapport sprint.txt",
+    "sha256": "b978708dccbfc258e3fc0924627c924aa3ae8b7ca4816a0ef02c98d53a9b2da8",
+    "output": "retrospektive-for-rapport-sprint--15d4ed372cda9f2c.md",
+    "output_sha256": "8eae8d93a9eda88f41721839b656ecdaafd6fb8fdd3b42beee20c29f71b76de3",
     "status": "tekst kopieret",
     "notes": []
   },
