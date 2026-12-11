@@ -1,0 +1,14 @@
+
+bilag indeholder alt
+1-2 use case
+
+
+rapport er selvstændigt dokument uden bilag. bilag laves som mappestruktur. 
+referer til dokumentnavn i den mappen. lav bilag oversigt. lav grafisk overblik.
+
+accepttest kl 10 tirsdag. book lokale
+
+
+Et eller andet sted skal det beskrives. Lav det private?
+
+Kunne argumentere for vores valg af diagrammer og kunne forklare den systematik, som vi har arbejdet ud fra.

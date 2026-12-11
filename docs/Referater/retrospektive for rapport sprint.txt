@@ -1,0 +1,14 @@
+retrospektive for rapport sprint
+
+gode:
+- 
+
+Dårlig:
+- Mere tid til formalia og polering
+
+
+Overvejelser
+- Lave mere skemalagt rapportskrivning. Så det ikke bliver last minute
+- Dokumenter alle test undervejs når man tester moduler både hver for sig og med andre
+- forventningsafstemning af hvor meget AI der skal bruges i projektet
+- Måske lave en mindre ambisiøst projekt, som kræver mindre AI for at bedre kunne forstå og guide AI og generelt få mere herreskab over vores projekt.
