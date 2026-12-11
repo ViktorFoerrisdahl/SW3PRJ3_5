@@ -62,6 +62,7 @@ Brug Markdown som primær læsekilde. **Klar til læsning** har ingen fundne kon
 | [Referater/Referat af sprint 3.txt](../Referater/Referat%20af%20sprint%203.txt) | [Læs](referat-af-sprint-3--c7113cabbb5a913d.md) | tekst kopieret |
 | [Referater/Sprintbeskrivelse fra brightspace.txt](../Referater/Sprintbeskrivelse%20fra%20brightspace.txt) | [Læs](sprintbeskrivelse-fra-brightspace--7890871fe1a1363b.md) | tekst kopieret |
 | [Referater/referat af sprint 2.txt](../Referater/referat%20af%20sprint%202.txt) | [Læs](referat-af-sprint-2--579a821d1142525b.md) | tekst kopieret |
+| [diagrams/SD UC2.drawio](../diagrams/SD%20UC2.drawio) | [Læs](sd-uc2--876d5d4250ef03a9.md) | manuel læsning kræves |
 | [rapport/bilag/ATLAS systemskitse.png](../rapport/bilag/ATLAS%20systemskitse.png) | [Læs](atlas-systemskitse--093af2fc393c2103.md) | billede med OCR |
 | [rapport/bilag/Github commit graph.svg](../rapport/bilag/Github%20commit%20graph.svg) | [Læs](github-commit-graph--12b993aa0c88b22f.md) | billede |
 | [rapport/bilag/aulogo_dk_var2_blaa.png](../rapport/bilag/aulogo_dk_var2_blaa.png) | [Læs](aulogo-dk-var2-blaa--15360835d25d0fe8.md) | billede med OCR |

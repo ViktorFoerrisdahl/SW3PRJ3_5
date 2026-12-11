@@ -427,9 +427,9 @@
   },
   {
     "source": "README.md",
-    "sha256": "967c60b99f089ee590bb9cfeaa450dd311534cdc3b2b7fad919bc55ccb36f8c5",
+    "sha256": "13aed5d7146608e6ee7a88693a385721c3d9b194cf41afbe7c9bd88c0c07a5e2",
     "output": "readme--b335630551682c19.md",
-    "output_sha256": "84aca166615769b7b94c7e140e9e5992215a61dfa83b7bb60c33a8416fc9bde3",
+    "output_sha256": "dab992f709f2f53f214b64041e44eade93eb6cffea3fe23f358763354b5e2781",
     "status": "klar til læsning",
     "notes": []
   },
@@ -504,6 +504,16 @@
     "output_sha256": "bf2080f42f24ac10d5e979f95b3d8df902f6a17fcd9de282d093200a925542c1",
     "status": "tekst kopieret",
     "notes": []
+  },
+  {
+    "source": "diagrams/SD UC2.drawio",
+    "sha256": "bf42fd61406a70a1a5e00ea57421dc8aa7c9ad94272370b5b03a6d5fff4a5a2a",
+    "output": "sd-uc2--876d5d4250ef03a9.md",
+    "output_sha256": "c162caba494a25690ee7cd99c548cb62069d4124d4db87d6d5425f412505eff0",
+    "status": "manuel læsning kræves",
+    "notes": [
+      "Formatet .drawio understøttes ikke til tekstudtræk. Eksportér til DOCX, PDF eller Markdown; originalen er bevaret."
+    ]
   },
   {
     "source": "rapport/bilag/ATLAS systemskitse.png",
